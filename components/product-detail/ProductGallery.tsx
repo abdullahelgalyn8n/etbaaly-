@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useMemo } from "react";
-import { Sparkles, Maximize2, ChevronLeft, ChevronRight, Eye } from "lucide-react";
+import React, { useMemo, useState, useRef, useCallback } from "react";
+import { Sparkles, Maximize2, ChevronLeft, ChevronRight } from "lucide-react";
 
 interface ProductGalleryProps {
   imagesList: string[];
@@ -24,12 +24,193 @@ export default function ProductGallery({
 }: ProductGalleryProps) {
   const activeImage = imagesList[activeImageIdx] || imagesList[0];
 
-  const handleNext = () => {
+  const handleNext = useCallback(() => {
+    if (imagesList.length <= 1) return;
     setActiveImageIdx((activeImageIdx + 1) % imagesList.length);
+  }, [activeImageIdx, imagesList.length, setActiveImageIdx]);
+
+  const handlePrev = useCallback(() => {
+    if (imagesList.length <= 1) return;
+    setActiveImageIdx((activeImageIdx - 1 + imagesList.length) % imagesList.length);
+  }, [activeImageIdx, imagesList.length, setActiveImageIdx]);
+
+  // Touch & Swipe State for Mobile / Pointer Drag
+  const [dragOffset, setDragOffset] = useState(0);
+  const [isDragging, setIsDragging] = useState(false);
+
+  const touchStartRef = useRef<{ x: number; y: number; time: number } | null>(null);
+  const isHorizontalSwipeRef = useRef<boolean | null>(null);
+  const didSwipeRef = useRef(false);
+  const mouseStartRef = useRef<{ x: number; time: number } | null>(null);
+
+  // Mobile Touch Handlers
+  const handleTouchStart = (e: React.TouchEvent<HTMLDivElement>) => {
+    if (imagesList.length <= 1) return;
+    const touch = e.touches[0];
+    touchStartRef.current = {
+      x: touch.clientX,
+      y: touch.clientY,
+      time: Date.now(),
+    };
+    isHorizontalSwipeRef.current = null;
+    setIsDragging(true);
+    didSwipeRef.current = false;
   };
 
-  const handlePrev = () => {
-    setActiveImageIdx((activeImageIdx - 1 + imagesList.length) % imagesList.length);
+  const handleTouchMove = (e: React.TouchEvent<HTMLDivElement>) => {
+    if (!touchStartRef.current || imagesList.length <= 1) return;
+    const touch = e.touches[0];
+    const diffX = touch.clientX - touchStartRef.current.x;
+    const diffY = touch.clientY - touchStartRef.current.y;
+
+    // Detect gesture direction on initial movement
+    if (isHorizontalSwipeRef.current === null) {
+      if (Math.abs(diffX) > 8 || Math.abs(diffY) > 8) {
+        isHorizontalSwipeRef.current = Math.abs(diffX) >= Math.abs(diffY);
+      }
+    }
+
+    if (isHorizontalSwipeRef.current === true) {
+      // Soft resistance curve at larger drag offsets
+      const maxDrag = 140;
+      let offset = diffX;
+      if (Math.abs(offset) > maxDrag) {
+        const excess = Math.abs(offset) - maxDrag;
+        offset = (offset > 0 ? 1 : -1) * (maxDrag + excess * 0.25);
+      }
+      setDragOffset(offset);
+      if (Math.abs(diffX) > 10) {
+        didSwipeRef.current = true;
+      }
+    }
+  };
+
+  const handleTouchEnd = () => {
+    if (!touchStartRef.current) {
+      setIsDragging(false);
+      setDragOffset(0);
+      return;
+    }
+
+    if (isHorizontalSwipeRef.current === true) {
+      const elapsed = Math.max(Date.now() - touchStartRef.current.time, 1);
+      const velocity = Math.abs(dragOffset) / elapsed;
+      const isFlick = velocity > 0.3 && Math.abs(dragOffset) > 25;
+      const isSwipe = Math.abs(dragOffset) > 40;
+
+      if (isFlick || isSwipe) {
+        didSwipeRef.current = true;
+        if (dragOffset < 0) {
+          // Swipe Left -> Next Image
+          handleNext();
+        } else {
+          // Swipe Right -> Previous Image
+          handlePrev();
+        }
+      }
+    }
+
+    touchStartRef.current = null;
+    isHorizontalSwipeRef.current = null;
+    setIsDragging(false);
+    setDragOffset(0);
+
+    if (didSwipeRef.current) {
+      setTimeout(() => {
+        didSwipeRef.current = false;
+      }, 200);
+    }
+  };
+
+  const handleTouchCancel = () => {
+    touchStartRef.current = null;
+    isHorizontalSwipeRef.current = null;
+    setIsDragging(false);
+    setDragOffset(0);
+  };
+
+  // Desktop Mouse Drag Handlers
+  const handleMouseDown = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (imagesList.length <= 1 || e.button !== 0) return;
+    mouseStartRef.current = {
+      x: e.clientX,
+      time: Date.now(),
+    };
+    setIsDragging(true);
+    didSwipeRef.current = false;
+  };
+
+  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (!mouseStartRef.current || imagesList.length <= 1) return;
+    const diffX = e.clientX - mouseStartRef.current.x;
+    const maxDrag = 140;
+    let offset = diffX;
+    if (Math.abs(offset) > maxDrag) {
+      const excess = Math.abs(offset) - maxDrag;
+      offset = (offset > 0 ? 1 : -1) * (maxDrag + excess * 0.25);
+    }
+    setDragOffset(offset);
+    if (Math.abs(diffX) > 10) {
+      didSwipeRef.current = true;
+    }
+  };
+
+  const handleMouseUp = () => {
+    if (!mouseStartRef.current) {
+      setIsDragging(false);
+      setDragOffset(0);
+      return;
+    }
+
+    const elapsed = Math.max(Date.now() - mouseStartRef.current.time, 1);
+    const velocity = Math.abs(dragOffset) / elapsed;
+    const isFlick = velocity > 0.3 && Math.abs(dragOffset) > 25;
+    const isSwipe = Math.abs(dragOffset) > 40;
+
+    if (isFlick || isSwipe) {
+      didSwipeRef.current = true;
+      if (dragOffset < 0) {
+        handleNext();
+      } else {
+        handlePrev();
+      }
+    }
+
+    mouseStartRef.current = null;
+    setIsDragging(false);
+    setDragOffset(0);
+
+    if (didSwipeRef.current) {
+      setTimeout(() => {
+        didSwipeRef.current = false;
+      }, 200);
+    }
+  };
+
+  const handleMouseLeave = () => {
+    if (mouseStartRef.current) {
+      handleMouseUp();
+    }
+  };
+
+  // Click image -> open fullscreen only if user didn't swipe/drag
+  const handleImageClick = (e: React.MouseEvent) => {
+    if (didSwipeRef.current) {
+      e.stopPropagation();
+      e.preventDefault();
+      return;
+    }
+    onOpenFullscreen();
+  };
+
+  // Keyboard navigation
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    if (imagesList.length <= 1) return;
+    if (e.key === "ArrowLeft") {
+      handleNext();
+    } else if (e.key === "ArrowRight") {
+      handlePrev();
+    }
   };
 
   // Human friendly perspective labels
@@ -57,7 +238,12 @@ export default function ProductGallery({
   return (
     <div className="space-y-4 select-none">
       {/* 1. Main Visual Viewport */}
-      <div className="relative rounded-[2.5rem] bg-[#ECEAE6] dark:bg-[#16171b] border border-slate-200/90 dark:border-white/[0.08] shadow-lg overflow-hidden aspect-square flex items-center justify-center p-4 sm:p-8 select-none group transition-all duration-300">
+      <div
+        className="relative rounded-[2.5rem] bg-[#ECEAE6] dark:bg-[#16171b] border border-slate-200/90 dark:border-white/[0.08] shadow-lg overflow-hidden aspect-square flex items-center justify-center p-4 sm:p-8 select-none group transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#c93b41]/40"
+        tabIndex={0}
+        onKeyDown={handleKeyDown}
+        aria-label="معرض صور المنتج، اسحب لليمين أو اليسار للتنقل بين الصور"
+      >
         {/* Floating Top Controls Bar */}
         <div className="absolute top-5 inset-x-5 flex items-center justify-between z-20 pointer-events-none">
           {/* Badge */}
@@ -93,18 +279,38 @@ export default function ProductGallery({
           </div>
         )}
 
-        {/* Main High-Res Mockup Image */}
+        {/* Main High-Res Mockup Image Container with Touch & Drag Swipe */}
         <div
-          className="w-full h-full flex items-center justify-center cursor-zoom-in"
-          onClick={onOpenFullscreen}
+          className={`w-full h-full flex items-center justify-center touch-pan-y ${
+            imagesList.length > 1
+              ? isDragging
+                ? "cursor-grabbing"
+                : "cursor-grab active:cursor-grabbing"
+              : "cursor-zoom-in"
+          }`}
+          style={{
+            transform: `translateX(${dragOffset}px)`,
+            transition: isDragging ? "none" : "transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1)",
+          }}
+          onTouchStart={handleTouchStart}
+          onTouchMove={handleTouchMove}
+          onTouchEnd={handleTouchEnd}
+          onTouchCancel={handleTouchCancel}
+          onMouseDown={handleMouseDown}
+          onMouseMove={handleMouseMove}
+          onMouseUp={handleMouseUp}
+          onMouseLeave={handleMouseLeave}
+          onClick={handleImageClick}
         >
           <img
+            key={activeImage}
             src={activeImage}
             alt={`${title} - ${selectedColorName} - ${perspectiveLabels[activeImageIdx] || ""}`}
             loading="eager"
             decoding="async"
             fetchPriority="high"
-            className="w-full h-full object-contain p-2 sm:p-4 transition-transform duration-300 ease-out group-hover:scale-105"
+            draggable={false}
+            className="w-full h-full object-contain p-2 sm:p-4 pointer-events-none select-none transition-transform duration-300 ease-out group-hover:scale-105 animate-in fade-in duration-200"
           />
         </div>
 
@@ -139,7 +345,7 @@ export default function ProductGallery({
 
         {/* Bottom Pagination Dots Indicator */}
         {imagesList.length > 1 && (
-          <div className="absolute bottom-5 inset-x-0 flex items-center justify-center gap-2 z-20 pointer-events-none">
+          <div className="absolute bottom-4 sm:bottom-5 inset-x-0 flex items-center justify-center gap-2 z-20 pointer-events-none">
             {imagesList.map((_, idx) => (
               <button
                 key={idx}
@@ -153,6 +359,7 @@ export default function ProductGallery({
                     ? "w-8 bg-[#c93b41] shadow-md"
                     : "w-2.5 bg-black/25 dark:bg-white/30 hover:bg-black/50"
                 }`}
+                aria-label={`الانتقال إلى الصورة ${idx + 1}`}
               />
             ))}
           </div>
