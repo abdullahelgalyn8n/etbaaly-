@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-custom-keychains-gepersonaliseerde-sleutelhanger",
+  "slug": "sm-custom-keychains-gepersonaliseerde-sleutelhanger",
+  "title": "ميداليات أكريليك مخصصة (Custom Acrylic Keychains)",
+  "category": "هدايا شخصية وحفر ليزر",
+  "categorySlug": "acrylics",
+  "subCategory": "ميداليات باركود QR",
+  "subCategorySlug": "charms",
+  "basePrice": 50,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "أكريليك كريستال 🔑",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-custom-keychains-gepersonaliseerde-sleutelhanger/",
+    "route": "/products/sm-custom-keychains-gepersonaliseerde-sleutelhanger"
+  },
+  "seo": {
+    "metaTitle": "ميداليات أكريليك مخصصة (Custom Acrylic Keychains) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "ميداليات مفاتيح أكريليك شفافة بحواف مصقولة ماسياً مع حلقة وسلسلة معدنية فاخرة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "ميداليات أكريليك مخصصة (Custom Acrylic Keychains)",
+      "هدايا شخصية وحفر ليزر",
+      "ميداليات باركود QR",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "ميداليات أكريليك مخصصة (Custom Acrylic Keychains) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "ميداليات مفاتيح أكريليك شفافة بحواف مصقولة ماسياً مع حلقة وسلسلة معدنية فاخرة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-custom-keychains-gepersonaliseerde-sleutelhanger/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-custom-keychains-gepersonaliseerde-sleutelhanger/images/01_01_index_custom-keychains.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "ميداليات أكريليك مخصصة (Custom Acrylic Keychains) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "ميداليات أكريليك مخصصة (Custom Acrylic Keychains) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "ميداليات مفاتيح أكريليك شفافة بحواف مصقولة ماسياً مع حلقة وسلسلة معدنية فاخرة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-custom-keychains-gepersonaliseerde-sleutelhanger/images/01_01_index_custom-keychains.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "ميداليات أكريليك مخصصة (Custom Acrylic Keychains)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-custom-keychains-gepersonaliseerde-sleutelhanger/images/01_01_index_custom-keychains.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-keychains-gepersonaliseerde-sleutelhanger/images/02_02_cover_custom-keychains.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-keychains-gepersonaliseerde-sleutelhanger/images/03_06_gallery_1_Personalized_keyring_for_hotel.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-keychains-gepersonaliseerde-sleutelhanger/images/04_07_gallery_2_Custom_printed_keychain.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-keychains-gepersonaliseerde-sleutelhanger/images/05_08_gallery_3_Custom_keychain_with_a_photo_of_a_cat.webp"
+    ],
+    "description": "ميداليات مفاتيح أكريليك شفافة بحواف مصقولة ماسياً مع حلقة وسلسلة معدنية فاخرة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-custom-keychains-gepersonaliseerde-sleutelhanger",
+    "category": "هدايا شخصية وحفر ليزر",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-custom-keychains-gepersonaliseerde-sleutelhanger/",
+      "priceCurrency": "EGP",
+      "price": 50,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_custom-keychains.webp",
+      "relativePath": "images/01_01_index_custom-keychains.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/05_custom-keychains_gepersonaliseerde-sleutelhanger/01_index_custom-keychains.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 22.4,
+      "altText": "ميداليات أكريليك مخصصة (Custom Acrylic Keychains) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_custom-keychains.webp",
+      "relativePath": "images/02_02_cover_custom-keychains.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/05_custom-keychains_gepersonaliseerde-sleutelhanger/02_cover_custom-keychains.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 617,
+      "sizeKb": 51.8,
+      "altText": "ميداليات أكريليك مخصصة (Custom Acrylic Keychains) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Personalized_keyring_for_hotel.webp",
+      "relativePath": "images/03_06_gallery_1_Personalized_keyring_for_hotel.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/05_custom-keychains_gepersonaliseerde-sleutelhanger/06_gallery_1_Personalized_keyring_for_hotel.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 212.6,
+      "altText": "ميداليات أكريليك مخصصة (Custom Acrylic Keychains) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Custom_printed_keychain.webp",
+      "relativePath": "images/04_07_gallery_2_Custom_printed_keychain.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/05_custom-keychains_gepersonaliseerde-sleutelhanger/07_gallery_2_Custom_printed_keychain.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 107.2,
+      "altText": "ميداليات أكريليك مخصصة (Custom Acrylic Keychains) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Custom_keychain_with_a_photo_of_a_cat.webp",
+      "relativePath": "images/05_08_gallery_3_Custom_keychain_with_a_photo_of_a_cat.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/05_custom-keychains_gepersonaliseerde-sleutelhanger/08_gallery_3_Custom_keychain_with_a_photo_of_a_cat.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 177.8,
+      "altText": "ميداليات أكريليك مخصصة (Custom Acrylic Keychains) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

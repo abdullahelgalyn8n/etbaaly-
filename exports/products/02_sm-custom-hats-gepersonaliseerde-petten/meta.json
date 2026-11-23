@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-custom-hats-gepersonaliseerde-petten",
+  "slug": "sm-custom-hats-gepersonaliseerde-petten",
+  "title": "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps)",
+  "category": "ملابس وهوديز",
+  "categorySlug": "apparel",
+  "subCategory": "كابات وإكسسوارات",
+  "subCategorySlug": "hats",
+  "basePrice": 120,
+  "currency": "EGP",
+  "turnaround": "2 - 4 أيام عمل",
+  "badge": "تطريز بريميوم 🧢",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-custom-hats-gepersonaliseerde-petten/",
+    "route": "/products/sm-custom-hats-gepersonaliseerde-petten"
+  },
+  "seo": {
+    "metaTitle": "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "كابات قطنية متينة 6 بنل مع مشبك معدني خلفي وتطريز كمبيوتر بارز 3D أو طباعة ترانسفير متينة للشعار. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps)",
+      "ملابس وهوديز",
+      "كابات وإكسسوارات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "كابات قطنية متينة 6 بنل مع مشبك معدني خلفي وتطريز كمبيوتر بارز 3D أو طباعة ترانسفير متينة للشعار. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-custom-hats-gepersonaliseerde-petten/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-custom-hats-gepersonaliseerde-petten/images/01_01_index_custom-hats.webp",
+    "og:image:width": 480,
+    "og:image:height": 408,
+    "og:image:type": "image/webp",
+    "og:image:alt": "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "كابات قطنية متينة 6 بنل مع مشبك معدني خلفي وتطريز كمبيوتر بارز 3D أو طباعة ترانسفير متينة للشعار. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-custom-hats-gepersonaliseerde-petten/images/01_01_index_custom-hats.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-custom-hats-gepersonaliseerde-petten/images/01_01_index_custom-hats.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-hats-gepersonaliseerde-petten/images/02_02_cover_custom-hats.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-hats-gepersonaliseerde-petten/images/03_06_gallery_1_custom-hats-01.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-hats-gepersonaliseerde-petten/images/04_07_gallery_2_custom-hats-02.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-hats-gepersonaliseerde-petten/images/05_08_gallery_3_custom-hats-03.webp"
+    ],
+    "description": "كابات قطنية متينة 6 بنل مع مشبك معدني خلفي وتطريز كمبيوتر بارز 3D أو طباعة ترانسفير متينة للشعار. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-custom-hats-gepersonaliseerde-petten",
+    "category": "ملابس وهوديز",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-custom-hats-gepersonaliseerde-petten/",
+      "priceCurrency": "EGP",
+      "price": 120,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_custom-hats.webp",
+      "relativePath": "images/01_01_index_custom-hats.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/02_custom-hats_gepersonaliseerde-petten/01_index_custom-hats.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 480,
+      "height": 408,
+      "sizeKb": 10.9,
+      "altText": "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_custom-hats.webp",
+      "relativePath": "images/02_02_cover_custom-hats.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/02_custom-hats_gepersonaliseerde-petten/02_cover_custom-hats.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 575,
+      "sizeKb": 71.3,
+      "altText": "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_custom-hats-01.webp",
+      "relativePath": "images/03_06_gallery_1_custom-hats-01.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/02_custom-hats_gepersonaliseerde-petten/06_gallery_1_custom-hats-01.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 2405,
+      "height": 1575,
+      "sizeKb": 222.1,
+      "altText": "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_custom-hats-02.webp",
+      "relativePath": "images/04_07_gallery_2_custom-hats-02.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/02_custom-hats_gepersonaliseerde-petten/07_gallery_2_custom-hats-02.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 6000,
+      "height": 4000,
+      "sizeKb": 1348,
+      "altText": "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_custom-hats-03.webp",
+      "relativePath": "images/05_08_gallery_3_custom-hats-03.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/02_custom-hats_gepersonaliseerde-petten/08_gallery_3_custom-hats-03.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 2560,
+      "height": 1440,
+      "sizeKb": 114,
+      "altText": "كابات وقبعات مخصصة تطريز وطباعة (Custom Hats & Caps) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

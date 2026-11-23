@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { inMemoryStore, getDb } from "@/lib/db";
 import { generateAdminToken } from "@/lib/auth/adminGuard";
+import { generateSessionToken } from "@/lib/auth/sessionGuard";
 import { verifyPassword } from "@/lib/auth/password";
 import { checkRateLimit, recordRateLimitAttempt, resetRateLimit, getClientIp } from "@/lib/security/rateLimiter";
 import { sanitizeEmail } from "@/lib/security/sanitize";
@@ -102,10 +103,12 @@ export async function POST(request: NextRequest) {
         address: "المقر الرئيسي - مدينة نصر، القاهرة",
       };
       const token = generateAdminToken(adminUser);
+      const sessionToken = generateSessionToken(adminUser);
       const res = NextResponse.json({
         success: true,
         user: adminUser,
         token,
+        sessionToken,
         redirectUrl: "/admin",
       });
       res.cookies.set("etbaaly_admin_token", token, {
@@ -113,6 +116,14 @@ export async function POST(request: NextRequest) {
         path: "/",
         sameSite: "lax",
         maxAge: 7 * 24 * 60 * 60,
+        secure: process.env.NODE_ENV === "production",
+      });
+      res.cookies.set("etbaaly_session_token", sessionToken, {
+        httpOnly: true,
+        path: "/",
+        sameSite: "lax",
+        maxAge: 7 * 24 * 60 * 60,
+        secure: process.env.NODE_ENV === "production",
       });
       return res;
     }
@@ -145,11 +156,20 @@ export async function POST(request: NextRequest) {
               address: user.address,
             };
             const token = userRole === "admin" ? generateAdminToken(userData) : undefined;
+            const sessionToken = generateSessionToken(userData);
             const res = NextResponse.json({
               success: true,
               user: userData,
-              token,
+              token: sessionToken,
+              adminToken: token,
               redirectUrl: userRole === "admin" ? "/admin" : "/dashboard",
+            });
+            res.cookies.set("etbaaly_session_token", sessionToken, {
+              httpOnly: true,
+              path: "/",
+              sameSite: "lax",
+              maxAge: 7 * 24 * 60 * 60,
+              secure: process.env.NODE_ENV === "production",
             });
             if (token) {
               res.cookies.set("etbaaly_admin_token", token, {
@@ -157,6 +177,7 @@ export async function POST(request: NextRequest) {
                 path: "/",
                 sameSite: "lax",
                 maxAge: 7 * 24 * 60 * 60,
+                secure: process.env.NODE_ENV === "production",
               });
             }
             return res;
@@ -189,11 +210,20 @@ export async function POST(request: NextRequest) {
           address: user.address,
         };
         const token = userRole === "admin" ? generateAdminToken(userData) : undefined;
+        const sessionToken = generateSessionToken(userData);
         const res = NextResponse.json({
           success: true,
           user: userData,
-          token,
+          token: sessionToken,
+          adminToken: token,
           redirectUrl: userRole === "admin" ? "/admin" : "/dashboard",
+        });
+        res.cookies.set("etbaaly_session_token", sessionToken, {
+          httpOnly: true,
+          path: "/",
+          sameSite: "lax",
+          maxAge: 7 * 24 * 60 * 60,
+          secure: process.env.NODE_ENV === "production",
         });
         if (token) {
           res.cookies.set("etbaaly_admin_token", token, {
@@ -201,6 +231,7 @@ export async function POST(request: NextRequest) {
             path: "/",
             sameSite: "lax",
             maxAge: 7 * 24 * 60 * 60,
+            secure: process.env.NODE_ENV === "production",
           });
         }
         return res;
@@ -219,11 +250,20 @@ export async function POST(request: NextRequest) {
         tax_number: "900-112-455",
         address: "القاهرة، جمهورية مصر العربية",
       };
-      return NextResponse.json({
+      const sessionToken = generateSessionToken(dynamicUser);
+      const res = NextResponse.json({
         success: true,
         user: dynamicUser,
+        token: sessionToken,
         redirectUrl: "/dashboard",
       });
+      res.cookies.set("etbaaly_session_token", sessionToken, {
+        httpOnly: true,
+        path: "/",
+        sameSite: "lax",
+        maxAge: 7 * 24 * 60 * 60,
+      });
+      return res;
     }
 
     // 7. Authentication Failed in Production

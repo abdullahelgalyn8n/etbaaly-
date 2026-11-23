@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { ExternalLink, Eye, Edit, Trash2, Calendar, BookOpen, Sparkles } from "lucide-react";
+import { AdminPostsTableSkeleton } from "@/components/skeletons/AdminSkeletons";
 
 interface PostsTableProps {
   posts: any[];
@@ -20,11 +21,7 @@ export default function PostsTable({
   onDelete,
 }: PostsTableProps) {
   if (loading) {
-    return (
-      <div className="py-16 text-center text-xs text-slate-500 font-bold">
-        جاري تحميل المقالات والمحتوى...
-      </div>
-    );
+    return <AdminPostsTableSkeleton />;
   }
 
   if (posts.length === 0) {

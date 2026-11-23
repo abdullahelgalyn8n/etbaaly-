@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-bubble-mailers-luchtkussen-enveloppen",
+  "slug": "sm-bubble-mailers-luchtkussen-enveloppen",
+  "title": "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers)",
+  "category": "علب وتغليف",
+  "categorySlug": "packaging",
+  "subCategory": "أظرف وأكياس شحن",
+  "subCategorySlug": "mailers",
+  "basePrice": 14,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "حماية مضاعفة ✉️",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-bubble-mailers-luchtkussen-enveloppen/",
+    "route": "/products/sm-bubble-mailers-luchtkussen-enveloppen"
+  },
+  "seo": {
+    "metaTitle": "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "أظرف بريدية مبطنة بفقاعات هوائية لحماية المنتجات الهشة مع طباعة الشعار بالكامل. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers)",
+      "علب وتغليف",
+      "أظرف وأكياس شحن",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "أظرف بريدية مبطنة بفقاعات هوائية لحماية المنتجات الهشة مع طباعة الشعار بالكامل. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-bubble-mailers-luchtkussen-enveloppen/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-bubble-mailers-luchtkussen-enveloppen/images/01_01_index_bubble-mailers.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "أظرف بريدية مبطنة بفقاعات هوائية لحماية المنتجات الهشة مع طباعة الشعار بالكامل. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-bubble-mailers-luchtkussen-enveloppen/images/01_01_index_bubble-mailers.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-bubble-mailers-luchtkussen-enveloppen/images/01_01_index_bubble-mailers.webp",
+      "https://etbaaly.azagency.online/products/sm-bubble-mailers-luchtkussen-enveloppen/images/02_02_cover_bubble-mailers.webp",
+      "https://etbaaly.azagency.online/products/sm-bubble-mailers-luchtkussen-enveloppen/images/03_06_gallery_1_Custom_bubble_mailers.webp",
+      "https://etbaaly.azagency.online/products/sm-bubble-mailers-luchtkussen-enveloppen/images/04_07_gallery_2_Custom_bubble_mailers.webp",
+      "https://etbaaly.azagency.online/products/sm-bubble-mailers-luchtkussen-enveloppen/images/05_08_gallery_3_Custom_bubble_mailers.webp"
+    ],
+    "description": "أظرف بريدية مبطنة بفقاعات هوائية لحماية المنتجات الهشة مع طباعة الشعار بالكامل. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-bubble-mailers-luchtkussen-enveloppen",
+    "category": "علب وتغليف",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-bubble-mailers-luchtkussen-enveloppen/",
+      "priceCurrency": "EGP",
+      "price": 14,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_bubble-mailers.webp",
+      "relativePath": "images/01_01_index_bubble-mailers.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/01_bubble-mailers_luchtkussen-enveloppen/01_index_bubble-mailers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 11.4,
+      "altText": "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_bubble-mailers.webp",
+      "relativePath": "images/02_02_cover_bubble-mailers.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/01_bubble-mailers_luchtkussen-enveloppen/02_cover_bubble-mailers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 594,
+      "sizeKb": 80.2,
+      "altText": "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Custom_bubble_mailers.webp",
+      "relativePath": "images/03_06_gallery_1_Custom_bubble_mailers.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/01_bubble-mailers_luchtkussen-enveloppen/06_gallery_1_Custom_bubble_mailers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 440,
+      "sizeKb": 31.4,
+      "altText": "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Custom_bubble_mailers.webp",
+      "relativePath": "images/04_07_gallery_2_Custom_bubble_mailers.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/01_bubble-mailers_luchtkussen-enveloppen/07_gallery_2_Custom_bubble_mailers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 440,
+      "sizeKb": 39.1,
+      "altText": "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Custom_bubble_mailers.webp",
+      "relativePath": "images/05_08_gallery_3_Custom_bubble_mailers.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/01_bubble-mailers_luchtkussen-enveloppen/08_gallery_3_Custom_bubble_mailers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 440,
+      "sizeKb": 39,
+      "altText": "أظرف شحن فقاعية مبطنة بالهواء (Bubble Mailers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

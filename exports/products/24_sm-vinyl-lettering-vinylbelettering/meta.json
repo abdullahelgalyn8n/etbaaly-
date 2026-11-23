@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-vinyl-lettering-vinylbelettering",
+  "slug": "sm-vinyl-lettering-vinylbelettering",
+  "title": "حروف وأرقام فينيل مقصوصة (Vinyl Lettering)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "سيارات وزجاج وواجهات",
+  "subCategorySlug": "cars-windows",
+  "basePrice": 25,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "حروف فيكتور 🔤",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-vinyl-lettering-vinylbelettering/",
+    "route": "/products/sm-vinyl-lettering-vinylbelettering"
+  },
+  "seo": {
+    "metaTitle": "حروف وأرقام فينيل مقصوصة (Vinyl Lettering) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "حروف ونصوص فيكتور مفرغة على الفينيل الملون للافتات والمكاتب وزجاج المحلات والسيارات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "حروف وأرقام فينيل مقصوصة (Vinyl Lettering)",
+      "استيكرات",
+      "سيارات وزجاج وواجهات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "حروف وأرقام فينيل مقصوصة (Vinyl Lettering) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "حروف ونصوص فيكتور مفرغة على الفينيل الملون للافتات والمكاتب وزجاج المحلات والسيارات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-vinyl-lettering-vinylbelettering/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-vinyl-lettering-vinylbelettering/images/01_01_index_vinyl-lettering.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "حروف وأرقام فينيل مقصوصة (Vinyl Lettering) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "حروف وأرقام فينيل مقصوصة (Vinyl Lettering) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "حروف ونصوص فيكتور مفرغة على الفينيل الملون للافتات والمكاتب وزجاج المحلات والسيارات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-vinyl-lettering-vinylbelettering/images/01_01_index_vinyl-lettering.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "حروف وأرقام فينيل مقصوصة (Vinyl Lettering)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-vinyl-lettering-vinylbelettering/images/01_01_index_vinyl-lettering.webp",
+      "https://etbaaly.azagency.online/products/sm-vinyl-lettering-vinylbelettering/images/02_02_cover_vinyl-lettering.webp",
+      "https://etbaaly.azagency.online/products/sm-vinyl-lettering-vinylbelettering/images/03_06_gallery_1_Vinyl_lettering_applied_to_rear_car_window.webp",
+      "https://etbaaly.azagency.online/products/sm-vinyl-lettering-vinylbelettering/images/04_07_gallery_2_Vinyl_lettering_on_window.webp",
+      "https://etbaaly.azagency.online/products/sm-vinyl-lettering-vinylbelettering/images/05_08_gallery_3_Vinyl_lettering_applied_to_mugs.webp"
+    ],
+    "description": "حروف ونصوص فيكتور مفرغة على الفينيل الملون للافتات والمكاتب وزجاج المحلات والسيارات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-vinyl-lettering-vinylbelettering",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-vinyl-lettering-vinylbelettering/",
+      "priceCurrency": "EGP",
+      "price": 25,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_vinyl-lettering.webp",
+      "relativePath": "images/01_01_index_vinyl-lettering.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/18_vinyl-lettering_vinylbelettering/01_index_vinyl-lettering.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 8.2,
+      "altText": "حروف وأرقام فينيل مقصوصة (Vinyl Lettering) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_vinyl-lettering.webp",
+      "relativePath": "images/02_02_cover_vinyl-lettering.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/18_vinyl-lettering_vinylbelettering/02_cover_vinyl-lettering.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1200,
+      "height": 628,
+      "sizeKb": 33,
+      "altText": "حروف وأرقام فينيل مقصوصة (Vinyl Lettering) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Vinyl_lettering_applied_to_rear_car_window.webp",
+      "relativePath": "images/03_06_gallery_1_Vinyl_lettering_applied_to_rear_car_window.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/18_vinyl-lettering_vinylbelettering/06_gallery_1_Vinyl_lettering_applied_to_rear_car_window.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 15.9,
+      "altText": "حروف وأرقام فينيل مقصوصة (Vinyl Lettering) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Vinyl_lettering_on_window.webp",
+      "relativePath": "images/04_07_gallery_2_Vinyl_lettering_on_window.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/18_vinyl-lettering_vinylbelettering/07_gallery_2_Vinyl_lettering_on_window.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 22.9,
+      "altText": "حروف وأرقام فينيل مقصوصة (Vinyl Lettering) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Vinyl_lettering_applied_to_mugs.webp",
+      "relativePath": "images/05_08_gallery_3_Vinyl_lettering_applied_to_mugs.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/18_vinyl-lettering_vinylbelettering/08_gallery_3_Vinyl_lettering_applied_to_mugs.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 25.1,
+      "altText": "حروف وأرقام فينيل مقصوصة (Vinyl Lettering) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

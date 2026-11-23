@@ -22,12 +22,11 @@ export default function AuthModal() {
 
   React.useEffect(() => {
     const isLocal =
-      process.env.NODE_ENV === "development" ||
-      (typeof window !== "undefined" &&
-        (window.location.hostname === "localhost" ||
-          window.location.hostname === "127.0.0.1" ||
-          window.location.hostname.endsWith(".local") ||
-          window.location.search.includes("dev_demo=true")));
+      process.env.NODE_ENV === "development" &&
+      typeof window !== "undefined" &&
+      (window.location.hostname === "localhost" ||
+        window.location.hostname === "127.0.0.1" ||
+        window.location.hostname.endsWith(".local"));
 
     setIsLocalDev(Boolean(isLocal));
   }, []);

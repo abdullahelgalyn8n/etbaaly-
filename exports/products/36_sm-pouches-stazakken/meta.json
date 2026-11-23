@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-pouches-stazakken",
+  "slug": "sm-pouches-stazakken",
+  "title": "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches)",
+  "category": "علب وتغليف",
+  "categorySlug": "packaging",
+  "subCategory": "أكياس ستاند باوتش",
+  "subCategorySlug": "pouches",
+  "basePrice": 12,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "أغذية وقهوة ☕",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-pouches-stazakken/",
+    "route": "/products/sm-pouches-stazakken"
+  },
+  "seo": {
+    "metaTitle": "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "أكياس وقوف عمودية محكمة الإغلاق بسحاب زيبر وصمام نضارة وطباعة كاملة 360 درجة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches)",
+      "علب وتغليف",
+      "أكياس ستاند باوتش",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "أكياس وقوف عمودية محكمة الإغلاق بسحاب زيبر وصمام نضارة وطباعة كاملة 360 درجة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-pouches-stazakken/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-pouches-stazakken/images/01_01_index_Pouches.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "أكياس وقوف عمودية محكمة الإغلاق بسحاب زيبر وصمام نضارة وطباعة كاملة 360 درجة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-pouches-stazakken/images/01_01_index_Pouches.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-pouches-stazakken/images/01_01_index_Pouches.webp",
+      "https://etbaaly.azagency.online/products/sm-pouches-stazakken/images/02_02_cover_Pouches.webp",
+      "https://etbaaly.azagency.online/products/sm-pouches-stazakken/images/03_06_gallery_1_Stand-up_pouches.webp",
+      "https://etbaaly.azagency.online/products/sm-pouches-stazakken/images/04_07_gallery_2_Stand-up_pouches.webp",
+      "https://etbaaly.azagency.online/products/sm-pouches-stazakken/images/05_08_gallery_3_Stand-up_pouches.webp"
+    ],
+    "description": "أكياس وقوف عمودية محكمة الإغلاق بسحاب زيبر وصمام نضارة وطباعة كاملة 360 درجة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-pouches-stazakken",
+    "category": "علب وتغليف",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-pouches-stazakken/",
+      "priceCurrency": "EGP",
+      "price": 12,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_Pouches.webp",
+      "relativePath": "images/01_01_index_Pouches.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/05_Pouches_stazakken/01_index_Pouches.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 4.6,
+      "altText": "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_Pouches.webp",
+      "relativePath": "images/02_02_cover_Pouches.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/05_Pouches_stazakken/02_cover_Pouches.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 594,
+      "sizeKb": 60,
+      "altText": "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Stand-up_pouches.webp",
+      "relativePath": "images/03_06_gallery_1_Stand-up_pouches.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/05_Pouches_stazakken/06_gallery_1_Stand-up_pouches.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 3402,
+      "height": 2268,
+      "sizeKb": 122.5,
+      "altText": "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Stand-up_pouches.webp",
+      "relativePath": "images/04_07_gallery_2_Stand-up_pouches.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/05_Pouches_stazakken/07_gallery_2_Stand-up_pouches.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 4767,
+      "height": 3178,
+      "sizeKb": 726.7,
+      "altText": "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Stand-up_pouches.webp",
+      "relativePath": "images/05_08_gallery_3_Stand-up_pouches.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/05_Pouches_stazakken/08_gallery_3_Stand-up_pouches.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 5270,
+      "height": 3513,
+      "sizeKb": 1123.1,
+      "altText": "أكياس ستاند باوتش للأغذية والقهوة (Stand Up Pouches) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "sm-prod-custom-hoodies-gepersonaliseerde-hoodies",
+  "slug": "sm-custom-hoodies-gepersonaliseerde-hoodies",
+  "title": "هوديز وسويت شيرت قطن ميلتون فاخر (Custom Oversized Hoodie)",
+  "category": "ملابس وهوديز",
+  "categorySlug": "apparel",
+  "subCategory": "هوديز وسويت شيرت",
+  "subCategorySlug": "hoodies",
+  "basePrice": 340,
+  "currency": "EGP",
+  "turnaround": "2 - 4 أيام عمل",
+  "badge": "الأكثر طلباً 🔥",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-custom-hoodies-gepersonaliseerde-hoodies/",
+    "route": "/products/sm-custom-hoodies-gepersonaliseerde-hoodies"
+  },
+  "seo": {
+    "metaTitle": "هوديز وسويت شيرت قطن ميلتون فاخر (Custom Oversized Hoodie) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "هودي قطن مصري ميلتون 400 جم ثقيل مع بطانة دافئة وجيب كانغارو وطباعة DTF مباشرة على الصدر والظهر بدقة 300 DPI. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "هوديز وسويت شيرت قطن ميلتون فاخر (Custom Oversized Hoodie)",
+      "ملابس وهوديز",
+      "هوديز وسويت شيرت",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "هوديز وسويت شيرت قطن ميلتون فاخر (Custom Oversized Hoodie) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "هودي قطن مصري ميلتون 400 جم ثقيل مع بطانة دافئة وجيب كانغارو وطباعة DTF مباشرة على الصدر والظهر بدقة 300 DPI. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-custom-hoodies-gepersonaliseerde-hoodies/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-custom-hoodies-gepersonaliseerde-hoodies/images/01_01_index_custom-hoodies-az.webp",
+    "og:image:width": 480,
+    "og:image:height": 408,
+    "og:image:type": "image/webp",
+    "og:image:alt": "هوديز وسويت شيرت قطن ميلتون فاخر (Custom Oversized Hoodie) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "هوديز وسويت شيرت قطن ميلتون فاخر (Custom Oversized Hoodie) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "هودي قطن مصري ميلتون 400 جم ثقيل مع بطانة دافئة وجيب كانغارو وطباعة DTF مباشرة على الصدر والظهر بدقة 300 DPI. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-custom-hoodies-gepersonaliseerde-hoodies/images/01_01_index_custom-hoodies-az.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "هوديز وسويت شيرت قطن ميلتون فاخر (Custom Oversized Hoodie)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-custom-hoodies-gepersonaliseerde-hoodies/images/01_01_index_custom-hoodies-az.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-hoodies-gepersonaliseerde-hoodies/images/02_06_gallery_1_custom-hoodies-01.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-hoodies-gepersonaliseerde-hoodies/images/03_07_gallery_2_custom-hoodies-02.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-hoodies-gepersonaliseerde-hoodies/images/04_08_gallery_3_custom-hoodies-03.webp"
+    ],
+    "description": "هودي قطن مصري ميلتون 400 جم ثقيل مع بطانة دافئة وجيب كانغارو وطباعة DTF مباشرة على الصدر والظهر بدقة 300 DPI. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-custom-hoodies-gepersonaliseerde-hoodies",
+    "category": "ملابس وهوديز",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-custom-hoodies-gepersonaliseerde-hoodies/",
+      "priceCurrency": "EGP",
+      "price": 340,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 4,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_custom-hoodies-az.webp",
+      "relativePath": "images/01_01_index_custom-hoodies-az.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/03_custom-hoodies_gepersonaliseerde-hoodies/01_index_custom-hoodies-az.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 480,
+      "height": 408,
+      "sizeKb": 17,
+      "altText": "هوديز وسويت شيرت قطن ميلتون فاخر (Custom Oversized Hoodie) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_06_gallery_1_custom-hoodies-01.webp",
+      "relativePath": "images/02_06_gallery_1_custom-hoodies-01.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/03_custom-hoodies_gepersonaliseerde-hoodies/06_gallery_1_custom-hoodies-01.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1216,
+      "height": 784,
+      "sizeKb": 83.1,
+      "altText": "هوديز وسويت شيرت قطن ميلتون فاخر (Custom Oversized Hoodie) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_07_gallery_2_custom-hoodies-02.webp",
+      "relativePath": "images/03_07_gallery_2_custom-hoodies-02.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/03_custom-hoodies_gepersonaliseerde-hoodies/07_gallery_2_custom-hoodies-02.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 640,
+      "height": 360,
+      "sizeKb": 46.8,
+      "altText": "هوديز وسويت شيرت قطن ميلتون فاخر (Custom Oversized Hoodie) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_08_gallery_3_custom-hoodies-03.webp",
+      "relativePath": "images/04_08_gallery_3_custom-hoodies-03.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/03_custom-hoodies_gepersonaliseerde-hoodies/08_gallery_3_custom-hoodies-03.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 640,
+      "height": 360,
+      "sizeKb": 37.7,
+      "altText": "هوديز وسويت شيرت قطن ميلتون فاخر (Custom Oversized Hoodie) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    }
+  ]
+}

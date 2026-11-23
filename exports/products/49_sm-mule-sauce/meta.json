@@ -1,0 +1,130 @@
+{
+  "id": "sm-prod-mule-sauce",
+  "slug": "sm-mule-sauce",
+  "title": "صوص ميول سوس الحار الأصلي (Mule Sauce Original)",
+  "category": "هدايا شخصية وحفر ليزر",
+  "categorySlug": "buttons",
+  "subCategory": "مغناطيس وتذكارات",
+  "subCategorySlug": "magnets",
+  "basePrice": 75,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "نكهة أصلية بريميوم 🔥",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-mule-sauce/",
+    "route": "/products/sm-mule-sauce"
+  },
+  "seo": {
+    "metaTitle": "صوص ميول سوس الحار الأصلي (Mule Sauce Original) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "الصلصة الحارة المميزة الشهيرة المصنوعة بمزيج متقن من الشطة والفلفل الفاخر، نكهة لا تُقاوم مصممة لإضفاء البهجة على اجتماعات العمل والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "صوص ميول سوس الحار الأصلي (Mule Sauce Original)",
+      "هدايا شخصية وحفر ليزر",
+      "مغناطيس وتذكارات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "صوص ميول سوس الحار الأصلي (Mule Sauce Original) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "الصلصة الحارة المميزة الشهيرة المصنوعة بمزيج متقن من الشطة والفلفل الفاخر، نكهة لا تُقاوم مصممة لإضفاء البهجة على اجتماعات العمل والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-mule-sauce/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-mule-sauce/images/01_index.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "صوص ميول سوس الحار الأصلي (Mule Sauce Original) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "صوص ميول سوس الحار الأصلي (Mule Sauce Original) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "الصلصة الحارة المميزة الشهيرة المصنوعة بمزيج متقن من الشطة والفلفل الفاخر، نكهة لا تُقاوم مصممة لإضفاء البهجة على اجتماعات العمل والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-mule-sauce/images/01_index.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "صوص ميول سوس الحار الأصلي (Mule Sauce Original)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-mule-sauce/images/01_index.webp",
+      "https://etbaaly.azagency.online/products/sm-mule-sauce/images/02_cover.webp",
+      "https://etbaaly.azagency.online/products/sm-mule-sauce/images/03_gallery_1.webp",
+      "https://etbaaly.azagency.online/products/sm-mule-sauce/images/04_gallery_2.webp"
+    ],
+    "description": "الصلصة الحارة المميزة الشهيرة المصنوعة بمزيج متقن من الشطة والفلفل الفاخر، نكهة لا تُقاوم مصممة لإضفاء البهجة على اجتماعات العمل والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-mule-sauce",
+    "category": "هدايا شخصية وحفر ليزر",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-mule-sauce/",
+      "priceCurrency": "EGP",
+      "price": 75,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 4,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_index.webp",
+      "relativePath": "images/01_index.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/09_mule-sauce/index.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 8.5,
+      "altText": "صوص ميول سوس الحار الأصلي (Mule Sauce Original) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_cover.webp",
+      "relativePath": "images/02_cover.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/09_mule-sauce/cover.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 2000,
+      "height": 1490,
+      "sizeKb": 94.9,
+      "altText": "صوص ميول سوس الحار الأصلي (Mule Sauce Original) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_gallery_1.webp",
+      "relativePath": "images/03_gallery_1.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/09_mule-sauce/gallery_1.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 700,
+      "height": 1470,
+      "sizeKb": 71,
+      "altText": "صوص ميول سوس الحار الأصلي (Mule Sauce Original) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_gallery_2.webp",
+      "relativePath": "images/04_gallery_2.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/09_mule-sauce/gallery_2.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 780,
+      "height": 1515,
+      "sizeKb": 65.6,
+      "altText": "صوص ميول سوس الحار الأصلي (Mule Sauce Original) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "sm-prod-custom-t-shirts-t-shirts-bedrukken",
+  "slug": "sm-custom-t-shirts-t-shirts-bedrukken",
+  "title": "تيشيرت قطن كلاسيك فاخر مطبوع (Custom Classic T-Shirt)",
+  "category": "ملابس وهوديز",
+  "categorySlug": "apparel",
+  "subCategory": "تيشيرتات وبولو",
+  "subCategorySlug": "t-shirts",
+  "basePrice": 150,
+  "currency": "EGP",
+  "turnaround": "2 - 4 أيام عمل",
+  "badge": "قطن مصري 100% ⭐",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-custom-t-shirts-t-shirts-bedrukken/",
+    "route": "/products/sm-custom-t-shirts-t-shirts-bedrukken"
+  },
+  "seo": {
+    "metaTitle": "تيشيرت قطن كلاسيك فاخر مطبوع (Custom Classic T-Shirt) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "تيشيرت قطن مصري 100% ناعم ومريح مناسب لليونيفورم والبراندات والاستخدام اليومي، مع طباعة ألوان كاملة وثابتة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "تيشيرت قطن كلاسيك فاخر مطبوع (Custom Classic T-Shirt)",
+      "ملابس وهوديز",
+      "تيشيرتات وبولو",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "تيشيرت قطن كلاسيك فاخر مطبوع (Custom Classic T-Shirt) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "تيشيرت قطن مصري 100% ناعم ومريح مناسب لليونيفورم والبراندات والاستخدام اليومي، مع طباعة ألوان كاملة وثابتة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-custom-t-shirts-t-shirts-bedrukken/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-custom-t-shirts-t-shirts-bedrukken/images/01_01_index_custom-t-shirts.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "تيشيرت قطن كلاسيك فاخر مطبوع (Custom Classic T-Shirt) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "تيشيرت قطن كلاسيك فاخر مطبوع (Custom Classic T-Shirt) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "تيشيرت قطن مصري 100% ناعم ومريح مناسب لليونيفورم والبراندات والاستخدام اليومي، مع طباعة ألوان كاملة وثابتة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-custom-t-shirts-t-shirts-bedrukken/images/01_01_index_custom-t-shirts.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "تيشيرت قطن كلاسيك فاخر مطبوع (Custom Classic T-Shirt)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-custom-t-shirts-t-shirts-bedrukken/images/01_01_index_custom-t-shirts.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-t-shirts-t-shirts-bedrukken/images/02_06_gallery_1_custom-t-shirts-01.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-t-shirts-t-shirts-bedrukken/images/03_07_gallery_2_custom-t-shirts-02.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-t-shirts-t-shirts-bedrukken/images/04_08_gallery_3_custom-t-shirts-03.webp"
+    ],
+    "description": "تيشيرت قطن مصري 100% ناعم ومريح مناسب لليونيفورم والبراندات والاستخدام اليومي، مع طباعة ألوان كاملة وثابتة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-custom-t-shirts-t-shirts-bedrukken",
+    "category": "ملابس وهوديز",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-custom-t-shirts-t-shirts-bedrukken/",
+      "priceCurrency": "EGP",
+      "price": 150,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 4,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_custom-t-shirts.webp",
+      "relativePath": "images/01_01_index_custom-t-shirts.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/04_custom-t-shirts_t-shirts-bedrukken/01_index_custom-t-shirts.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 7.2,
+      "altText": "تيشيرت قطن كلاسيك فاخر مطبوع (Custom Classic T-Shirt) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_06_gallery_1_custom-t-shirts-01.webp",
+      "relativePath": "images/02_06_gallery_1_custom-t-shirts-01.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/04_custom-t-shirts_t-shirts-bedrukken/06_gallery_1_custom-t-shirts-01.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 88.3,
+      "altText": "تيشيرت قطن كلاسيك فاخر مطبوع (Custom Classic T-Shirt) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_07_gallery_2_custom-t-shirts-02.webp",
+      "relativePath": "images/03_07_gallery_2_custom-t-shirts-02.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/04_custom-t-shirts_t-shirts-bedrukken/07_gallery_2_custom-t-shirts-02.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 89.9,
+      "altText": "تيشيرت قطن كلاسيك فاخر مطبوع (Custom Classic T-Shirt) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_08_gallery_3_custom-t-shirts-03.webp",
+      "relativePath": "images/04_08_gallery_3_custom-t-shirts-03.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/04_custom-t-shirts_t-shirts-bedrukken/08_gallery_3_custom-t-shirts-03.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 110.9,
+      "altText": "تيشيرت قطن كلاسيك فاخر مطبوع (Custom Classic T-Shirt) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    }
+  ]
+}

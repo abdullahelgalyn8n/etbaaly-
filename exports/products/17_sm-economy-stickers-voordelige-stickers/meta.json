@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-economy-stickers-voordelige-stickers",
+  "slug": "sm-economy-stickers-voordelige-stickers",
+  "title": "استيكرات اقتصادية للكميات (Economy Stickers)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "باقات وتوفير كميات",
+  "subCategorySlug": "packs",
+  "basePrice": 5,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "توفير كميات 💰",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-economy-stickers-voordelige-stickers/",
+    "route": "/products/sm-economy-stickers-voordelige-stickers"
+  },
+  "seo": {
+    "metaTitle": "استيكرات اقتصادية للكميات (Economy Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "أفضل خيار اقتصادي لتوزيعات الفعاليات والحملات الترويجية الكبرى بجودة فينيل ممتازة وتكلفة موفرة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات اقتصادية للكميات (Economy Stickers)",
+      "استيكرات",
+      "باقات وتوفير كميات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات اقتصادية للكميات (Economy Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "أفضل خيار اقتصادي لتوزيعات الفعاليات والحملات الترويجية الكبرى بجودة فينيل ممتازة وتكلفة موفرة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-economy-stickers-voordelige-stickers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-economy-stickers-voordelige-stickers/images/01_01_index_economy-stickers.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات اقتصادية للكميات (Economy Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات اقتصادية للكميات (Economy Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "أفضل خيار اقتصادي لتوزيعات الفعاليات والحملات الترويجية الكبرى بجودة فينيل ممتازة وتكلفة موفرة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-economy-stickers-voordelige-stickers/images/01_01_index_economy-stickers.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات اقتصادية للكميات (Economy Stickers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-economy-stickers-voordelige-stickers/images/01_01_index_economy-stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-economy-stickers-voordelige-stickers/images/02_02_cover_economy-stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-economy-stickers-voordelige-stickers/images/03_06_gallery_1_Economy_stickers_gallery_image_1.webp",
+      "https://etbaaly.azagency.online/products/sm-economy-stickers-voordelige-stickers/images/04_07_gallery_2_Economy_stickers_gallery_image_2.webp",
+      "https://etbaaly.azagency.online/products/sm-economy-stickers-voordelige-stickers/images/05_08_gallery_3_Economy_stickers_gallery_image_3.webp"
+    ],
+    "description": "أفضل خيار اقتصادي لتوزيعات الفعاليات والحملات الترويجية الكبرى بجودة فينيل ممتازة وتكلفة موفرة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-economy-stickers-voordelige-stickers",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-economy-stickers-voordelige-stickers/",
+      "priceCurrency": "EGP",
+      "price": 5,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_economy-stickers.webp",
+      "relativePath": "images/01_01_index_economy-stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/11_economy-stickers_voordelige-stickers/01_index_economy-stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 12.1,
+      "altText": "استيكرات اقتصادية للكميات (Economy Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_economy-stickers.webp",
+      "relativePath": "images/02_02_cover_economy-stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/11_economy-stickers_voordelige-stickers/02_cover_economy-stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 713,
+      "sizeKb": 77.5,
+      "altText": "استيكرات اقتصادية للكميات (Economy Stickers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Economy_stickers_gallery_image_1.webp",
+      "relativePath": "images/03_06_gallery_1_Economy_stickers_gallery_image_1.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/11_economy-stickers_voordelige-stickers/06_gallery_1_Economy_stickers_gallery_image_1.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1216,
+      "height": 784,
+      "sizeKb": 60.2,
+      "altText": "استيكرات اقتصادية للكميات (Economy Stickers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Economy_stickers_gallery_image_2.webp",
+      "relativePath": "images/04_07_gallery_2_Economy_stickers_gallery_image_2.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/11_economy-stickers_voordelige-stickers/07_gallery_2_Economy_stickers_gallery_image_2.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 840,
+      "height": 540,
+      "sizeKb": 68.3,
+      "altText": "استيكرات اقتصادية للكميات (Economy Stickers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Economy_stickers_gallery_image_3.webp",
+      "relativePath": "images/05_08_gallery_3_Economy_stickers_gallery_image_3.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/11_economy-stickers_voordelige-stickers/08_gallery_3_Economy_stickers_gallery_image_3.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 840,
+      "height": 540,
+      "sizeKb": 93.9,
+      "altText": "استيكرات اقتصادية للكميات (Economy Stickers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

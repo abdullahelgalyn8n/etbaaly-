@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
+import { useSearchParams, useRouter } from "next/navigation";
 import { useAuth } from "@/context/AuthContext";
 import { Check } from "lucide-react";
 import AdminWelcomePanel from "@/components/admin/dashboard/AdminWelcomePanel";
@@ -16,10 +16,11 @@ import AdminDashboardHeader from "@/components/admin/dashboard/AdminDashboardHea
 import AdminNotificationsWidget from "@/components/admin/dashboard/AdminNotificationsWidget";
 
 function WPAdminDashboardContent() {
+  const router = useRouter();
   const searchParams = useSearchParams();
   const tabParam = searchParams.get("tab");
 
-  const { isAuthenticated, isAdmin, switchRole } = useAuth();
+  const { isAuthenticated, isAdmin } = useAuth();
   const [activeTab, setActiveTab] = useState<string>(tabParam || "dashboard");
   const [showWelcomePanel, setShowWelcomePanel] = useState(true);
 
@@ -61,8 +62,10 @@ function WPAdminDashboardContent() {
   };
 
   useEffect(() => {
-    fetchData();
-  }, []);
+    if (isAuthenticated && isAdmin) {
+      fetchData();
+    }
+  }, [isAuthenticated, isAdmin]);
 
   const handleStatusChange = async (orderId: string, newStatus: string) => {
     setUpdatingOrderId(orderId);
@@ -107,7 +110,7 @@ function WPAdminDashboardContent() {
   };
 
   if (!isAuthenticated || !isAdmin) {
-    return <AdminAccessRestricted onLoginAsAdmin={() => switchRole("admin")} />;
+    return <AdminAccessRestricted onLoginAsAdmin={() => router.push("/login/?redirect=/admin/")} />;
   }
 
   return (

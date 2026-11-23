@@ -1,11 +1,19 @@
 import { NextRequest, NextResponse } from "next/server";
 import { verifyAdminAuth, generateAdminToken } from "@/lib/auth/adminGuard";
+import { verifySessionAuth, generateSessionToken } from "@/lib/auth/sessionGuard";
 
 export async function GET(request: NextRequest) {
-  const auth = verifyAdminAuth(request);
+  const adminAuth = verifyAdminAuth(request);
+  const sessionAuth = verifySessionAuth(request);
+
+  const isAuthenticated = adminAuth.authorized || sessionAuth.authorized;
+  const isAdmin = adminAuth.authorized || sessionAuth.payload?.role === "admin";
+  const user = adminAuth.payload || sessionAuth.payload || null;
+
   return NextResponse.json({
-    isAdmin: auth.authorized,
-    user: auth.payload || null,
+    isAuthenticated,
+    isAdmin,
+    user,
   });
 }
 
@@ -34,10 +42,13 @@ export async function POST(request: NextRequest) {
       };
 
       const token = generateAdminToken(adminUser);
+      const sessionToken = generateSessionToken(adminUser);
       const res = NextResponse.json({
         success: true,
         isAdmin: true,
+        isAuthenticated: true,
         token,
+        sessionToken,
         user: adminUser,
       });
 
@@ -46,17 +57,33 @@ export async function POST(request: NextRequest) {
         path: "/",
         sameSite: "lax",
         maxAge: 7 * 24 * 60 * 60,
+        secure: process.env.NODE_ENV === "production",
+      });
+
+      res.cookies.set("etbaaly_session_token", sessionToken, {
+        httpOnly: true,
+        path: "/",
+        sameSite: "lax",
+        maxAge: 7 * 24 * 60 * 60,
+        secure: process.env.NODE_ENV === "production",
       });
 
       return res;
     }
 
-    // If client role or clearing session
+    // If clearing session
     const res = NextResponse.json({
       success: true,
+      isAuthenticated: false,
       isAdmin: false,
     });
     res.cookies.set("etbaaly_admin_token", "", {
+      httpOnly: true,
+      path: "/",
+      expires: new Date(0),
+      maxAge: 0,
+    });
+    res.cookies.set("etbaaly_session_token", "", {
       httpOnly: true,
       path: "/",
       expires: new Date(0),

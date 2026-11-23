@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { Layers, Eye, Trash2, RefreshCw, Edit3, Image as ImageIcon } from "lucide-react";
+import { AdminProductsTableSkeleton } from "@/components/skeletons/AdminSkeletons";
 
 interface ProductsTableProps {
   loading: boolean;
@@ -18,10 +19,7 @@ export function ProductsTable({
   return (
     <div className="bg-white dark:bg-[#242424] border border-slate-200 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm overflow-x-auto">
       {loading ? (
-        <div className="py-16 text-center text-xs text-slate-500 font-bold space-y-2">
-          <RefreshCw className="w-6 h-6 text-[#c93b41] animate-spin mx-auto" />
-          <div>جاري تحميل منتجات وقوالب المعرض...</div>
-        </div>
+        <AdminProductsTableSkeleton />
       ) : filteredProducts.length === 0 ? (
         <div className="py-16 text-center text-slate-500 dark:text-slate-400 space-y-3">
           <Layers className="w-10 h-10 mx-auto text-slate-300 dark:text-slate-600" />

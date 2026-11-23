@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-acrylic-charms-acryl-bedeltjes",
+  "slug": "sm-acrylic-charms-acryl-bedeltjes",
+  "title": "تشارمز ودلايات أكريليك شفافة (Acrylic Charms)",
+  "category": "تجهيزات مكاتب ويافط",
+  "categorySlug": "acrylics",
+  "subCategory": "ميداليات ودلايات",
+  "subCategorySlug": "charms",
+  "basePrice": 45,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "قص ليزر دقيق 📿",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-acrylic-charms-acryl-bedeltjes/",
+    "route": "/products/sm-acrylic-charms-acryl-bedeltjes"
+  },
+  "seo": {
+    "metaTitle": "تشارمز ودلايات أكريليك شفافة (Acrylic Charms) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "دلايات صغيرة مقصوصة ليزر بأي شكل مع فتحة تعليق، مثالية للإكسسوارات والميداليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "تشارمز ودلايات أكريليك شفافة (Acrylic Charms)",
+      "تجهيزات مكاتب ويافط",
+      "ميداليات ودلايات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "تشارمز ودلايات أكريليك شفافة (Acrylic Charms) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "دلايات صغيرة مقصوصة ليزر بأي شكل مع فتحة تعليق، مثالية للإكسسوارات والميداليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-acrylic-charms-acryl-bedeltjes/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-acrylic-charms-acryl-bedeltjes/images/01_01_index_acrylic-charms.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "تشارمز ودلايات أكريليك شفافة (Acrylic Charms) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "تشارمز ودلايات أكريليك شفافة (Acrylic Charms) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "دلايات صغيرة مقصوصة ليزر بأي شكل مع فتحة تعليق، مثالية للإكسسوارات والميداليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-acrylic-charms-acryl-bedeltjes/images/01_01_index_acrylic-charms.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "تشارمز ودلايات أكريليك شفافة (Acrylic Charms)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-acrylic-charms-acryl-bedeltjes/images/01_01_index_acrylic-charms.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-charms-acryl-bedeltjes/images/02_02_cover_acrylic-charms.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-charms-acryl-bedeltjes/images/03_06_gallery_1_custom_acrylic_charm_for_dog_collars.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-charms-acryl-bedeltjes/images/04_07_gallery_2_a_bunch_of_cute_cartoon_acrylic_charms_.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-charms-acryl-bedeltjes/images/05_08_gallery_3_showing_a_cute_bird_acrylic_charm_necklace.webp"
+    ],
+    "description": "دلايات صغيرة مقصوصة ليزر بأي شكل مع فتحة تعليق، مثالية للإكسسوارات والميداليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-acrylic-charms-acryl-bedeltjes",
+    "category": "تجهيزات مكاتب ويافط",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-acrylic-charms-acryl-bedeltjes/",
+      "priceCurrency": "EGP",
+      "price": 45,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_acrylic-charms.webp",
+      "relativePath": "images/01_01_index_acrylic-charms.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/01_acrylic-charms_acryl-bedeltjes/01_index_acrylic-charms.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 31.3,
+      "altText": "تشارمز ودلايات أكريليك شفافة (Acrylic Charms) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_acrylic-charms.webp",
+      "relativePath": "images/02_02_cover_acrylic-charms.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/01_acrylic-charms_acryl-bedeltjes/02_cover_acrylic-charms.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 618,
+      "sizeKb": 50.7,
+      "altText": "تشارمز ودلايات أكريليك شفافة (Acrylic Charms) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_custom_acrylic_charm_for_dog_collars.webp",
+      "relativePath": "images/03_06_gallery_1_custom_acrylic_charm_for_dog_collars.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/01_acrylic-charms_acryl-bedeltjes/06_gallery_1_custom_acrylic_charm_for_dog_collars.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 116.4,
+      "altText": "تشارمز ودلايات أكريليك شفافة (Acrylic Charms) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_a_bunch_of_cute_cartoon_acrylic_charms_.webp",
+      "relativePath": "images/04_07_gallery_2_a_bunch_of_cute_cartoon_acrylic_charms_.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/01_acrylic-charms_acryl-bedeltjes/07_gallery_2_a_bunch_of_cute_cartoon_acrylic_charms_.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 148,
+      "altText": "تشارمز ودلايات أكريليك شفافة (Acrylic Charms) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_showing_a_cute_bird_acrylic_charm_necklace.webp",
+      "relativePath": "images/05_08_gallery_3_showing_a_cute_bird_acrylic_charm_necklace.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/01_acrylic-charms_acryl-bedeltjes/08_gallery_3_showing_a_cute_bird_acrylic_charm_necklace.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 97.5,
+      "altText": "تشارمز ودلايات أكريليك شفافة (Acrylic Charms) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

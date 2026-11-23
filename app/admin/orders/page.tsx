@@ -22,6 +22,7 @@ import {
   X,
 } from "lucide-react";
 import { PRINT_SHOP_STAGES } from "@/lib/constants/orderStages";
+import { AdminOrdersTableSkeleton } from "@/components/skeletons/AdminSkeletons";
 
 interface OrderItem {
   id: string;
@@ -327,10 +328,7 @@ export default function AdminOrdersPage() {
       {/* 3. Orders Table */}
       <div className="bg-white dark:bg-[#202227] border border-slate-200 dark:border-white/[0.08] rounded-3xl p-6 shadow-xl overflow-x-auto">
         {loading ? (
-          <div className="py-16 text-center text-slate-500 text-xs font-medium flex flex-col items-center gap-3">
-            <div className="w-7 h-7 border-2 border-[#c93b41] border-t-transparent rounded-full animate-spin" />
-            <span>جاري تحميل أوامر الشغل...</span>
-          </div>
+          <AdminOrdersTableSkeleton />
         ) : filteredOrders.length === 0 ? (
           <div className="py-16 text-center text-slate-500 text-xs font-bold">
             لا توجد أوامر شغل تطابق معايير التصفية المحددة.

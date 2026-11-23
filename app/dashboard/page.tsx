@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
-export const dynamic = "force-static";
+export const dynamic = "force-dynamic";
 import { useAuth } from "@/context/AuthContext";
 import {
   Package,
@@ -25,7 +25,7 @@ import InvoiceModal from "@/components/dashboard/InvoiceModal";
 
 export default function DashboardPage() {
   const router = useRouter();
-  const { user, isAuthenticated, isAdmin, logout, updateProfile, switchRole } = useAuth();
+  const { user, isAuthenticated, isLoading, isAdmin, logout, updateProfile, switchRole } = useAuth();
   const [activeTab, setActiveTab] = useState<"orders" | "quotes" | "shipping" | "designs" | "profile">("orders");
   const [orders, setOrders] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
@@ -33,9 +33,18 @@ export default function DashboardPage() {
   const [selectedInvoiceOrder, setSelectedInvoiceOrder] = useState<any | null>(null);
 
   useEffect(() => {
+    if (!isLoading && !isAuthenticated) {
+      router.replace(`/login/?redirect=${encodeURIComponent("/dashboard/")}`);
+    }
+  }, [isLoading, isAuthenticated, router]);
+
+  useEffect(() => {
+    if (!isAuthenticated || !user) return;
+    const currentUserId = user.id;
+
     async function loadOrders() {
       try {
-        const targetUserId = isAdmin ? "all" : (user?.id || "usr-demo-01");
+        const targetUserId = isAdmin ? "all" : currentUserId;
         const res = await fetch(`/api/orders/?userId=${encodeURIComponent(targetUserId)}`);
         const data = await res.json();
         if (data.success && data.orders) {
@@ -48,7 +57,18 @@ export default function DashboardPage() {
       }
     }
     loadOrders();
-  }, [user?.id, isAdmin]);
+  }, [isAuthenticated, user, isAdmin]);
+
+  if (isLoading || !isAuthenticated) {
+    return (
+      <div className="min-h-screen pt-28 pb-20 px-4 flex flex-col items-center justify-center gap-4">
+        <div className="w-10 h-10 border-3 border-[#c93b41] border-t-transparent rounded-full animate-spin" />
+        <p className="text-sm font-bold text-slate-600 dark:text-slate-300">
+          جاري التحقق من صلاحيات الدخول وتوجيهك لصفحة تسجيل الدخول...
+        </p>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-6">

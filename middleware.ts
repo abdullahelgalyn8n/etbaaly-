@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
+import { isTokenValidInMiddleware } from "@/lib/auth/middlewareAuth";
 
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -34,8 +35,22 @@ export function middleware(request: NextRequest) {
   if (pathname.startsWith("/admin")) {
     const adminToken = request.cookies.get("etbaaly_admin_token")?.value;
 
-    // If no admin token cookie exists, redirect immediately to login
-    if (!adminToken) {
+    // If no valid admin token cookie exists, redirect immediately to login
+    if (!adminToken || !isTokenValidInMiddleware(adminToken)) {
+      const loginUrl = new URL("/login/", request.url);
+      loginUrl.searchParams.set("redirect", pathname);
+      return NextResponse.redirect(loginUrl);
+    }
+  }
+
+  // Protect /dashboard and any sub-routes
+  if (pathname.startsWith("/dashboard")) {
+    const sessionToken =
+      request.cookies.get("etbaaly_session_token")?.value ||
+      request.cookies.get("etbaaly_admin_token")?.value;
+
+    // If no valid session exists, redirect immediately to login
+    if (!sessionToken || !isTokenValidInMiddleware(sessionToken)) {
       const loginUrl = new URL("/login/", request.url);
       loginUrl.searchParams.set("redirect", pathname);
       return NextResponse.redirect(loginUrl);
@@ -48,9 +63,11 @@ export function middleware(request: NextRequest) {
 export const config = {
   matcher: [
     /*
-     * Match ONLY admin routes and sensitive probe paths to protect worker CPU limits
+     * Match admin and dashboard protected routes
      */
     "/admin/:path*",
     "/admin",
+    "/dashboard/:path*",
+    "/dashboard",
   ],
 };

@@ -35,6 +35,7 @@ import {
 import { useAdminNotifications } from "@/context/AdminNotificationContext";
 import { AdminNotification, NotificationType, NotificationPriority } from "@/lib/db/types";
 import { formatRelativeArabicTime } from "@/components/admin/notifications/notificationUtils";
+import { AdminNotificationItemSkeleton } from "@/components/skeletons/AdminSkeletons";
 
 export default function AdminNotificationsPage() {
   const {
@@ -566,9 +567,10 @@ export default function AdminNotificationsPage() {
 
         {/* Content */}
         {isLoading ? (
-          <div className="py-20 text-center text-slate-400">
-            <RotateCw className="w-8 h-8 animate-spin mx-auto mb-3 text-[#c93b41]" />
-            <p className="font-bold text-sm">جاري جلب مركز الإشعارات...</p>
+          <div className="divide-y divide-slate-100 dark:divide-white/5">
+            {Array.from({ length: 5 }).map((_, idx) => (
+              <AdminNotificationItemSkeleton key={idx} />
+            ))}
           </div>
         ) : filteredNotifications.length === 0 ? (
           <div className="py-20 text-center text-slate-400 space-y-4 max-w-md mx-auto">

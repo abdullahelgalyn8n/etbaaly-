@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-static-clings-statische-stickers",
+  "slug": "sm-static-clings-statische-stickers",
+  "title": "استيكرات استاتيك زجاج بدون غراء (Static Clings)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "سيارات وزجاج وواجهات",
+  "subCategorySlug": "cars-windows",
+  "basePrice": 20,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "بدون صمغ 🪟",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-static-clings-statische-stickers/",
+    "route": "/products/sm-static-clings-statische-stickers"
+  },
+  "seo": {
+    "metaTitle": "استيكرات استاتيك زجاج بدون غراء (Static Clings) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "تلتصق بالزجاج عن طريق الكهرباء الاستاتيكية دون أي مادة لاصقة، قابلة للإزالة وإعادة الاستخدام لمرات لا نهائية. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات استاتيك زجاج بدون غراء (Static Clings)",
+      "استيكرات",
+      "سيارات وزجاج وواجهات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات استاتيك زجاج بدون غراء (Static Clings) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "تلتصق بالزجاج عن طريق الكهرباء الاستاتيكية دون أي مادة لاصقة، قابلة للإزالة وإعادة الاستخدام لمرات لا نهائية. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-static-clings-statische-stickers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-static-clings-statische-stickers/images/01_01_index_static-clings.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات استاتيك زجاج بدون غراء (Static Clings) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات استاتيك زجاج بدون غراء (Static Clings) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "تلتصق بالزجاج عن طريق الكهرباء الاستاتيكية دون أي مادة لاصقة، قابلة للإزالة وإعادة الاستخدام لمرات لا نهائية. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-static-clings-statische-stickers/images/01_01_index_static-clings.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات استاتيك زجاج بدون غراء (Static Clings)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-static-clings-statische-stickers/images/01_01_index_static-clings.webp",
+      "https://etbaaly.azagency.online/products/sm-static-clings-statische-stickers/images/02_02_cover_static-clings.webp",
+      "https://etbaaly.azagency.online/products/sm-static-clings-statische-stickers/images/03_06_gallery_1_Window_clings_on_storefront.webp",
+      "https://etbaaly.azagency.online/products/sm-static-clings-statische-stickers/images/04_07_gallery_2_Window_cling_advertising.webp",
+      "https://etbaaly.azagency.online/products/sm-static-clings-statische-stickers/images/05_08_gallery_3_Window_cling_on_window.webp"
+    ],
+    "description": "تلتصق بالزجاج عن طريق الكهرباء الاستاتيكية دون أي مادة لاصقة، قابلة للإزالة وإعادة الاستخدام لمرات لا نهائية. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-static-clings-statische-stickers",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-static-clings-statische-stickers/",
+      "priceCurrency": "EGP",
+      "price": 20,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_static-clings.webp",
+      "relativePath": "images/01_01_index_static-clings.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/15_static-clings_statische-stickers/01_index_static-clings.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 11.6,
+      "altText": "استيكرات استاتيك زجاج بدون غراء (Static Clings) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_static-clings.webp",
+      "relativePath": "images/02_02_cover_static-clings.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/15_static-clings_statische-stickers/02_cover_static-clings.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 713,
+      "sizeKb": 40.4,
+      "altText": "استيكرات استاتيك زجاج بدون غراء (Static Clings) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Window_clings_on_storefront.webp",
+      "relativePath": "images/03_06_gallery_1_Window_clings_on_storefront.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/15_static-clings_statische-stickers/06_gallery_1_Window_clings_on_storefront.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 23.2,
+      "altText": "استيكرات استاتيك زجاج بدون غراء (Static Clings) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Window_cling_advertising.webp",
+      "relativePath": "images/04_07_gallery_2_Window_cling_advertising.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/15_static-clings_statische-stickers/07_gallery_2_Window_cling_advertising.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 16.7,
+      "altText": "استيكرات استاتيك زجاج بدون غراء (Static Clings) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Window_cling_on_window.webp",
+      "relativePath": "images/05_08_gallery_3_Window_cling_on_window.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/15_static-clings_statische-stickers/08_gallery_3_Window_cling_on_window.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 18.1,
+      "altText": "استيكرات استاتيك زجاج بدون غراء (Static Clings) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

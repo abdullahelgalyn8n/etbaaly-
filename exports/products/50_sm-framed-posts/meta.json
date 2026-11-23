@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-framed-posts",
+  "slug": "sm-framed-posts",
+  "title": "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts)",
+  "category": "تجهيزات مكاتب ويافط",
+  "categorySlug": "acrylics",
+  "subCategory": "يافطات مكاتب 3D",
+  "subCategorySlug": "signs",
+  "basePrice": 195,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "توثيق التغريدات والإنجازات 🖼️",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-framed-posts/",
+    "route": "/products/sm-framed-posts"
+  },
+  "seo": {
+    "metaTitle": "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "حوّل أفضل منشوراتك وتغريداتك على منصات التواصل الاجتماعي إلى قطع فنية مودرن داخل إطار خشبي أنيق مع زجاج شفاف فائق النقاء، لتوثيق إنجازاتك في المكتب والاستوديو. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts)",
+      "تجهيزات مكاتب ويافط",
+      "يافطات مكاتب 3D",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "حوّل أفضل منشوراتك وتغريداتك على منصات التواصل الاجتماعي إلى قطع فنية مودرن داخل إطار خشبي أنيق مع زجاج شفاف فائق النقاء، لتوثيق إنجازاتك في المكتب والاستوديو. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-framed-posts/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-framed-posts/images/01_index.webp",
+    "og:image:width": 600,
+    "og:image:height": 510,
+    "og:image:type": "image/webp",
+    "og:image:alt": "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "حوّل أفضل منشوراتك وتغريداتك على منصات التواصل الاجتماعي إلى قطع فنية مودرن داخل إطار خشبي أنيق مع زجاج شفاف فائق النقاء، لتوثيق إنجازاتك في المكتب والاستوديو. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-framed-posts/images/01_index.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-framed-posts/images/01_index.webp",
+      "https://etbaaly.azagency.online/products/sm-framed-posts/images/02_cover.webp",
+      "https://etbaaly.azagency.online/products/sm-framed-posts/images/03_gallery_1.webp",
+      "https://etbaaly.azagency.online/products/sm-framed-posts/images/04_gallery_2.webp",
+      "https://etbaaly.azagency.online/products/sm-framed-posts/images/05_gallery_3.webp"
+    ],
+    "description": "حوّل أفضل منشوراتك وتغريداتك على منصات التواصل الاجتماعي إلى قطع فنية مودرن داخل إطار خشبي أنيق مع زجاج شفاف فائق النقاء، لتوثيق إنجازاتك في المكتب والاستوديو. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-framed-posts",
+    "category": "تجهيزات مكاتب ويافط",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-framed-posts/",
+      "priceCurrency": "EGP",
+      "price": 195,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_index.webp",
+      "relativePath": "images/01_index.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/10_framed-posts/index.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 600,
+      "height": 510,
+      "sizeKb": 12.8,
+      "altText": "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_cover.webp",
+      "relativePath": "images/02_cover.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/10_framed-posts/cover.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1200,
+      "height": 630,
+      "sizeKb": 50.7,
+      "altText": "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_gallery_1.webp",
+      "relativePath": "images/03_gallery_1.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/10_framed-posts/gallery_1.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1320,
+      "height": 880,
+      "sizeKb": 69.6,
+      "altText": "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_gallery_2.webp",
+      "relativePath": "images/04_gallery_2.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/10_framed-posts/gallery_2.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 602,
+      "height": 476,
+      "sizeKb": 44.9,
+      "altText": "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_gallery_3.webp",
+      "relativePath": "images/05_gallery_3.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/10_framed-posts/gallery_3.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 602,
+      "height": 476,
+      "sizeKb": 54,
+      "altText": "بوستات وتغريدات مؤطرة فاخرة (Framed Social Posts) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

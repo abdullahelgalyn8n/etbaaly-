@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-pkg-tp-verpakkingstape",
+  "slug": "sm-pkg-tp-verpakkingstape",
+  "title": "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape)",
+  "category": "علب وتغليف",
+  "categorySlug": "packaging",
+  "subCategory": "أشرطة لاصقة وتيب",
+  "subCategorySlug": "tape",
+  "basePrice": 85,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "أمان وشياكة 📦",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-pkg-tp-verpakkingstape/",
+    "route": "/products/sm-pkg-tp-verpakkingstape"
+  },
+  "seo": {
+    "metaTitle": "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "شريط لاصق مقوى بطباعة علامتك التجارية وألوانك لإغلاق كراتين الشحن باحترافية. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape)",
+      "علب وتغليف",
+      "أشرطة لاصقة وتيب",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "شريط لاصق مقوى بطباعة علامتك التجارية وألوانك لإغلاق كراتين الشحن باحترافية. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-pkg-tp-verpakkingstape/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-pkg-tp-verpakkingstape/images/01_01_index_pkg-tp.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "شريط لاصق مقوى بطباعة علامتك التجارية وألوانك لإغلاق كراتين الشحن باحترافية. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-pkg-tp-verpakkingstape/images/01_01_index_pkg-tp.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-pkg-tp-verpakkingstape/images/01_01_index_pkg-tp.webp",
+      "https://etbaaly.azagency.online/products/sm-pkg-tp-verpakkingstape/images/02_02_cover_pkg-tp.webp",
+      "https://etbaaly.azagency.online/products/sm-pkg-tp-verpakkingstape/images/03_06_gallery_1_Rolls_of_packaging_tape.webp",
+      "https://etbaaly.azagency.online/products/sm-pkg-tp-verpakkingstape/images/04_07_gallery_2_Packaging_tape_sealing_cardboard_box.webp",
+      "https://etbaaly.azagency.online/products/sm-pkg-tp-verpakkingstape/images/05_08_gallery_3_Custom_packaging_tape_to_seal_packages.webp"
+    ],
+    "description": "شريط لاصق مقوى بطباعة علامتك التجارية وألوانك لإغلاق كراتين الشحن باحترافية. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-pkg-tp-verpakkingstape",
+    "category": "علب وتغليف",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-pkg-tp-verpakkingstape/",
+      "priceCurrency": "EGP",
+      "price": 85,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_pkg-tp.webp",
+      "relativePath": "images/01_01_index_pkg-tp.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/03_pkg-tp_verpakkingstape/01_index_pkg-tp.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 12.3,
+      "altText": "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_pkg-tp.webp",
+      "relativePath": "images/02_02_cover_pkg-tp.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/03_pkg-tp_verpakkingstape/02_cover_pkg-tp.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 580,
+      "sizeKb": 72,
+      "altText": "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Rolls_of_packaging_tape.webp",
+      "relativePath": "images/03_06_gallery_1_Rolls_of_packaging_tape.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/03_pkg-tp_verpakkingstape/06_gallery_1_Rolls_of_packaging_tape.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 175.4,
+      "altText": "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Packaging_tape_sealing_cardboard_box.webp",
+      "relativePath": "images/04_07_gallery_2_Packaging_tape_sealing_cardboard_box.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/03_pkg-tp_verpakkingstape/07_gallery_2_Packaging_tape_sealing_cardboard_box.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 156.5,
+      "altText": "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Custom_packaging_tape_to_seal_packages.webp",
+      "relativePath": "images/05_08_gallery_3_Custom_packaging_tape_to_seal_packages.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/03_pkg-tp_verpakkingstape/08_gallery_3_Custom_packaging_tape_to_seal_packages.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 111.3,
+      "altText": "شريط تغليف كرتون لاصق مطبوع (Custom Packaging Tape) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

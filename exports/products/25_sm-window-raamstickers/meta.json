@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-window-raamstickers",
+  "slug": "sm-window-raamstickers",
+  "title": "استيكرات واجهات زجاجية ومتاجر (Window Graphics)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "سيارات وزجاج وواجهات",
+  "subCategorySlug": "cars-windows",
+  "basePrice": 35,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "واجهات محلات 🏢",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-window-raamstickers/",
+    "route": "/products/sm-window-raamstickers"
+  },
+  "seo": {
+    "metaTitle": "استيكرات واجهات زجاجية ومتاجر (Window Graphics) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "استيكرات فينيل كبيرة مخصصة لواجهات المحلات والمولات مع لصق داخلي أو خارجي وحماية ضد الشمس. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات واجهات زجاجية ومتاجر (Window Graphics)",
+      "استيكرات",
+      "سيارات وزجاج وواجهات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات واجهات زجاجية ومتاجر (Window Graphics) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "استيكرات فينيل كبيرة مخصصة لواجهات المحلات والمولات مع لصق داخلي أو خارجي وحماية ضد الشمس. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-window-raamstickers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-window-raamstickers/images/01_01_index_window.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات واجهات زجاجية ومتاجر (Window Graphics) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات واجهات زجاجية ومتاجر (Window Graphics) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "استيكرات فينيل كبيرة مخصصة لواجهات المحلات والمولات مع لصق داخلي أو خارجي وحماية ضد الشمس. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-window-raamstickers/images/01_01_index_window.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات واجهات زجاجية ومتاجر (Window Graphics)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-window-raamstickers/images/01_01_index_window.webp",
+      "https://etbaaly.azagency.online/products/sm-window-raamstickers/images/02_02_cover_window.webp",
+      "https://etbaaly.azagency.online/products/sm-window-raamstickers/images/03_06_gallery_1_Custom_front_adhesive_sticker_inside_business_window.webp",
+      "https://etbaaly.azagency.online/products/sm-window-raamstickers/images/04_07_gallery_2_Custom_front_adhesive_stickers_inside_business_window.webp",
+      "https://etbaaly.azagency.online/products/sm-window-raamstickers/images/05_08_gallery_3_Custom_front_adhesive_stickers_inside_car_window.webp"
+    ],
+    "description": "استيكرات فينيل كبيرة مخصصة لواجهات المحلات والمولات مع لصق داخلي أو خارجي وحماية ضد الشمس. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-window-raamstickers",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-window-raamstickers/",
+      "priceCurrency": "EGP",
+      "price": 35,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_window.webp",
+      "relativePath": "images/01_01_index_window.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/19_window_raamstickers/01_index_window.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 14.5,
+      "altText": "استيكرات واجهات زجاجية ومتاجر (Window Graphics) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_window.webp",
+      "relativePath": "images/02_02_cover_window.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/19_window_raamstickers/02_cover_window.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 713,
+      "sizeKb": 42.7,
+      "altText": "استيكرات واجهات زجاجية ومتاجر (Window Graphics) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Custom_front_adhesive_sticker_inside_business_window.webp",
+      "relativePath": "images/03_06_gallery_1_Custom_front_adhesive_sticker_inside_business_window.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/19_window_raamstickers/06_gallery_1_Custom_front_adhesive_sticker_inside_business_window.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 30.8,
+      "altText": "استيكرات واجهات زجاجية ومتاجر (Window Graphics) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Custom_front_adhesive_stickers_inside_business_window.webp",
+      "relativePath": "images/04_07_gallery_2_Custom_front_adhesive_stickers_inside_business_window.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/19_window_raamstickers/07_gallery_2_Custom_front_adhesive_stickers_inside_business_window.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 18,
+      "altText": "استيكرات واجهات زجاجية ومتاجر (Window Graphics) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Custom_front_adhesive_stickers_inside_car_window.webp",
+      "relativePath": "images/05_08_gallery_3_Custom_front_adhesive_stickers_inside_car_window.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/19_window_raamstickers/08_gallery_3_Custom_front_adhesive_stickers_inside_car_window.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 25.2,
+      "altText": "استيكرات واجهات زجاجية ومتاجر (Window Graphics) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

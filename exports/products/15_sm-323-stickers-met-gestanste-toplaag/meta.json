@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-323-stickers-met-gestanste-toplaag",
+  "slug": "sm-323-stickers-met-gestanste-toplaag",
+  "title": "استيكرات كيس-كت (Kiss-Cut Stickers)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "قص مخصص وداي-كت",
+  "subCategorySlug": "die-cut",
+  "basePrice": 9,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "كيس كت ✂️",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-323-stickers-met-gestanste-toplaag/",
+    "route": "/products/sm-323-stickers-met-gestanste-toplaag"
+  },
+  "seo": {
+    "metaTitle": "استيكرات كيس-كت (Kiss-Cut Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "استيكرات مقصوصة الطبقة العلوية فقط مع بقاء الورقة الخلفية مربعة لحماية الحواف وسهولة التوزيع. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات كيس-كت (Kiss-Cut Stickers)",
+      "استيكرات",
+      "قص مخصص وداي-كت",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات كيس-كت (Kiss-Cut Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "استيكرات مقصوصة الطبقة العلوية فقط مع بقاء الورقة الخلفية مربعة لحماية الحواف وسهولة التوزيع. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-323-stickers-met-gestanste-toplaag/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-323-stickers-met-gestanste-toplaag/images/01_01_index_323.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات كيس-كت (Kiss-Cut Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات كيس-كت (Kiss-Cut Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "استيكرات مقصوصة الطبقة العلوية فقط مع بقاء الورقة الخلفية مربعة لحماية الحواف وسهولة التوزيع. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-323-stickers-met-gestanste-toplaag/images/01_01_index_323.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات كيس-كت (Kiss-Cut Stickers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-323-stickers-met-gestanste-toplaag/images/01_01_index_323.webp",
+      "https://etbaaly.azagency.online/products/sm-323-stickers-met-gestanste-toplaag/images/02_02_cover_323.webp",
+      "https://etbaaly.azagency.online/products/sm-323-stickers-met-gestanste-toplaag/images/03_06_gallery_1_holding_up_kiss_cut_stickers_with_customized_backing_to_peel_off_from.webp",
+      "https://etbaaly.azagency.online/products/sm-323-stickers-met-gestanste-toplaag/images/04_07_gallery_2_custom_kiss_cut_stickers_for_a_pizza_company.webp",
+      "https://etbaaly.azagency.online/products/sm-323-stickers-met-gestanste-toplaag/images/05_08_gallery_3_giving_out_custom_kiss_cut_stickers_for_a_fun_graduation_giveaway.webp"
+    ],
+    "description": "استيكرات مقصوصة الطبقة العلوية فقط مع بقاء الورقة الخلفية مربعة لحماية الحواف وسهولة التوزيع. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-323-stickers-met-gestanste-toplaag",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-323-stickers-met-gestanste-toplaag/",
+      "priceCurrency": "EGP",
+      "price": 9,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_323.webp",
+      "relativePath": "images/01_01_index_323.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/09_323_stickers-met-gestanste-toplaag/01_index_323.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 7.3,
+      "altText": "استيكرات كيس-كت (Kiss-Cut Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_323.webp",
+      "relativePath": "images/02_02_cover_323.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/09_323_stickers-met-gestanste-toplaag/02_cover_323.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 713,
+      "sizeKb": 57.7,
+      "altText": "استيكرات كيس-كت (Kiss-Cut Stickers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_holding_up_kiss_cut_stickers_with_customized_backing_to_peel_off_from.webp",
+      "relativePath": "images/03_06_gallery_1_holding_up_kiss_cut_stickers_with_customized_backing_to_peel_off_from.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/09_323_stickers-met-gestanste-toplaag/06_gallery_1_holding_up_kiss_cut_stickers_with_customized_backing_to_peel_off_from.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 163.8,
+      "altText": "استيكرات كيس-كت (Kiss-Cut Stickers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_custom_kiss_cut_stickers_for_a_pizza_company.webp",
+      "relativePath": "images/04_07_gallery_2_custom_kiss_cut_stickers_for_a_pizza_company.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/09_323_stickers-met-gestanste-toplaag/07_gallery_2_custom_kiss_cut_stickers_for_a_pizza_company.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 223.4,
+      "altText": "استيكرات كيس-كت (Kiss-Cut Stickers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_giving_out_custom_kiss_cut_stickers_for_a_fun_graduation_giveaway.webp",
+      "relativePath": "images/05_08_gallery_3_giving_out_custom_kiss_cut_stickers_for_a_fun_graduation_giveaway.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/09_323_stickers-met-gestanste-toplaag/08_gallery_3_giving_out_custom_kiss_cut_stickers_for_a_fun_graduation_giveaway.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 109,
+      "altText": "استيكرات كيس-كت (Kiss-Cut Stickers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

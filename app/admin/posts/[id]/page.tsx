@@ -9,6 +9,7 @@ import { PostContentEditor } from "@/components/admin/posts/PostContentEditor";
 import { PostSettingsSidebar } from "@/components/admin/posts/PostSettingsSidebar";
 import { RankMathSeoBox } from "@/components/admin/seo/RankMathSeoBox";
 import { useEditAdminPost } from "@/components/admin/posts/useEditAdminPost";
+import { AdminPostEditorSkeleton } from "@/components/skeletons/AdminSkeletons";
 
 export default function EditAdminPostPage() {
   const params = useParams();
@@ -62,12 +63,7 @@ export default function EditAdminPostPage() {
   } = useEditAdminPost(initialSlug);
 
   if (loading) {
-    return (
-      <div className="min-h-[400px] flex flex-col items-center justify-center gap-3">
-        <Loader2 className="w-8 h-8 text-[#c93b41] animate-spin" />
-        <span className="text-xs font-bold text-slate-500">جاري تحميل بيانات المقال وفحص محركات البحث...</span>
-      </div>
-    );
+    return <AdminPostEditorSkeleton />;
   }
 
   if (notFound) {

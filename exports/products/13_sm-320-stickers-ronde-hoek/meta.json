@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-320-stickers-ronde-hoek",
+  "slug": "sm-320-stickers-ronde-hoek",
+  "title": "استيكرات بزوايا دائرية (Rounded Corner Stickers)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "أشكال هندسية وقياسية",
+  "subCategorySlug": "shapes",
+  "basePrice": 8,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "زوايا ناعمة 🔲",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-320-stickers-ronde-hoek/",
+    "route": "/products/sm-320-stickers-ronde-hoek"
+  },
+  "seo": {
+    "metaTitle": "استيكرات بزوايا دائرية (Rounded Corner Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "استيكرات أنيقة بزوايا دائرية انسيابية تحمي الأطراف من التقشر أو التلف مع الاستخدام اليومي. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات بزوايا دائرية (Rounded Corner Stickers)",
+      "استيكرات",
+      "أشكال هندسية وقياسية",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات بزوايا دائرية (Rounded Corner Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "استيكرات أنيقة بزوايا دائرية انسيابية تحمي الأطراف من التقشر أو التلف مع الاستخدام اليومي. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-320-stickers-ronde-hoek/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-320-stickers-ronde-hoek/images/01_01_index_320.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات بزوايا دائرية (Rounded Corner Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات بزوايا دائرية (Rounded Corner Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "استيكرات أنيقة بزوايا دائرية انسيابية تحمي الأطراف من التقشر أو التلف مع الاستخدام اليومي. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-320-stickers-ronde-hoek/images/01_01_index_320.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات بزوايا دائرية (Rounded Corner Stickers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-320-stickers-ronde-hoek/images/01_01_index_320.webp",
+      "https://etbaaly.azagency.online/products/sm-320-stickers-ronde-hoek/images/02_02_cover_320.webp",
+      "https://etbaaly.azagency.online/products/sm-320-stickers-ronde-hoek/images/03_06_gallery_1_proudly_displaying_a_custom_rounded_corner_sticker_for_dolly.webp",
+      "https://etbaaly.azagency.online/products/sm-320-stickers-ronde-hoek/images/04_07_gallery_2_applying_a_rounded_corner_sticker_to_a_laptop.webp",
+      "https://etbaaly.azagency.online/products/sm-320-stickers-ronde-hoek/images/05_08_gallery_3_custom_rounded_corner_sticker_of_a_rocky_mountain_folks_festival.webp"
+    ],
+    "description": "استيكرات أنيقة بزوايا دائرية انسيابية تحمي الأطراف من التقشر أو التلف مع الاستخدام اليومي. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-320-stickers-ronde-hoek",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-320-stickers-ronde-hoek/",
+      "priceCurrency": "EGP",
+      "price": 8,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_320.webp",
+      "relativePath": "images/01_01_index_320.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/07_320_stickers-ronde-hoek/01_index_320.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 9.3,
+      "altText": "استيكرات بزوايا دائرية (Rounded Corner Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_320.webp",
+      "relativePath": "images/02_02_cover_320.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/07_320_stickers-ronde-hoek/02_cover_320.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 713,
+      "sizeKb": 59.2,
+      "altText": "استيكرات بزوايا دائرية (Rounded Corner Stickers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_proudly_displaying_a_custom_rounded_corner_sticker_for_dolly.webp",
+      "relativePath": "images/03_06_gallery_1_proudly_displaying_a_custom_rounded_corner_sticker_for_dolly.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/07_320_stickers-ronde-hoek/06_gallery_1_proudly_displaying_a_custom_rounded_corner_sticker_for_dolly.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 109.2,
+      "altText": "استيكرات بزوايا دائرية (Rounded Corner Stickers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_applying_a_rounded_corner_sticker_to_a_laptop.webp",
+      "relativePath": "images/04_07_gallery_2_applying_a_rounded_corner_sticker_to_a_laptop.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/07_320_stickers-ronde-hoek/07_gallery_2_applying_a_rounded_corner_sticker_to_a_laptop.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 142.5,
+      "altText": "استيكرات بزوايا دائرية (Rounded Corner Stickers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_custom_rounded_corner_sticker_of_a_rocky_mountain_folks_festival.webp",
+      "relativePath": "images/05_08_gallery_3_custom_rounded_corner_sticker_of_a_rocky_mountain_folks_festival.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/07_320_stickers-ronde-hoek/08_gallery_3_custom_rounded_corner_sticker_of_a_rocky_mountain_folks_festival.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 208.6,
+      "altText": "استيكرات بزوايا دائرية (Rounded Corner Stickers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

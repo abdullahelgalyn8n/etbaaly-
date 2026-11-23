@@ -40,25 +40,34 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [authModalTab, setAuthModalTab] = useState<"login" | "register" | "sample">("login");
 
   useEffect(() => {
-    // Load persisted mock session from localStorage if present
-    try {
-      const savedUser = localStorage.getItem("etbaaly_user_session");
-      if (savedUser) {
-        const parsed = JSON.parse(savedUser);
-        setUser(parsed);
-        if (parsed.role === "admin" || parsed.email?.includes("admin")) {
-          fetch("/api/auth/session/", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(parsed),
-          }).catch(() => {});
+    // Verify session with backend HTTP-only cookie credentials
+    async function initSession() {
+      try {
+        const savedUser = localStorage.getItem("etbaaly_user_session");
+        if (savedUser) {
+          const parsed = JSON.parse(savedUser);
+          const res = await fetch("/api/auth/session/", {
+            method: "GET",
+            credentials: "include",
+          });
+          const data = await res.json();
+          if (data.isAuthenticated && data.user) {
+            setUser(parsed);
+          } else {
+            // Cookie expired, invalid, or forged - clear client storage
+            localStorage.removeItem("etbaaly_user_session");
+            setUser(null);
+          }
+        } else {
+          setUser(null);
         }
+      } catch {
+        console.warn("Storage access or session verification failed");
+      } finally {
+        setIsLoading(false);
       }
-    } catch {
-      console.warn("Storage access failed");
-    } finally {
-      setIsLoading(false);
     }
+    initSession();
   }, []);
 
   const openAuthModal = (tab: "login" | "register" | "sample" = "login") => {

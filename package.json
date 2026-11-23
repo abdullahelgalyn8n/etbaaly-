@@ -13,7 +13,9 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "indexnow": "node scripts/submit-indexnow.mjs"
+    "indexnow": "node scripts/submit-indexnow.mjs",
+    "export:products": "node scripts/export_products_webp_meta.js",
+    "export:articles": "node scripts/export_articles_webp_meta.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.117.2",

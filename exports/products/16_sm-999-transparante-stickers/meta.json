@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-999-transparante-stickers",
+  "slug": "sm-999-transparante-stickers",
+  "title": "استيكرات فينيل شفافة نقية (Clear Stickers)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "خامات خاصة وهولوجرام",
+  "subCategorySlug": "specialty",
+  "basePrice": 12,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "شفاف نقي 💎",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-999-transparante-stickers/",
+    "route": "/products/sm-999-transparante-stickers"
+  },
+  "seo": {
+    "metaTitle": "استيكرات فينيل شفافة نقية (Clear Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "استيكرات شفافة 100% مع طباعة حبر أبيض تحتي لإبراز الألوان بوضوح على الزجاج والأسطح الشفافة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات فينيل شفافة نقية (Clear Stickers)",
+      "استيكرات",
+      "خامات خاصة وهولوجرام",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات فينيل شفافة نقية (Clear Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "استيكرات شفافة 100% مع طباعة حبر أبيض تحتي لإبراز الألوان بوضوح على الزجاج والأسطح الشفافة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-999-transparante-stickers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-999-transparante-stickers/images/01_01_index_999.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات فينيل شفافة نقية (Clear Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات فينيل شفافة نقية (Clear Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "استيكرات شفافة 100% مع طباعة حبر أبيض تحتي لإبراز الألوان بوضوح على الزجاج والأسطح الشفافة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-999-transparante-stickers/images/01_01_index_999.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات فينيل شفافة نقية (Clear Stickers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-999-transparante-stickers/images/01_01_index_999.webp",
+      "https://etbaaly.azagency.online/products/sm-999-transparante-stickers/images/02_02_cover_999.webp",
+      "https://etbaaly.azagency.online/products/sm-999-transparante-stickers/images/03_06_gallery_1_clear-stickers-image-1.webp",
+      "https://etbaaly.azagency.online/products/sm-999-transparante-stickers/images/04_07_gallery_2_Custom_clear_stickers_and_cat.webp",
+      "https://etbaaly.azagency.online/products/sm-999-transparante-stickers/images/05_08_gallery_3_Custom_clear_stickers_on_popcorn_container.webp"
+    ],
+    "description": "استيكرات شفافة 100% مع طباعة حبر أبيض تحتي لإبراز الألوان بوضوح على الزجاج والأسطح الشفافة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-999-transparante-stickers",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-999-transparante-stickers/",
+      "priceCurrency": "EGP",
+      "price": 12,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_999.webp",
+      "relativePath": "images/01_01_index_999.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/10_999_transparante-stickers/01_index_999.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 22.9,
+      "altText": "استيكرات فينيل شفافة نقية (Clear Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_999.webp",
+      "relativePath": "images/02_02_cover_999.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/10_999_transparante-stickers/02_cover_999.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 713,
+      "sizeKb": 38.9,
+      "altText": "استيكرات فينيل شفافة نقية (Clear Stickers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_clear-stickers-image-1.webp",
+      "relativePath": "images/03_06_gallery_1_clear-stickers-image-1.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/10_999_transparante-stickers/06_gallery_1_clear-stickers-image-1.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 20.6,
+      "altText": "استيكرات فينيل شفافة نقية (Clear Stickers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Custom_clear_stickers_and_cat.webp",
+      "relativePath": "images/04_07_gallery_2_Custom_clear_stickers_and_cat.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/10_999_transparante-stickers/07_gallery_2_Custom_clear_stickers_and_cat.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 41.2,
+      "altText": "استيكرات فينيل شفافة نقية (Clear Stickers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Custom_clear_stickers_on_popcorn_container.webp",
+      "relativePath": "images/05_08_gallery_3_Custom_clear_stickers_on_popcorn_container.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/10_999_transparante-stickers/08_gallery_3_Custom_clear_stickers_on_popcorn_container.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 24.8,
+      "altText": "استيكرات فينيل شفافة نقية (Clear Stickers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

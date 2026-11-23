@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-custom-flyers",
+  "slug": "sm-custom-flyers",
+  "title": "فلايرات وبروشورات تسويقية (Custom Flyers)",
+  "category": "تجهيزات مكاتب ويافط",
+  "categorySlug": "acrylics",
+  "subCategory": "لوحات إرشادية للمباني",
+  "subCategorySlug": "signs",
+  "basePrice": 4.5,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "تسويق سريع 📄",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-custom-flyers/",
+    "route": "/products/sm-custom-flyers"
+  },
+  "seo": {
+    "metaTitle": "فلايرات وبروشورات تسويقية (Custom Flyers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "فلايرات مطبوعة وجه أو وجهين بأعلى درجات تشبع الألوان والحدة على ورق كوشيه ناعم، لنشر عروضك وحملاتك الترويجية بأسرع وقت. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "فلايرات وبروشورات تسويقية (Custom Flyers)",
+      "تجهيزات مكاتب ويافط",
+      "لوحات إرشادية للمباني",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "فلايرات وبروشورات تسويقية (Custom Flyers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "فلايرات مطبوعة وجه أو وجهين بأعلى درجات تشبع الألوان والحدة على ورق كوشيه ناعم، لنشر عروضك وحملاتك الترويجية بأسرع وقت. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-custom-flyers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-custom-flyers/images/01_index.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "فلايرات وبروشورات تسويقية (Custom Flyers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "فلايرات وبروشورات تسويقية (Custom Flyers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "فلايرات مطبوعة وجه أو وجهين بأعلى درجات تشبع الألوان والحدة على ورق كوشيه ناعم، لنشر عروضك وحملاتك الترويجية بأسرع وقت. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-custom-flyers/images/01_index.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "فلايرات وبروشورات تسويقية (Custom Flyers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-custom-flyers/images/01_index.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-flyers/images/02_cover.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-flyers/images/03_gallery_1.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-flyers/images/04_gallery_2.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-flyers/images/05_gallery_3.webp"
+    ],
+    "description": "فلايرات مطبوعة وجه أو وجهين بأعلى درجات تشبع الألوان والحدة على ورق كوشيه ناعم، لنشر عروضك وحملاتك الترويجية بأسرع وقت. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-custom-flyers",
+    "category": "تجهيزات مكاتب ويافط",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-custom-flyers/",
+      "priceCurrency": "EGP",
+      "price": 4.5,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_index.webp",
+      "relativePath": "images/01_index.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/07_custom-flyers/index.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 8.5,
+      "altText": "فلايرات وبروشورات تسويقية (Custom Flyers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_cover.webp",
+      "relativePath": "images/02_cover.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/07_custom-flyers/cover.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 571,
+      "sizeKb": 79,
+      "altText": "فلايرات وبروشورات تسويقية (Custom Flyers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_gallery_1.webp",
+      "relativePath": "images/03_gallery_1.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/07_custom-flyers/gallery_1.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 147.2,
+      "altText": "فلايرات وبروشورات تسويقية (Custom Flyers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_gallery_2.webp",
+      "relativePath": "images/04_gallery_2.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/07_custom-flyers/gallery_2.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 372.7,
+      "altText": "فلايرات وبروشورات تسويقية (Custom Flyers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_gallery_3.webp",
+      "relativePath": "images/05_gallery_3.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/07_custom-flyers/gallery_3.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 101.8,
+      "altText": "فلايرات وبروشورات تسويقية (Custom Flyers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

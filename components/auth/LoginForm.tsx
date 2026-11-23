@@ -48,14 +48,13 @@ export function LoginForm() {
       setActiveRole("client");
     }
 
-    // Only pre-fill demo credentials in local testing or development environment
+    // Only pre-fill demo credentials in local testing environment on localhost
     const isLocal =
-      process.env.NODE_ENV === "development" ||
-      (typeof window !== "undefined" &&
-        (window.location.hostname === "localhost" ||
-          window.location.hostname === "127.0.0.1" ||
-          window.location.hostname.endsWith(".local") ||
-          window.location.search.includes("dev_demo=true")));
+      process.env.NODE_ENV === "development" &&
+      typeof window !== "undefined" &&
+      (window.location.hostname === "localhost" ||
+        window.location.hostname === "127.0.0.1" ||
+        window.location.hostname.endsWith(".local"));
 
     if (isLocal) {
       if (roleParam === "admin") {
@@ -72,12 +71,11 @@ export function LoginForm() {
     setActiveRole(role);
     setError(null);
     const isLocal =
-      process.env.NODE_ENV === "development" ||
-      (typeof window !== "undefined" &&
-        (window.location.hostname === "localhost" ||
-          window.location.hostname === "127.0.0.1" ||
-          window.location.hostname.endsWith(".local") ||
-          window.location.search.includes("dev_demo=true")));
+      process.env.NODE_ENV === "development" &&
+      typeof window !== "undefined" &&
+      (window.location.hostname === "localhost" ||
+        window.location.hostname === "127.0.0.1" ||
+        window.location.hostname.endsWith(".local"));
 
     if (isLocal) {
       if (role === "admin") {

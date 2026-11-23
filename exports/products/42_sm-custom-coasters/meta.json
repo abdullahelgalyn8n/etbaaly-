@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-custom-coasters",
+  "slug": "sm-custom-coasters",
+  "title": "كوسترات أكواب مخصصة (Custom Coasters)",
+  "category": "هدايا شخصية وحفر ليزر",
+  "categorySlug": "buttons",
+  "subCategory": "كوسترات وأدوات ضيافة",
+  "subCategorySlug": "coasters",
+  "basePrice": 15,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "ماص للسوائل ☕",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-custom-coasters/",
+    "route": "/products/sm-custom-coasters"
+  },
+  "seo": {
+    "metaTitle": "كوسترات أكواب مخصصة (Custom Coasters) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "كوسترات أكواب كرتونية وماصة للسوائل سميكة مطبوعة أوفست وUV بكامل الألوان، لحماية الطاولات وإبراز الهوية في الكافيهات والمطاعم والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "كوسترات أكواب مخصصة (Custom Coasters)",
+      "هدايا شخصية وحفر ليزر",
+      "كوسترات وأدوات ضيافة",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "كوسترات أكواب مخصصة (Custom Coasters) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "كوسترات أكواب كرتونية وماصة للسوائل سميكة مطبوعة أوفست وUV بكامل الألوان، لحماية الطاولات وإبراز الهوية في الكافيهات والمطاعم والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-custom-coasters/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-custom-coasters/images/01_index.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "كوسترات أكواب مخصصة (Custom Coasters) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "كوسترات أكواب مخصصة (Custom Coasters) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "كوسترات أكواب كرتونية وماصة للسوائل سميكة مطبوعة أوفست وUV بكامل الألوان، لحماية الطاولات وإبراز الهوية في الكافيهات والمطاعم والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-custom-coasters/images/01_index.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "كوسترات أكواب مخصصة (Custom Coasters)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-custom-coasters/images/01_index.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-coasters/images/02_cover.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-coasters/images/03_gallery_1.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-coasters/images/04_gallery_2.webp",
+      "https://etbaaly.azagency.online/products/sm-custom-coasters/images/05_gallery_3.webp"
+    ],
+    "description": "كوسترات أكواب كرتونية وماصة للسوائل سميكة مطبوعة أوفست وUV بكامل الألوان، لحماية الطاولات وإبراز الهوية في الكافيهات والمطاعم والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-custom-coasters",
+    "category": "هدايا شخصية وحفر ليزر",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-custom-coasters/",
+      "priceCurrency": "EGP",
+      "price": 15,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_index.webp",
+      "relativePath": "images/01_index.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/01_custom-coasters/index.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 13.8,
+      "altText": "كوسترات أكواب مخصصة (Custom Coasters) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_cover.webp",
+      "relativePath": "images/02_cover.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/01_custom-coasters/cover.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 527,
+      "sizeKb": 70.2,
+      "altText": "كوسترات أكواب مخصصة (Custom Coasters) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_gallery_1.webp",
+      "relativePath": "images/03_gallery_1.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/01_custom-coasters/gallery_1.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 127.9,
+      "altText": "كوسترات أكواب مخصصة (Custom Coasters) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_gallery_2.webp",
+      "relativePath": "images/04_gallery_2.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/01_custom-coasters/gallery_2.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 154,
+      "altText": "كوسترات أكواب مخصصة (Custom Coasters) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_gallery_3.webp",
+      "relativePath": "images/05_gallery_3.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/01_custom-coasters/gallery_3.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 321.6,
+      "altText": "كوسترات أكواب مخصصة (Custom Coasters) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

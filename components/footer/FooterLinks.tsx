@@ -70,7 +70,7 @@ export default function FooterLinks() {
           </li>
           <li>
             <Link
-              href="/#preflight"
+              href="/preflight/"
               className="hover:text-[#c93b41] dark:hover:text-white transition-colors flex items-center gap-1 group"
             >
               <ShieldCheck className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#c93b41]" />

@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-322-stickervellen",
+  "slug": "sm-322-stickervellen",
+  "title": "شيتات استيكرات مجمعة (Sticker Sheets)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "قص مخصص وداي-كت",
+  "subCategorySlug": "die-cut",
+  "basePrice": 25,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "شيت متعدد 📑",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-322-stickervellen/",
+    "route": "/products/sm-322-stickervellen"
+  },
+  "seo": {
+    "metaTitle": "شيتات استيكرات مجمعة (Sticker Sheets) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "صفحة شيت A4/A5 تحتوي على عدة استيكرات بتصاميم وأحجام مختلفة مقصوصة كيس-كت على نفس الورقة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "شيتات استيكرات مجمعة (Sticker Sheets)",
+      "استيكرات",
+      "قص مخصص وداي-كت",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "شيتات استيكرات مجمعة (Sticker Sheets) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "صفحة شيت A4/A5 تحتوي على عدة استيكرات بتصاميم وأحجام مختلفة مقصوصة كيس-كت على نفس الورقة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-322-stickervellen/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-322-stickervellen/images/01_01_index_322.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "شيتات استيكرات مجمعة (Sticker Sheets) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "شيتات استيكرات مجمعة (Sticker Sheets) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "صفحة شيت A4/A5 تحتوي على عدة استيكرات بتصاميم وأحجام مختلفة مقصوصة كيس-كت على نفس الورقة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-322-stickervellen/images/01_01_index_322.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "شيتات استيكرات مجمعة (Sticker Sheets)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-322-stickervellen/images/01_01_index_322.webp",
+      "https://etbaaly.azagency.online/products/sm-322-stickervellen/images/02_02_cover_322.webp",
+      "https://etbaaly.azagency.online/products/sm-322-stickervellen/images/03_06_gallery_1_custom_stickers_sheets.webp",
+      "https://etbaaly.azagency.online/products/sm-322-stickervellen/images/04_07_gallery_2_customized_stickers_sheets.webp",
+      "https://etbaaly.azagency.online/products/sm-322-stickervellen/images/05_08_gallery_3_cute_custom_stickers_sheets.webp"
+    ],
+    "description": "صفحة شيت A4/A5 تحتوي على عدة استيكرات بتصاميم وأحجام مختلفة مقصوصة كيس-كت على نفس الورقة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-322-stickervellen",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-322-stickervellen/",
+      "priceCurrency": "EGP",
+      "price": 25,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_322.webp",
+      "relativePath": "images/01_01_index_322.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/08_322_stickervellen/01_index_322.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 21.3,
+      "altText": "شيتات استيكرات مجمعة (Sticker Sheets) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_322.webp",
+      "relativePath": "images/02_02_cover_322.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/08_322_stickervellen/02_cover_322.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 665,
+      "sizeKb": 79,
+      "altText": "شيتات استيكرات مجمعة (Sticker Sheets) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_custom_stickers_sheets.webp",
+      "relativePath": "images/03_06_gallery_1_custom_stickers_sheets.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/08_322_stickervellen/06_gallery_1_custom_stickers_sheets.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 44,
+      "altText": "شيتات استيكرات مجمعة (Sticker Sheets) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_customized_stickers_sheets.webp",
+      "relativePath": "images/04_07_gallery_2_customized_stickers_sheets.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/08_322_stickervellen/07_gallery_2_customized_stickers_sheets.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 23.1,
+      "altText": "شيتات استيكرات مجمعة (Sticker Sheets) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_cute_custom_stickers_sheets.webp",
+      "relativePath": "images/05_08_gallery_3_cute_custom_stickers_sheets.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/08_322_stickervellen/08_gallery_3_cute_custom_stickers_sheets.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 19,
+      "altText": "شيتات استيكرات مجمعة (Sticker Sheets) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "sm-prod-framed-prints",
+  "slug": "sm-framed-prints",
+  "title": "لوحات وصور فوتوغرافية مؤطرة (Framed Art & Prints)",
+  "category": "تجهيزات مكاتب ويافط",
+  "categorySlug": "acrylics",
+  "subCategory": "يافطات مكاتب 3D",
+  "subCategorySlug": "signs",
+  "basePrice": 210,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "إطارات فنية مجهزة 🏛️",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-framed-prints/",
+    "route": "/products/sm-framed-prints"
+  },
+  "seo": {
+    "metaTitle": "لوحات وصور فوتوغرافية مؤطرة (Framed Art & Prints) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "إطارات خشبية فاخرة بلون أسود أو أبيض مع ورق فوتوغرافي فني وزجاج أكريليك كريستالي نقي، لإبراز صورك وفنونك الرقمية وجداريات المكاتب. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "لوحات وصور فوتوغرافية مؤطرة (Framed Art & Prints)",
+      "تجهيزات مكاتب ويافط",
+      "يافطات مكاتب 3D",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "لوحات وصور فوتوغرافية مؤطرة (Framed Art & Prints) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "إطارات خشبية فاخرة بلون أسود أو أبيض مع ورق فوتوغرافي فني وزجاج أكريليك كريستالي نقي، لإبراز صورك وفنونك الرقمية وجداريات المكاتب. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-framed-prints/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-framed-prints/images/01_index.webp",
+    "og:image:width": 600,
+    "og:image:height": 510,
+    "og:image:type": "image/webp",
+    "og:image:alt": "لوحات وصور فوتوغرافية مؤطرة (Framed Art & Prints) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "لوحات وصور فوتوغرافية مؤطرة (Framed Art & Prints) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "إطارات خشبية فاخرة بلون أسود أو أبيض مع ورق فوتوغرافي فني وزجاج أكريليك كريستالي نقي، لإبراز صورك وفنونك الرقمية وجداريات المكاتب. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-framed-prints/images/01_index.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "لوحات وصور فوتوغرافية مؤطرة (Framed Art & Prints)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-framed-prints/images/01_index.webp",
+      "https://etbaaly.azagency.online/products/sm-framed-prints/images/02_gallery_1.webp",
+      "https://etbaaly.azagency.online/products/sm-framed-prints/images/03_gallery_2.webp",
+      "https://etbaaly.azagency.online/products/sm-framed-prints/images/04_gallery_3.webp"
+    ],
+    "description": "إطارات خشبية فاخرة بلون أسود أو أبيض مع ورق فوتوغرافي فني وزجاج أكريليك كريستالي نقي، لإبراز صورك وفنونك الرقمية وجداريات المكاتب. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-framed-prints",
+    "category": "تجهيزات مكاتب ويافط",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-framed-prints/",
+      "priceCurrency": "EGP",
+      "price": 210,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 4,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_index.webp",
+      "relativePath": "images/01_index.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/11_framed-prints/index.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 600,
+      "height": 510,
+      "sizeKb": 5.2,
+      "altText": "لوحات وصور فوتوغرافية مؤطرة (Framed Art & Prints) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_gallery_1.webp",
+      "relativePath": "images/02_gallery_1.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/11_framed-prints/gallery_1.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 639,
+      "height": 496,
+      "sizeKb": 49.4,
+      "altText": "لوحات وصور فوتوغرافية مؤطرة (Framed Art & Prints) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_gallery_2.webp",
+      "relativePath": "images/03_gallery_2.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/11_framed-prints/gallery_2.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 4096,
+      "height": 2550,
+      "sizeKb": 577,
+      "altText": "لوحات وصور فوتوغرافية مؤطرة (Framed Art & Prints) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_gallery_3.webp",
+      "relativePath": "images/04_gallery_3.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/11_framed-prints/gallery_3.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 4096,
+      "height": 2731,
+      "sizeKb": 406.1,
+      "altText": "لوحات وصور فوتوغرافية مؤطرة (Framed Art & Prints) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    }
+  ]
+}

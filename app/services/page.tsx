@@ -140,7 +140,7 @@ export default function ServicesPage() {
               <p className="text-xs text-slate-600 dark:text-slate-300">
                 تأكد من سلامة دقة الألوان والهوامش وهوية مطبوعاتك قبل الإرسال للإنتاج.
               </p>
-              <Link href="/#preflight" className="inline-block text-xs font-bold text-[#c93b41] hover:underline pt-1">
+              <Link href="/preflight/" className="inline-block text-xs font-bold text-[#c93b41] hover:underline pt-1">
                 فحص الملف الآن ➔
               </Link>
             </div>

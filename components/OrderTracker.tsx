@@ -8,6 +8,7 @@ import { TrackerOrderDetails } from "./order-tracker/TrackerOrderDetails";
 import { TrackerErrorBanners } from "./order-tracker/TrackerErrorBanners";
 import { TrackerAccessBadges } from "./order-tracker/TrackerAccessBadges";
 import { useAuth } from "@/context/AuthContext";
+import { TrackTimelineSkeleton, TrackDetailsSkeleton } from "@/components/skeletons/CardSkeletons";
 
 export default function OrderTracker({ initialCode = "" }: { initialCode?: string }) {
   const { user, isAuthenticated, isAdmin, openAuthModal } = useAuth();
@@ -181,8 +182,13 @@ export default function OrderTracker({ initialCode = "" }: { initialCode?: strin
         }}
       />
 
-      {/* Render Order Details and Timeline when successfully loaded */}
-      {order && (
+      {/* Loading Skeleton during tracking query */}
+      {loading ? (
+        <div className="space-y-6">
+          <TrackTimelineSkeleton />
+          <TrackDetailsSkeleton />
+        </div>
+      ) : order ? (
         <div className="space-y-6 animate-fadeIn">
           {/* Demo / Admin Access Badges */}
           <TrackerAccessBadges
@@ -198,7 +204,7 @@ export default function OrderTracker({ initialCode = "" }: { initialCode?: strin
           {/* Specs and Delivery Details */}
           <TrackerOrderDetails order={order} />
         </div>
-      )}
+      ) : null}
     </div>
   );
 }

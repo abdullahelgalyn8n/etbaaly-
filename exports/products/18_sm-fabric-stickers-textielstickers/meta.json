@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-fabric-stickers-textielstickers",
+  "slug": "sm-fabric-stickers-textielstickers",
+  "title": "استيكرات قماش وملابس (Fabric Stickers)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "خامات خاصة وهولوجرام",
+  "subCategorySlug": "specialty",
+  "basePrice": 18,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "قماش مرن 👕",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-fabric-stickers-textielstickers/",
+    "route": "/products/sm-fabric-stickers-textielstickers"
+  },
+  "seo": {
+    "metaTitle": "استيكرات قماش وملابس (Fabric Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "استيكرات من ألياف قماشية مرنة تلتصق بالملابس والمنسوجات والشنط دون ترك أي أثر لاصق بعد النزع. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات قماش وملابس (Fabric Stickers)",
+      "استيكرات",
+      "خامات خاصة وهولوجرام",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات قماش وملابس (Fabric Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "استيكرات من ألياف قماشية مرنة تلتصق بالملابس والمنسوجات والشنط دون ترك أي أثر لاصق بعد النزع. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-fabric-stickers-textielstickers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-fabric-stickers-textielstickers/images/01_01_index_fabric-stickers.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات قماش وملابس (Fabric Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات قماش وملابس (Fabric Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "استيكرات من ألياف قماشية مرنة تلتصق بالملابس والمنسوجات والشنط دون ترك أي أثر لاصق بعد النزع. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-fabric-stickers-textielstickers/images/01_01_index_fabric-stickers.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات قماش وملابس (Fabric Stickers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-fabric-stickers-textielstickers/images/01_01_index_fabric-stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-fabric-stickers-textielstickers/images/02_02_cover_fabric-stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-fabric-stickers-textielstickers/images/03_06_gallery_1_Fabric_stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-fabric-stickers-textielstickers/images/04_07_gallery_2_Fabric_stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-fabric-stickers-textielstickers/images/05_08_gallery_3_Fabric_stickers.webp"
+    ],
+    "description": "استيكرات من ألياف قماشية مرنة تلتصق بالملابس والمنسوجات والشنط دون ترك أي أثر لاصق بعد النزع. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-fabric-stickers-textielstickers",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-fabric-stickers-textielstickers/",
+      "priceCurrency": "EGP",
+      "price": 18,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_fabric-stickers.webp",
+      "relativePath": "images/01_01_index_fabric-stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/12_fabric-stickers_textielstickers/01_index_fabric-stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 19.4,
+      "altText": "استيكرات قماش وملابس (Fabric Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_fabric-stickers.webp",
+      "relativePath": "images/02_02_cover_fabric-stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/12_fabric-stickers_textielstickers/02_cover_fabric-stickers.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1500,
+      "height": 690,
+      "sizeKb": 116.8,
+      "altText": "استيكرات قماش وملابس (Fabric Stickers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Fabric_stickers.webp",
+      "relativePath": "images/03_06_gallery_1_Fabric_stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/12_fabric-stickers_textielstickers/06_gallery_1_Fabric_stickers.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 87,
+      "altText": "استيكرات قماش وملابس (Fabric Stickers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Fabric_stickers.webp",
+      "relativePath": "images/04_07_gallery_2_Fabric_stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/12_fabric-stickers_textielstickers/07_gallery_2_Fabric_stickers.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 87.5,
+      "altText": "استيكرات قماش وملابس (Fabric Stickers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Fabric_stickers.webp",
+      "relativePath": "images/05_08_gallery_3_Fabric_stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/12_fabric-stickers_textielstickers/08_gallery_3_Fabric_stickers.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 206.4,
+      "altText": "استيكرات قماش وملابس (Fabric Stickers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

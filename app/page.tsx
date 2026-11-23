@@ -19,6 +19,7 @@ import HomeHeroSection from "@/components/home/HomeHeroSection";
 import HomeTestimonialsSection from "@/components/home/HomeTestimonialsSection";
 import PODProductsGallery from "@/components/PODProductsGallery";
 import { getInitialGalleryProducts } from "@/lib/db/galleryProducts";
+import PreflightChecker from "@/components/PreflightChecker";
 
 export const dynamic = "force-static";
 
@@ -184,7 +185,12 @@ export default function HomePage() {
       {/* 5. TESTIMONIALS */}
       <HomeTestimonialsSection />
 
-      {/* 6. FAQS */}
+      {/* 6. PREFLIGHT STANDARDS & FILE CHECKER */}
+      <section id="preflight" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <PreflightChecker />
+      </section>
+
+      {/* 7. FAQS */}
       <section id="faqs" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
         <div className="text-center space-y-2">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full badge-crimson text-xs font-bold">

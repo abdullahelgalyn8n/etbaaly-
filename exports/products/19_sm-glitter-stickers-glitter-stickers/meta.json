@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-glitter-stickers-glitter-stickers",
+  "slug": "sm-glitter-stickers-glitter-stickers",
+  "title": "استيكرات جليتر لامعة (Glitter Stickers)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "خامات خاصة وهولوجرام",
+  "subCategorySlug": "specialty",
+  "basePrice": 15,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "جليتر براق ✨",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-glitter-stickers-glitter-stickers/",
+    "route": "/products/sm-glitter-stickers-glitter-stickers"
+  },
+  "seo": {
+    "metaTitle": "استيكرات جليتر لامعة (Glitter Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "استيكرات فينيل محببة بجليتر معدني براق يعكس الضوء ببريق جذاب يلفت الأنظار ويبرز جمال التصميم. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات جليتر لامعة (Glitter Stickers)",
+      "استيكرات",
+      "خامات خاصة وهولوجرام",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات جليتر لامعة (Glitter Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "استيكرات فينيل محببة بجليتر معدني براق يعكس الضوء ببريق جذاب يلفت الأنظار ويبرز جمال التصميم. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-glitter-stickers-glitter-stickers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-glitter-stickers-glitter-stickers/images/01_01_index_glitter-stickers.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات جليتر لامعة (Glitter Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات جليتر لامعة (Glitter Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "استيكرات فينيل محببة بجليتر معدني براق يعكس الضوء ببريق جذاب يلفت الأنظار ويبرز جمال التصميم. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-glitter-stickers-glitter-stickers/images/01_01_index_glitter-stickers.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات جليتر لامعة (Glitter Stickers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-glitter-stickers-glitter-stickers/images/01_01_index_glitter-stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-glitter-stickers-glitter-stickers/images/02_02_cover_glitter-stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-glitter-stickers-glitter-stickers/images/03_06_gallery_1_Personalized_glitter_stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-glitter-stickers-glitter-stickers/images/04_07_gallery_2_Die_cut_glitter_stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-glitter-stickers-glitter-stickers/images/05_08_gallery_3_Custom_glitter_stickers.webp"
+    ],
+    "description": "استيكرات فينيل محببة بجليتر معدني براق يعكس الضوء ببريق جذاب يلفت الأنظار ويبرز جمال التصميم. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-glitter-stickers-glitter-stickers",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-glitter-stickers-glitter-stickers/",
+      "priceCurrency": "EGP",
+      "price": 15,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_glitter-stickers.webp",
+      "relativePath": "images/01_01_index_glitter-stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/13_glitter-stickers_glitter-stickers/01_index_glitter-stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 22.7,
+      "altText": "استيكرات جليتر لامعة (Glitter Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_glitter-stickers.webp",
+      "relativePath": "images/02_02_cover_glitter-stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/13_glitter-stickers_glitter-stickers/02_cover_glitter-stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 641,
+      "sizeKb": 83.9,
+      "altText": "استيكرات جليتر لامعة (Glitter Stickers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Personalized_glitter_stickers.webp",
+      "relativePath": "images/03_06_gallery_1_Personalized_glitter_stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/13_glitter-stickers_glitter-stickers/06_gallery_1_Personalized_glitter_stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 31.4,
+      "altText": "استيكرات جليتر لامعة (Glitter Stickers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Die_cut_glitter_stickers.webp",
+      "relativePath": "images/04_07_gallery_2_Die_cut_glitter_stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/13_glitter-stickers_glitter-stickers/07_gallery_2_Die_cut_glitter_stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 21,
+      "altText": "استيكرات جليتر لامعة (Glitter Stickers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Custom_glitter_stickers.webp",
+      "relativePath": "images/05_08_gallery_3_Custom_glitter_stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/13_glitter-stickers_glitter-stickers/08_gallery_3_Custom_glitter_stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 24,
+      "altText": "استيكرات جليتر لامعة (Glitter Stickers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

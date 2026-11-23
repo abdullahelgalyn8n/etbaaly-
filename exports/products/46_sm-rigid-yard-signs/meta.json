@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-rigid-yard-signs",
+  "slug": "sm-rigid-yard-signs",
+  "title": "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs)",
+  "category": "تجهيزات مكاتب ويافط",
+  "categorySlug": "acrylics",
+  "subCategory": "يافطات مكاتب 3D",
+  "subCategorySlug": "signs",
+  "basePrice": 120,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "مقاوم للعوامل الجوية 🏡",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-rigid-yard-signs/",
+    "route": "/products/sm-rigid-yard-signs"
+  },
+  "seo": {
+    "metaTitle": "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "لافتات بلاستيك مضلع مقوى (كوروپلاست 4 مم) مقاوم للعوامل الجوية وأشعة الشمس والرياح، مطبوعة وجهين بدقة عالية مع أوتاد معدنية H-Stake للحدائق والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs)",
+      "تجهيزات مكاتب ويافط",
+      "يافطات مكاتب 3D",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "لافتات بلاستيك مضلع مقوى (كوروپلاست 4 مم) مقاوم للعوامل الجوية وأشعة الشمس والرياح، مطبوعة وجهين بدقة عالية مع أوتاد معدنية H-Stake للحدائق والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-rigid-yard-signs/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-rigid-yard-signs/images/01_index.webp",
+    "og:image:width": 600,
+    "og:image:height": 510,
+    "og:image:type": "image/webp",
+    "og:image:alt": "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "لافتات بلاستيك مضلع مقوى (كوروپلاست 4 مم) مقاوم للعوامل الجوية وأشعة الشمس والرياح، مطبوعة وجهين بدقة عالية مع أوتاد معدنية H-Stake للحدائق والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-rigid-yard-signs/images/01_index.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-rigid-yard-signs/images/01_index.webp",
+      "https://etbaaly.azagency.online/products/sm-rigid-yard-signs/images/02_cover.webp",
+      "https://etbaaly.azagency.online/products/sm-rigid-yard-signs/images/03_gallery_1.webp",
+      "https://etbaaly.azagency.online/products/sm-rigid-yard-signs/images/04_gallery_2.webp",
+      "https://etbaaly.azagency.online/products/sm-rigid-yard-signs/images/05_gallery_3.webp"
+    ],
+    "description": "لافتات بلاستيك مضلع مقوى (كوروپلاست 4 مم) مقاوم للعوامل الجوية وأشعة الشمس والرياح، مطبوعة وجهين بدقة عالية مع أوتاد معدنية H-Stake للحدائق والفعاليات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-rigid-yard-signs",
+    "category": "تجهيزات مكاتب ويافط",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-rigid-yard-signs/",
+      "priceCurrency": "EGP",
+      "price": 120,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_index.webp",
+      "relativePath": "images/01_index.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/06_rigid-yard-signs/index.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 600,
+      "height": 510,
+      "sizeKb": 12.1,
+      "altText": "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_cover.webp",
+      "relativePath": "images/02_cover.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/06_rigid-yard-signs/cover.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 598,
+      "sizeKb": 29.5,
+      "altText": "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_gallery_1.webp",
+      "relativePath": "images/03_gallery_1.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/06_rigid-yard-signs/gallery_1.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 608,
+      "height": 392,
+      "sizeKb": 38.5,
+      "altText": "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_gallery_2.webp",
+      "relativePath": "images/04_gallery_2.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/06_rigid-yard-signs/gallery_2.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 320,
+      "height": 180,
+      "sizeKb": 21.6,
+      "altText": "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_gallery_3.webp",
+      "relativePath": "images/05_gallery_3.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/06_rigid-yard-signs/gallery_3.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 320,
+      "height": 180,
+      "sizeKb": 13.4,
+      "altText": "يافطات إعلانية صلبة وقواعد يارد ساينز (Rigid Yard Signs) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

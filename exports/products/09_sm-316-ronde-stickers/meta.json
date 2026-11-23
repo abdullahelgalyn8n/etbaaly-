@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-316-ronde-stickers",
+  "slug": "sm-316-ronde-stickers",
+  "title": "استيكرات دائرية كلاسيكية (Circle Stickers)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "أشكال هندسية وقياسية",
+  "subCategorySlug": "shapes",
+  "basePrice": 8,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "دائري بريميوم ⚪",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-316-ronde-stickers/",
+    "route": "/products/sm-316-ronde-stickers"
+  },
+  "seo": {
+    "metaTitle": "استيكرات دائرية كلاسيكية (Circle Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "استيكرات فينيل دائرية مقصوصة بدقة تامة مع طبقة عازلة مقاومة للماء والخدش، الأكثر انتشاراً للشعارات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات دائرية كلاسيكية (Circle Stickers)",
+      "استيكرات",
+      "أشكال هندسية وقياسية",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات دائرية كلاسيكية (Circle Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "استيكرات فينيل دائرية مقصوصة بدقة تامة مع طبقة عازلة مقاومة للماء والخدش، الأكثر انتشاراً للشعارات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-316-ronde-stickers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-316-ronde-stickers/images/01_01_index_316.webp",
+    "og:image:width": 480,
+    "og:image:height": 408,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات دائرية كلاسيكية (Circle Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات دائرية كلاسيكية (Circle Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "استيكرات فينيل دائرية مقصوصة بدقة تامة مع طبقة عازلة مقاومة للماء والخدش، الأكثر انتشاراً للشعارات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-316-ronde-stickers/images/01_01_index_316.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات دائرية كلاسيكية (Circle Stickers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-316-ronde-stickers/images/01_01_index_316.webp",
+      "https://etbaaly.azagency.online/products/sm-316-ronde-stickers/images/02_02_cover_316.webp",
+      "https://etbaaly.azagency.online/products/sm-316-ronde-stickers/images/03_06_gallery_1_Custom_circle_stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-316-ronde-stickers/images/04_07_gallery_2_Circle_sticker_on_a_water_bottle.webp",
+      "https://etbaaly.azagency.online/products/sm-316-ronde-stickers/images/05_08_gallery_3_Various_custom_circle_stickers.webp"
+    ],
+    "description": "استيكرات فينيل دائرية مقصوصة بدقة تامة مع طبقة عازلة مقاومة للماء والخدش، الأكثر انتشاراً للشعارات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-316-ronde-stickers",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-316-ronde-stickers/",
+      "priceCurrency": "EGP",
+      "price": 8,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_316.webp",
+      "relativePath": "images/01_01_index_316.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/03_316_ronde-stickers/01_index_316.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 480,
+      "height": 408,
+      "sizeKb": 16.9,
+      "altText": "استيكرات دائرية كلاسيكية (Circle Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_316.webp",
+      "relativePath": "images/02_02_cover_316.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/03_316_ronde-stickers/02_cover_316.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 713,
+      "sizeKb": 55.6,
+      "altText": "استيكرات دائرية كلاسيكية (Circle Stickers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Custom_circle_stickers.webp",
+      "relativePath": "images/03_06_gallery_1_Custom_circle_stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/03_316_ronde-stickers/06_gallery_1_Custom_circle_stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 31.3,
+      "altText": "استيكرات دائرية كلاسيكية (Circle Stickers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Circle_sticker_on_a_water_bottle.webp",
+      "relativePath": "images/04_07_gallery_2_Circle_sticker_on_a_water_bottle.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/03_316_ronde-stickers/07_gallery_2_Circle_sticker_on_a_water_bottle.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 40.5,
+      "altText": "استيكرات دائرية كلاسيكية (Circle Stickers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Various_custom_circle_stickers.webp",
+      "relativePath": "images/05_08_gallery_3_Various_custom_circle_stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/03_316_ronde-stickers/08_gallery_3_Various_custom_circle_stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 29.8,
+      "altText": "استيكرات دائرية كلاسيكية (Circle Stickers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

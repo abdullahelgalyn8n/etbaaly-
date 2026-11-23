@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-white-label-hot-sauce",
+  "slug": "sm-white-label-hot-sauce",
+  "title": "صوص حار مخصص وايت ليبل (White Label Hot Sauce)",
+  "category": "هدايا شخصية وحفر ليزر",
+  "categorySlug": "buttons",
+  "subCategory": "مغناطيس وتذكارات",
+  "subCategorySlug": "magnets",
+  "basePrice": 85,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "ليبل كامل بشعارك 🌶️",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-white-label-hot-sauce/",
+    "route": "/products/sm-white-label-hot-sauce"
+  },
+  "seo": {
+    "metaTitle": "صوص حار مخصص وايت ليبل (White Label Hot Sauce) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "زجاجات صوص حار فاخر بنكهة حارة وحلوة متوازنة مع ليبل خاص يحمل بالكامل شعار شركتك أو فعاليتك، هدية دعائية غير تقليدية تبهر عملاءك وتخلد علامتك. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "صوص حار مخصص وايت ليبل (White Label Hot Sauce)",
+      "هدايا شخصية وحفر ليزر",
+      "مغناطيس وتذكارات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "صوص حار مخصص وايت ليبل (White Label Hot Sauce) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "زجاجات صوص حار فاخر بنكهة حارة وحلوة متوازنة مع ليبل خاص يحمل بالكامل شعار شركتك أو فعاليتك، هدية دعائية غير تقليدية تبهر عملاءك وتخلد علامتك. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-white-label-hot-sauce/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-white-label-hot-sauce/images/01_index.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "صوص حار مخصص وايت ليبل (White Label Hot Sauce) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "صوص حار مخصص وايت ليبل (White Label Hot Sauce) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "زجاجات صوص حار فاخر بنكهة حارة وحلوة متوازنة مع ليبل خاص يحمل بالكامل شعار شركتك أو فعاليتك، هدية دعائية غير تقليدية تبهر عملاءك وتخلد علامتك. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-white-label-hot-sauce/images/01_index.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "صوص حار مخصص وايت ليبل (White Label Hot Sauce)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-white-label-hot-sauce/images/01_index.webp",
+      "https://etbaaly.azagency.online/products/sm-white-label-hot-sauce/images/02_cover.webp",
+      "https://etbaaly.azagency.online/products/sm-white-label-hot-sauce/images/03_gallery_1.webp",
+      "https://etbaaly.azagency.online/products/sm-white-label-hot-sauce/images/04_gallery_2.webp",
+      "https://etbaaly.azagency.online/products/sm-white-label-hot-sauce/images/05_gallery_3.webp"
+    ],
+    "description": "زجاجات صوص حار فاخر بنكهة حارة وحلوة متوازنة مع ليبل خاص يحمل بالكامل شعار شركتك أو فعاليتك، هدية دعائية غير تقليدية تبهر عملاءك وتخلد علامتك. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-white-label-hot-sauce",
+    "category": "هدايا شخصية وحفر ليزر",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-white-label-hot-sauce/",
+      "priceCurrency": "EGP",
+      "price": 85,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_index.webp",
+      "relativePath": "images/01_index.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/08_white-label-hot-sauce/index.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 8.3,
+      "altText": "صوص حار مخصص وايت ليبل (White Label Hot Sauce) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_cover.webp",
+      "relativePath": "images/02_cover.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/08_white-label-hot-sauce/cover.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 780,
+      "height": 1220,
+      "sizeKb": 91,
+      "altText": "صوص حار مخصص وايت ليبل (White Label Hot Sauce) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_gallery_1.webp",
+      "relativePath": "images/03_gallery_1.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/08_white-label-hot-sauce/gallery_1.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1276,
+      "height": 696,
+      "sizeKb": 65.3,
+      "altText": "صوص حار مخصص وايت ليبل (White Label Hot Sauce) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_gallery_2.webp",
+      "relativePath": "images/04_gallery_2.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/08_white-label-hot-sauce/gallery_2.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 604,
+      "height": 328,
+      "sizeKb": 25.8,
+      "altText": "صوص حار مخصص وايت ليبل (White Label Hot Sauce) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_gallery_3.webp",
+      "relativePath": "images/05_gallery_3.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/08_white-label-hot-sauce/gallery_3.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 604,
+      "height": 328,
+      "sizeKb": 32.1,
+      "altText": "صوص حار مخصص وايت ليبل (White Label Hot Sauce) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

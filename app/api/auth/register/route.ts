@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { inMemoryStore, getDb } from "@/lib/db";
 import { hashPassword, validatePasswordStrength } from "@/lib/auth/password";
+import { generateSessionToken } from "@/lib/auth/sessionGuard";
 import { sanitizeString, sanitizeEmail, sanitizePhone, sanitizeUsername } from "@/lib/security/sanitize";
 
 export async function POST(request: NextRequest) {
@@ -131,21 +132,35 @@ export async function POST(request: NextRequest) {
 
     inMemoryStore.users.push(newUser);
 
-    return NextResponse.json({
+    const userPayload = {
+      id: newUser.id,
+      username: newUser.username,
+      email: newUser.email,
+      role: newUser.role,
+      full_name: newUser.full_name,
+      company_name: newUser.company_name,
+      phone: newUser.phone,
+      tax_number: newUser.tax_number,
+      address: newUser.address,
+    };
+
+    const sessionToken = generateSessionToken(userPayload);
+    const res = NextResponse.json({
       success: true,
       message: "تم إنشاء حسابك وتأكيد بيانات التواصل بنجاح.",
-      user: {
-        id: newUser.id,
-        username: newUser.username,
-        email: newUser.email,
-        role: newUser.role,
-        full_name: newUser.full_name,
-        company_name: newUser.company_name,
-        phone: newUser.phone,
-        tax_number: newUser.tax_number,
-        address: newUser.address,
-      },
+      user: userPayload,
+      token: sessionToken,
     });
+
+    res.cookies.set("etbaaly_session_token", sessionToken, {
+      httpOnly: true,
+      path: "/",
+      sameSite: "lax",
+      maxAge: 7 * 24 * 60 * 60,
+      secure: process.env.NODE_ENV === "production",
+    });
+
+    return res;
   } catch (err: any) {
     return NextResponse.json(
       { error: "تعذر إنشاء الحساب، يرجى المحاولة مرة أخرى." },

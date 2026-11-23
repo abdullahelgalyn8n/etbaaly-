@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرض صور مقالات إطبعلي | Etbaaly Articles Media Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card-bg: #181b24;
+      --border: rgba(255, 255, 255, 0.08);
+      --crimson: #c93b41;
+      --crimson-hover: #b12f35;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --accent: #3b82f6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      padding: 2rem 1rem 4rem;
+      line-height: 1.6;
+    }
+    .container { max-width: 1400px; mx-auto; margin: 0 auto; }
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(201, 59, 65, 0.15);
+      color: #ff6b72;
+      border: 1px solid rgba(201, 59, 65, 0.3);
+      padding: 0.35rem 1rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 900;
+      margin-bottom: 0.5rem;
+      color: #fff;
+    }
+    p.subtitle {
+      color: var(--text-muted);
+      max-width: 700px;
+      margin: 0 auto 1.5rem;
+      font-size: 1rem;
+    }
+    .stats-bar {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+    .stat-item {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      padding: 0.5rem 1.25rem;
+      border-radius: 12px;
+      font-size: 0.9rem;
+    }
+    .stat-item b { color: #fff; font-size: 1.1rem; margin-right: 0.25rem; }
+
+    /* Controls */
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+      background: var(--card-bg);
+      padding: 1.25rem;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+    }
+    @media (min-width: 768px) {
+      .controls { flex-direction: row; align-items: center; justify-content: space-between; }
+    }
+    .search-box {
+      flex: 1;
+      position: relative;
+    }
+    .search-input {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid var(--border);
+      padding: 0.75rem 1.25rem;
+      border-radius: 10px;
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .search-input:focus { border-color: var(--crimson); }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .filter-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 0.45rem 1rem;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--crimson);
+      color: #fff;
+      border-color: var(--crimson);
+    }
+
+    /* Grid */
+    .articles-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+    @media (min-width: 768px) {
+      .articles-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 1200px) {
+      .articles-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* Card */
+    .article-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .article-card:hover {
+      border-color: rgba(201, 59, 65, 0.4);
+      transform: translateY(-2px);
+    }
+    .card-header {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.4;
+    }
+    .card-cat {
+      background: rgba(59, 130, 246, 0.15);
+      color: #60a5fa;
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      white-space: nowrap;
+      font-weight: 700;
+    }
+
+    /* Images Container */
+    .images-container {
+      padding: 1.25rem 1.5rem;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 1rem;
+      align-items: stretch;
+      background: rgba(0, 0, 0, 0.15);
+    }
+    @media (max-width: 600px) {
+      .images-container { grid-template-columns: 1fr; }
+    }
+
+    .img-box {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .img-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .img-wrap {
+      position: relative;
+      background: #000;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      cursor: zoom-in;
+      transition: transform 0.3s;
+    }
+    .img-wrap img:hover { transform: scale(1.03); }
+    .dim-tag {
+      position: absolute;
+      bottom: 6px;
+      left: 6px;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(4px);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.7rem;
+      color: #e5e7eb;
+    }
+    .size-tag {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      background: rgba(201, 59, 65, 0.85);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.7rem;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .card-footer {
+      padding: 1rem 1.5rem;
+      margin-top: auto;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .folder-link {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      text-decoration: none;
+      font-family: monospace;
+      direction: ltr;
+    }
+    .action-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .action-btn:hover {
+      background: var(--crimson);
+      color: #fff;
+    }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(8px);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .modal.active { display: flex; }
+    .modal-content {
+      max-width: 90vw;
+      max-height: 85vh;
+      position: relative;
+    }
+    .modal-content img {
+      max-width: 100%;
+      max-height: 80vh;
+      border-radius: 12px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+    .close-btn {
+      position: absolute;
+      top: -2.5rem;
+      left: 0;
+      color: #fff;
+      font-size: 1.5rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #10b981;
+      color: #fff;
+      padding: 0.5rem 1.5rem;
+      border-radius: 9999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      display: none;
+      z-index: 2000;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">منصة المعرفة والمقالات | إطبعلي 2026</div>
+      <h1>معرض صور مقالات إطبعلي المصدرة</h1>
+      <p class="subtitle">استعراض وتفقد شامل لجميع صور المقالات الـ 20 بصيغة WebP فائقة الجودة والسرعة، متضمنة صور البانر 16:9 والصور المربعة 1:1 مع الأبعاد والأحجام والنصوص البديلة.</p>
+      <div class="stats-bar">
+        <div class="stat-item"><b>20</b> مقالاً معتمداً</div>
+        <div class="stat-item"><b>40</b> صورة WebP</div>
+        <div class="stat-item"><b>100%</b> نقاء وضغط احترافي</div>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="search-box">
+        <input type="text" id="searchInput" class="search-input" placeholder="ابحث باسم المقال، الكلمة المفتاحية، أو الرابط...">
+      </div>
+      <div class="filters">
+        <button class="filter-btn active" data-cat="all">الكل</button>
+        <button class="filter-btn" data-cat="علب وتغليف المنتجات">علب وتغليف المنتجات</button><button class="filter-btn" data-cat="طباعة الأوفست والدعاية">طباعة الأوفست والدعاية</button><button class="filter-btn" data-cat="الاستيكرات والملصقات">الاستيكرات والملصقات</button><button class="filter-btn" data-cat="الأكياس والشنط الورقية">الأكياس والشنط الورقية</button><button class="filter-btn" data-cat="الهدايا الدعائية واليونيفورم">الهدايا الدعائية واليونيفورم</button><button class="filter-btn" data-cat="اليفط والإعلانات الخارجية">اليفط والإعلانات الخارجية</button><button class="filter-btn" data-cat="دليل وخامات الطباعة">دليل وخامات الطباعة</button>
+      </div>
+    </div>
+
+    <div class="articles-grid" id="articlesGrid">
+      
+        <div class="article-card" data-category="علب وتغليف المنتجات" data-search="دليل خامات وتصنيع علب الكرتون وتغليف المنتجات الفاخر للشركات والمتاجر تصنيع علب الكرتون وتغليف المنتجات دليل-خامات-تصنيع-علب-الكرتون-التغليف">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #1 • 9 دقائق قراءة</div>
+              <h2 class="card-title">دليل خامات وتصنيع علب الكرتون وتغليف المنتجات الفاخر للشركات والمتاجر</h2>
+            </div>
+            <span class="card-cat">علب وتغليف المنتجات</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('دليل خامات وتصنيع علب الكرتون وتغليف المنتجات الفاخر للشركات والمتاجر - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="01_دليل-خامات-تصنيع-علب-الكرتون-التغليف/images/01_banner_دليل-خامات-تصنيع-علب-الكرتون-التغليف.webp" alt="دليل خامات وتصنيع علب الكرتون وتغليف المنتجات الفاخر للشركات والمتاجر - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">118.7 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('دليل خامات وتصنيع علب الكرتون وتغليف المنتجات الفاخر للشركات والمتاجر - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="01_دليل-خامات-تصنيع-علب-الكرتون-التغليف/images/02_square_1x1_دليل-خامات-تصنيع-علب-الكرتون-التغليف.webp" alt="دليل خامات وتصنيع علب الكرتون وتغليف المنتجات الفاخر للشركات والمتاجر - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">108.4 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./01_دليل-خامات-تصنيع-علب-الكرتون-التغليف/README.md" class="folder-link">📁 01_دليل-خامات-تصنيع-علب-الكرتون-التغليف</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/دليل-خامات-تصنيع-علب-الكرتون-التغليف/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('تصنيع علب الكرتون وتغليف المنتجات')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="طباعة الأوفست والدعاية" data-search="الفرق بين طباعة الأوفست والطباعة الرقمية: دليلك الشامل لاختيار التقنية الأنسب لمشروعك الفرق بين طباعة الاوفست والرقمية الفرق-بين-طباعة-الاوفست-والرقمية">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #2 • 9 دقائق قراءة</div>
+              <h2 class="card-title">الفرق بين طباعة الأوفست والطباعة الرقمية: دليلك الشامل لاختيار التقنية الأنسب لمشروعك</h2>
+            </div>
+            <span class="card-cat">طباعة الأوفست والدعاية</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('الفرق بين طباعة الأوفست والطباعة الرقمية: دليلك الشامل لاختيار التقنية الأنسب لمشروعك - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="02_الفرق-بين-طباعة-الاوفست-والرقمية/images/01_banner_الفرق-بين-طباعة-الاوفست-والرقمية.webp" alt="الفرق بين طباعة الأوفست والطباعة الرقمية: دليلك الشامل لاختيار التقنية الأنسب لمشروعك - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">86.9 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('الفرق بين طباعة الأوفست والطباعة الرقمية: دليلك الشامل لاختيار التقنية الأنسب لمشروعك - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="02_الفرق-بين-طباعة-الاوفست-والرقمية/images/02_square_1x1_الفرق-بين-طباعة-الاوفست-والرقمية.webp" alt="الفرق بين طباعة الأوفست والطباعة الرقمية: دليلك الشامل لاختيار التقنية الأنسب لمشروعك - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">98.4 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./02_الفرق-بين-طباعة-الاوفست-والرقمية/README.md" class="folder-link">📁 02_الفرق-بين-طباعة-الاوفست-والرقمية</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/الفرق-بين-طباعة-الاوفست-والرقمية/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('الفرق بين طباعة الاوفست والرقمية')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="الاستيكرات والملصقات" data-search="أنواع الاستيكرات والرول ليبل: كيف تختار الملصق المناسب لمنتجك؟ انواع الاستيكرات والرول ليبل انواع-الاستيكرات-والرول-ليبل-للمنتجات">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #3 • 9 دقائق قراءة</div>
+              <h2 class="card-title">أنواع الاستيكرات والرول ليبل: كيف تختار الملصق المناسب لمنتجك؟</h2>
+            </div>
+            <span class="card-cat">الاستيكرات والملصقات</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('أنواع الاستيكرات والرول ليبل: كيف تختار الملصق المناسب لمنتجك؟ - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="03_انواع-الاستيكرات-والرول-ليبل-للمنتجات/images/01_banner_انواع-الاستيكرات-والرول-ليبل-للمنتجات.webp" alt="أنواع الاستيكرات والرول ليبل: كيف تختار الملصق المناسب لمنتجك؟ - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">102.3 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('أنواع الاستيكرات والرول ليبل: كيف تختار الملصق المناسب لمنتجك؟ - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="03_انواع-الاستيكرات-والرول-ليبل-للمنتجات/images/02_square_1x1_انواع-الاستيكرات-والرول-ليبل-للمنتجات.webp" alt="أنواع الاستيكرات والرول ليبل: كيف تختار الملصق المناسب لمنتجك؟ - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">120 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./03_انواع-الاستيكرات-والرول-ليبل-للمنتجات/README.md" class="folder-link">📁 03_انواع-الاستيكرات-والرول-ليبل-للمنتجات</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/انواع-الاستيكرات-والرول-ليبل-للمنتجات/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('انواع الاستيكرات والرول ليبل')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="الأكياس والشنط الورقية" data-search="دليل اختيار الأكياس والشنط الورقية للبراندات والمتاجر: الخامات والمقاسات والمقابض تصنيع الشنط والاكياس الورقية للمتاجر دليل-الشنط-والاكياس-الورقية-للمتاجر">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #4 • 8 دقائق قراءة</div>
+              <h2 class="card-title">دليل اختيار الأكياس والشنط الورقية للبراندات والمتاجر: الخامات والمقاسات والمقابض</h2>
+            </div>
+            <span class="card-cat">الأكياس والشنط الورقية</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('دليل اختيار الأكياس والشنط الورقية للبراندات والمتاجر: الخامات والمقاسات والمقابض - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="04_دليل-الشنط-والاكياس-الورقية-للمتاجر/images/01_banner_دليل-الشنط-والاكياس-الورقية-للمتاجر.webp" alt="دليل اختيار الأكياس والشنط الورقية للبراندات والمتاجر: الخامات والمقاسات والمقابض - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">64.3 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('دليل اختيار الأكياس والشنط الورقية للبراندات والمتاجر: الخامات والمقاسات والمقابض - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="04_دليل-الشنط-والاكياس-الورقية-للمتاجر/images/02_square_1x1_دليل-الشنط-والاكياس-الورقية-للمتاجر.webp" alt="دليل اختيار الأكياس والشنط الورقية للبراندات والمتاجر: الخامات والمقاسات والمقابض - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">70.7 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./04_دليل-الشنط-والاكياس-الورقية-للمتاجر/README.md" class="folder-link">📁 04_دليل-الشنط-والاكياس-الورقية-للمتاجر</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/دليل-الشنط-والاكياس-الورقية-للمتاجر/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('تصنيع الشنط والاكياس الورقية للمتاجر')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="الهدايا الدعائية واليونيفورم" data-search="أفضل الهدايا الدعائية واليونيفورم للشركات والمؤتمرات: دليل بناء الولاء المؤسسي الهدايا الدعائية واليونيفورم للشركات افضل-الهدايا-الدعائية-واليونيفورم-للشركات">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #5 • 9 دقائق قراءة</div>
+              <h2 class="card-title">أفضل الهدايا الدعائية واليونيفورم للشركات والمؤتمرات: دليل بناء الولاء المؤسسي</h2>
+            </div>
+            <span class="card-cat">الهدايا الدعائية واليونيفورم</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('أفضل الهدايا الدعائية واليونيفورم للشركات والمؤتمرات: دليل بناء الولاء المؤسسي - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="05_افضل-الهدايا-الدعائية-واليونيفورم-للشركات/images/01_banner_افضل-الهدايا-الدعائية-واليونيفورم-للشركات.webp" alt="أفضل الهدايا الدعائية واليونيفورم للشركات والمؤتمرات: دليل بناء الولاء المؤسسي - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">89.5 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('أفضل الهدايا الدعائية واليونيفورم للشركات والمؤتمرات: دليل بناء الولاء المؤسسي - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="05_افضل-الهدايا-الدعائية-واليونيفورم-للشركات/images/02_square_1x1_افضل-الهدايا-الدعائية-واليونيفورم-للشركات.webp" alt="أفضل الهدايا الدعائية واليونيفورم للشركات والمؤتمرات: دليل بناء الولاء المؤسسي - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">83.4 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./05_افضل-الهدايا-الدعائية-واليونيفورم-للشركات/README.md" class="folder-link">📁 05_افضل-الهدايا-الدعائية-واليونيفورم-للشركات</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/افضل-الهدايا-الدعائية-واليونيفورم-للشركات/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('الهدايا الدعائية واليونيفورم للشركات')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="اليفط والإعلانات الخارجية" data-search="دليل لافتات المحلات واليفط الإعلانية: أنواع الكلادينج، الأكريليك، والنيون ليد لافتات المحلات واليفط الاعلانية دليل-لافتات-المحلات-واليفط-الاعلانية">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #6 • 9 دقائق قراءة</div>
+              <h2 class="card-title">دليل لافتات المحلات واليفط الإعلانية: أنواع الكلادينج، الأكريليك، والنيون ليد</h2>
+            </div>
+            <span class="card-cat">اليفط والإعلانات الخارجية</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('دليل لافتات المحلات واليفط الإعلانية: أنواع الكلادينج، الأكريليك، والنيون ليد - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="06_دليل-لافتات-المحلات-واليفط-الاعلانية/images/01_banner_دليل-لافتات-المحلات-واليفط-الاعلانية.webp" alt="دليل لافتات المحلات واليفط الإعلانية: أنواع الكلادينج، الأكريليك، والنيون ليد - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">83.6 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('دليل لافتات المحلات واليفط الإعلانية: أنواع الكلادينج، الأكريليك، والنيون ليد - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="06_دليل-لافتات-المحلات-واليفط-الاعلانية/images/02_square_1x1_دليل-لافتات-المحلات-واليفط-الاعلانية.webp" alt="دليل لافتات المحلات واليفط الإعلانية: أنواع الكلادينج، الأكريليك، والنيون ليد - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">88.3 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./06_دليل-لافتات-المحلات-واليفط-الاعلانية/README.md" class="folder-link">📁 06_دليل-لافتات-المحلات-واليفط-الاعلانية</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/دليل-لافتات-المحلات-واليفط-الاعلانية/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('لافتات المحلات واليفط الاعلانية')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="دليل وخامات الطباعة" data-search="دليل تجهيز ملفات الطباعة Preflight: أسرار CMYK وهوامش القص والتفريغ تجهيز ملفات الطباعة CMYK هوامش القص دليل-تجهيز-ملفات-الطباعة-cmyk">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #7 • 9 دقائق قراءة</div>
+              <h2 class="card-title">دليل تجهيز ملفات الطباعة Preflight: أسرار CMYK وهوامش القص والتفريغ</h2>
+            </div>
+            <span class="card-cat">دليل وخامات الطباعة</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('دليل تجهيز ملفات الطباعة Preflight: أسرار CMYK وهوامش القص والتفريغ - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="07_دليل-تجهيز-ملفات-الطباعة-cmyk/images/01_banner_دليل-تجهيز-ملفات-الطباعة-cmyk.webp" alt="دليل تجهيز ملفات الطباعة Preflight: أسرار CMYK وهوامش القص والتفريغ - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">99 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('دليل تجهيز ملفات الطباعة Preflight: أسرار CMYK وهوامش القص والتفريغ - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="07_دليل-تجهيز-ملفات-الطباعة-cmyk/images/02_square_1x1_دليل-تجهيز-ملفات-الطباعة-cmyk.webp" alt="دليل تجهيز ملفات الطباعة Preflight: أسرار CMYK وهوامش القص والتفريغ - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">114.6 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./07_دليل-تجهيز-ملفات-الطباعة-cmyk/README.md" class="folder-link">📁 07_دليل-تجهيز-ملفات-الطباعة-cmyk</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/دليل-تجهيز-ملفات-الطباعة-cmyk/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('تجهيز ملفات الطباعة CMYK هوامش القص')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="دليل وخامات الطباعة" data-search="تشطيبات الطباعة الفاخرة: السلوفان المخملي، السبوت UV، والبصمة الحرارية تشطيبات الطباعة الفاخرة سلوفان وسبوت يو في تشطيبات-الطباعة-الفاخرة-سلوفان-سبوت-يو-في">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #8 • 9 دقائق قراءة</div>
+              <h2 class="card-title">تشطيبات الطباعة الفاخرة: السلوفان المخملي، السبوت UV، والبصمة الحرارية</h2>
+            </div>
+            <span class="card-cat">دليل وخامات الطباعة</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('تشطيبات الطباعة الفاخرة: السلوفان المخملي، السبوت UV، والبصمة الحرارية - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="08_تشطيبات-الطباعة-الفاخرة-سلوفان-سبوت-يو-في/images/01_banner_تشطيبات-الطباعة-الفاخرة-سلوفان-سبوت-يو-في.webp" alt="تشطيبات الطباعة الفاخرة: السلوفان المخملي، السبوت UV، والبصمة الحرارية - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">101.4 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('تشطيبات الطباعة الفاخرة: السلوفان المخملي، السبوت UV، والبصمة الحرارية - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="08_تشطيبات-الطباعة-الفاخرة-سلوفان-سبوت-يو-في/images/02_square_1x1_تشطيبات-الطباعة-الفاخرة-سلوفان-سبوت-يو-في.webp" alt="تشطيبات الطباعة الفاخرة: السلوفان المخملي، السبوت UV، والبصمة الحرارية - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">133.4 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./08_تشطيبات-الطباعة-الفاخرة-سلوفان-سبوت-يو-في/README.md" class="folder-link">📁 08_تشطيبات-الطباعة-الفاخرة-سلوفان-سبوت-يو-في</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/تشطيبات-الطباعة-الفاخرة-سلوفان-سبوت-يو-في/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('تشطيبات الطباعة الفاخرة سلوفان وسبوت يو في')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="علب وتغليف المنتجات" data-search="مقارنة بين كرتون الدوبلكس، السوليد (SBS)، والكرافت في تغليف المنتجات مقارنة كرتون الدوبلكس والسوليد والكرافت مقارنة-كرتون-الدوبلكس-والسوليد-والكرافت">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #9 • 9 دقائق قراءة</div>
+              <h2 class="card-title">مقارنة بين كرتون الدوبلكس، السوليد (SBS)، والكرافت في تغليف المنتجات</h2>
+            </div>
+            <span class="card-cat">علب وتغليف المنتجات</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('مقارنة بين كرتون الدوبلكس، السوليد (SBS)، والكرافت في تغليف المنتجات - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="09_مقارنة-كرتون-الدوبلكس-والسوليد-والكرافت/images/01_banner_مقارنة-كرتون-الدوبلكس-والسوليد-والكرافت.webp" alt="مقارنة بين كرتون الدوبلكس، السوليد (SBS)، والكرافت في تغليف المنتجات - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">94.3 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('مقارنة بين كرتون الدوبلكس، السوليد (SBS)، والكرافت في تغليف المنتجات - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="09_مقارنة-كرتون-الدوبلكس-والسوليد-والكرافت/images/02_square_1x1_مقارنة-كرتون-الدوبلكس-والسوليد-والكرافت.webp" alt="مقارنة بين كرتون الدوبلكس، السوليد (SBS)، والكرافت في تغليف المنتجات - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">117.5 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./09_مقارنة-كرتون-الدوبلكس-والسوليد-والكرافت/README.md" class="folder-link">📁 09_مقارنة-كرتون-الدوبلكس-والسوليد-والكرافت</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/مقارنة-كرتون-الدوبلكس-والسوليد-والكرافت/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('مقارنة كرتون الدوبلكس والسوليد والكرافت')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="علب وتغليف المنتجات" data-search="دليل صناعة علب الهارد بوكس (Rigid Boxes) للعطور والمجوهرات والساعات صناعة علب الهارد بوكس الفاخرة صناعة-علب-الهارد-بوكس-الفاخرة">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #10 • 9 دقائق قراءة</div>
+              <h2 class="card-title">دليل صناعة علب الهارد بوكس (Rigid Boxes) للعطور والمجوهرات والساعات</h2>
+            </div>
+            <span class="card-cat">علب وتغليف المنتجات</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('دليل صناعة علب الهارد بوكس (Rigid Boxes) للعطور والمجوهرات والساعات - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="10_صناعة-علب-الهارد-بوكس-الفاخرة/images/01_banner_صناعة-علب-الهارد-بوكس-الفاخرة.webp" alt="دليل صناعة علب الهارد بوكس (Rigid Boxes) للعطور والمجوهرات والساعات - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">80.1 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('دليل صناعة علب الهارد بوكس (Rigid Boxes) للعطور والمجوهرات والساعات - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="10_صناعة-علب-الهارد-بوكس-الفاخرة/images/02_square_1x1_صناعة-علب-الهارد-بوكس-الفاخرة.webp" alt="دليل صناعة علب الهارد بوكس (Rigid Boxes) للعطور والمجوهرات والساعات - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">110.3 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./10_صناعة-علب-الهارد-بوكس-الفاخرة/README.md" class="folder-link">📁 10_صناعة-علب-الهارد-بوكس-الفاخرة</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/صناعة-علب-الهارد-بوكس-الفاخرة/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('صناعة علب الهارد بوكس الفاخرة')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="علب وتغليف المنتجات" data-search="كيف تصمم سكينة علبة (Dieline Template) احترافية وتتجنب أخطاء التكسير؟ تصميم سكاكين العلب داي كت تصميم-سكاكين-العلب-والتغليف-داي-كت">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #11 • 9 دقائق قراءة</div>
+              <h2 class="card-title">كيف تصمم سكينة علبة (Dieline Template) احترافية وتتجنب أخطاء التكسير؟</h2>
+            </div>
+            <span class="card-cat">علب وتغليف المنتجات</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('كيف تصمم سكينة علبة (Dieline Template) احترافية وتتجنب أخطاء التكسير؟ - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="11_تصميم-سكاكين-العلب-والتغليف-داي-كت/images/01_banner_تصميم-سكاكين-العلب-والتغليف-داي-كت.webp" alt="كيف تصمم سكينة علبة (Dieline Template) احترافية وتتجنب أخطاء التكسير؟ - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">92.9 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('كيف تصمم سكينة علبة (Dieline Template) احترافية وتتجنب أخطاء التكسير؟ - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="11_تصميم-سكاكين-العلب-والتغليف-داي-كت/images/02_square_1x1_تصميم-سكاكين-العلب-والتغليف-داي-كت.webp" alt="كيف تصمم سكينة علبة (Dieline Template) احترافية وتتجنب أخطاء التكسير؟ - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">119.5 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./11_تصميم-سكاكين-العلب-والتغليف-داي-كت/README.md" class="folder-link">📁 11_تصميم-سكاكين-العلب-والتغليف-داي-كت</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/تصميم-سكاكين-العلب-والتغليف-داي-كت/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('تصميم سكاكين العلب داي كت')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="طباعة الأوفست والدعاية" data-search="أسرار تصميم وطباعة الفلايرات والبروشورات التسويقية لزيادة المبيعات طباعة الفلايرات والبروشورات التسويقية تصميم-وطباعة-الفلايرات-والبروشورات-التسويقية">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #12 • 8 دقائق قراءة</div>
+              <h2 class="card-title">أسرار تصميم وطباعة الفلايرات والبروشورات التسويقية لزيادة المبيعات</h2>
+            </div>
+            <span class="card-cat">طباعة الأوفست والدعاية</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('أسرار تصميم وطباعة الفلايرات والبروشورات التسويقية لزيادة المبيعات - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="12_تصميم-وطباعة-الفلايرات-والبروشورات-التسويقية/images/01_banner_تصميم-وطباعة-الفلايرات-والبروشورات-التسويقية.webp" alt="أسرار تصميم وطباعة الفلايرات والبروشورات التسويقية لزيادة المبيعات - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">110.2 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('أسرار تصميم وطباعة الفلايرات والبروشورات التسويقية لزيادة المبيعات - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="12_تصميم-وطباعة-الفلايرات-والبروشورات-التسويقية/images/02_square_1x1_تصميم-وطباعة-الفلايرات-والبروشورات-التسويقية.webp" alt="أسرار تصميم وطباعة الفلايرات والبروشورات التسويقية لزيادة المبيعات - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">143.3 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./12_تصميم-وطباعة-الفلايرات-والبروشورات-التسويقية/README.md" class="folder-link">📁 12_تصميم-وطباعة-الفلايرات-والبروشورات-التسويقية</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/تصميم-وطباعة-الفلايرات-والبروشورات-التسويقية/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('طباعة الفلايرات والبروشورات التسويقية')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="الاستيكرات والملصقات" data-search="دليل الرول ليبل (Roll Labels) لخطوط التعبئة والتغليف الآلية والمصانع رول ليبل خطوط الانتاج الاتوماتيكية الرول-ليبل-لخطوط-الانتاج-الاتوماتيكية">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #13 • 9 دقائق قراءة</div>
+              <h2 class="card-title">دليل الرول ليبل (Roll Labels) لخطوط التعبئة والتغليف الآلية والمصانع</h2>
+            </div>
+            <span class="card-cat">الاستيكرات والملصقات</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('دليل الرول ليبل (Roll Labels) لخطوط التعبئة والتغليف الآلية والمصانع - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="13_الرول-ليبل-لخطوط-الانتاج-الاتوماتيكية/images/01_banner_الرول-ليبل-لخطوط-الانتاج-الاتوماتيكية.webp" alt="دليل الرول ليبل (Roll Labels) لخطوط التعبئة والتغليف الآلية والمصانع - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">82.4 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('دليل الرول ليبل (Roll Labels) لخطوط التعبئة والتغليف الآلية والمصانع - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="13_الرول-ليبل-لخطوط-الانتاج-الاتوماتيكية/images/02_square_1x1_الرول-ليبل-لخطوط-الانتاج-الاتوماتيكية.webp" alt="دليل الرول ليبل (Roll Labels) لخطوط التعبئة والتغليف الآلية والمصانع - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">92.4 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./13_الرول-ليبل-لخطوط-الانتاج-الاتوماتيكية/README.md" class="folder-link">📁 13_الرول-ليبل-لخطوط-الانتاج-الاتوماتيكية</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/الرول-ليبل-لخطوط-الانتاج-الاتوماتيكية/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('رول ليبل خطوط الانتاج الاتوماتيكية')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="الاستيكرات والملصقات" data-search="استيكرات الفينيل المقاومة للماء والزيوت: دليلك لعبوات المشروبات ومستحضرات التجميل استيكرات فينيل مقاومة للماء والزيوت استيكرات-مقاومة-للماء-والزيوت-فينيل">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #14 • 9 دقائق قراءة</div>
+              <h2 class="card-title">استيكرات الفينيل المقاومة للماء والزيوت: دليلك لعبوات المشروبات ومستحضرات التجميل</h2>
+            </div>
+            <span class="card-cat">الاستيكرات والملصقات</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('استيكرات الفينيل المقاومة للماء والزيوت: دليلك لعبوات المشروبات ومستحضرات التجميل - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="14_استيكرات-مقاومة-للماء-والزيوت-فينيل/images/01_banner_استيكرات-مقاومة-للماء-والزيوت-فينيل.webp" alt="استيكرات الفينيل المقاومة للماء والزيوت: دليلك لعبوات المشروبات ومستحضرات التجميل - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">116 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('استيكرات الفينيل المقاومة للماء والزيوت: دليلك لعبوات المشروبات ومستحضرات التجميل - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="14_استيكرات-مقاومة-للماء-والزيوت-فينيل/images/02_square_1x1_استيكرات-مقاومة-للماء-والزيوت-فينيل.webp" alt="استيكرات الفينيل المقاومة للماء والزيوت: دليلك لعبوات المشروبات ومستحضرات التجميل - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">89.9 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./14_استيكرات-مقاومة-للماء-والزيوت-فينيل/README.md" class="folder-link">📁 14_استيكرات-مقاومة-للماء-والزيوت-فينيل</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/استيكرات-مقاومة-للماء-والزيوت-فينيل/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('استيكرات فينيل مقاومة للماء والزيوت')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="الأكياس والشنط الورقية" data-search="مقارنة بين الشنط الورقية الكرافت والشنط الكوشيه الفاخرة للمحلات والمطاعم مقارنة الشنط الورقية الكرافت والكوشيه مقارنة-الشنط-الورقية-الكرافت-والكوشيه">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #15 • 8 دقائق قراءة</div>
+              <h2 class="card-title">مقارنة بين الشنط الورقية الكرافت والشنط الكوشيه الفاخرة للمحلات والمطاعم</h2>
+            </div>
+            <span class="card-cat">الأكياس والشنط الورقية</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('مقارنة بين الشنط الورقية الكرافت والشنط الكوشيه الفاخرة للمحلات والمطاعم - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="15_مقارنة-الشنط-الورقية-الكرافت-والكوشيه/images/01_banner_مقارنة-الشنط-الورقية-الكرافت-والكوشيه.webp" alt="مقارنة بين الشنط الورقية الكرافت والشنط الكوشيه الفاخرة للمحلات والمطاعم - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">90.5 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('مقارنة بين الشنط الورقية الكرافت والشنط الكوشيه الفاخرة للمحلات والمطاعم - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="15_مقارنة-الشنط-الورقية-الكرافت-والكوشيه/images/02_square_1x1_مقارنة-الشنط-الورقية-الكرافت-والكوشيه.webp" alt="مقارنة بين الشنط الورقية الكرافت والشنط الكوشيه الفاخرة للمحلات والمطاعم - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">110.4 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./15_مقارنة-الشنط-الورقية-الكرافت-والكوشيه/README.md" class="folder-link">📁 15_مقارنة-الشنط-الورقية-الكرافت-والكوشيه</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/مقارنة-الشنط-الورقية-الكرافت-والكوشيه/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('مقارنة الشنط الورقية الكرافت والكوشيه')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="طباعة الأوفست والدعاية" data-search="دليل تصميم وطباعة الهوية الورقية المتكاملة للشركات: الفولدرات، الأظرف، والأوراق الرسمية طباعة الهوية الورقية والمطبوعات المكتبية تصميم-الهوية-الورقية-والمطبوعات-المكتبية">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #16 • 9 دقائق قراءة</div>
+              <h2 class="card-title">دليل تصميم وطباعة الهوية الورقية المتكاملة للشركات: الفولدرات، الأظرف، والأوراق الرسمية</h2>
+            </div>
+            <span class="card-cat">طباعة الأوفست والدعاية</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('دليل تصميم وطباعة الهوية الورقية المتكاملة للشركات: الفولدرات، الأظرف، والأوراق الرسمية - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="16_تصميم-الهوية-الورقية-والمطبوعات-المكتبية/images/01_banner_تصميم-الهوية-الورقية-والمطبوعات-المكتبية.webp" alt="دليل تصميم وطباعة الهوية الورقية المتكاملة للشركات: الفولدرات، الأظرف، والأوراق الرسمية - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">74.6 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('دليل تصميم وطباعة الهوية الورقية المتكاملة للشركات: الفولدرات، الأظرف، والأوراق الرسمية - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="16_تصميم-الهوية-الورقية-والمطبوعات-المكتبية/images/02_square_1x1_تصميم-الهوية-الورقية-والمطبوعات-المكتبية.webp" alt="دليل تصميم وطباعة الهوية الورقية المتكاملة للشركات: الفولدرات، الأظرف، والأوراق الرسمية - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">83.7 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./16_تصميم-الهوية-الورقية-والمطبوعات-المكتبية/README.md" class="folder-link">📁 16_تصميم-الهوية-الورقية-والمطبوعات-المكتبية</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/تصميم-الهوية-الورقية-والمطبوعات-المكتبية/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('طباعة الهوية الورقية والمطبوعات المكتبية')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="دليل وخامات الطباعة" data-search="أسرار مطابقة ألوان البانتون (Pantone PMS) في طباعة الأوفست والإنتاج التجاري مطابقة الوان البانتون Pantone الاوفست مطابقة-الوان-البانتون-في-طباعة-الاوفست">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #17 • 9 دقائق قراءة</div>
+              <h2 class="card-title">أسرار مطابقة ألوان البانتون (Pantone PMS) في طباعة الأوفست والإنتاج التجاري</h2>
+            </div>
+            <span class="card-cat">دليل وخامات الطباعة</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('أسرار مطابقة ألوان البانتون (Pantone PMS) في طباعة الأوفست والإنتاج التجاري - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="17_مطابقة-الوان-البانتون-في-طباعة-الاوفست/images/01_banner_مطابقة-الوان-البانتون-في-طباعة-الاوفست.webp" alt="أسرار مطابقة ألوان البانتون (Pantone PMS) في طباعة الأوفست والإنتاج التجاري - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">83.6 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('أسرار مطابقة ألوان البانتون (Pantone PMS) في طباعة الأوفست والإنتاج التجاري - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="17_مطابقة-الوان-البانتون-في-طباعة-الاوفست/images/02_square_1x1_مطابقة-الوان-البانتون-في-طباعة-الاوفست.webp" alt="أسرار مطابقة ألوان البانتون (Pantone PMS) في طباعة الأوفست والإنتاج التجاري - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">101.4 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./17_مطابقة-الوان-البانتون-في-طباعة-الاوفست/README.md" class="folder-link">📁 17_مطابقة-الوان-البانتون-في-طباعة-الاوفست</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/مطابقة-الوان-البانتون-في-طباعة-الاوفست/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('مطابقة الوان البانتون Pantone الاوفست')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="اليفط والإعلانات الخارجية" data-search="دليل تجهيز ستاندات المعارض والمؤتمرات: الرول اب، البوب اب، والباك دروب تجهيز ستاندات المعارض رول اب وبوب اب تجهيز-ستاندات-المعارض-رول-اب-وبوب-اب">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #18 • 8 دقائق قراءة</div>
+              <h2 class="card-title">دليل تجهيز ستاندات المعارض والمؤتمرات: الرول اب، البوب اب، والباك دروب</h2>
+            </div>
+            <span class="card-cat">اليفط والإعلانات الخارجية</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('دليل تجهيز ستاندات المعارض والمؤتمرات: الرول اب، البوب اب، والباك دروب - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="18_تجهيز-ستاندات-المعارض-رول-اب-وبوب-اب/images/01_banner_تجهيز-ستاندات-المعارض-رول-اب-وبوب-اب.webp" alt="دليل تجهيز ستاندات المعارض والمؤتمرات: الرول اب، البوب اب، والباك دروب - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">80.6 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('دليل تجهيز ستاندات المعارض والمؤتمرات: الرول اب، البوب اب، والباك دروب - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="18_تجهيز-ستاندات-المعارض-رول-اب-وبوب-اب/images/02_square_1x1_تجهيز-ستاندات-المعارض-رول-اب-وبوب-اب.webp" alt="دليل تجهيز ستاندات المعارض والمؤتمرات: الرول اب، البوب اب، والباك دروب - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">89 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./18_تجهيز-ستاندات-المعارض-رول-اب-وبوب-اب/README.md" class="folder-link">📁 18_تجهيز-ستاندات-المعارض-رول-اب-وبوب-اب</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/تجهيز-ستاندات-المعارض-رول-اب-وبوب-اب/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('تجهيز ستاندات المعارض رول اب وبوب اب')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="اليفط والإعلانات الخارجية" data-search="واجهات الكلادينج والحروف البارزة المضيئة للمحلات: دليل الأسعار والخامات وطرق التثبيت واجهات الكلادينج والحروف البارزة المضيئة واجهات-الكلادينج-والحروف-البارزة-المضيئة">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #19 • 9 دقائق قراءة</div>
+              <h2 class="card-title">واجهات الكلادينج والحروف البارزة المضيئة للمحلات: دليل الأسعار والخامات وطرق التثبيت</h2>
+            </div>
+            <span class="card-cat">اليفط والإعلانات الخارجية</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('واجهات الكلادينج والحروف البارزة المضيئة للمحلات: دليل الأسعار والخامات وطرق التثبيت - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="19_واجهات-الكلادينج-والحروف-البارزة-المضيئة/images/01_banner_واجهات-الكلادينج-والحروف-البارزة-المضيئة.webp" alt="واجهات الكلادينج والحروف البارزة المضيئة للمحلات: دليل الأسعار والخامات وطرق التثبيت - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">91.9 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('واجهات الكلادينج والحروف البارزة المضيئة للمحلات: دليل الأسعار والخامات وطرق التثبيت - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="19_واجهات-الكلادينج-والحروف-البارزة-المضيئة/images/02_square_1x1_واجهات-الكلادينج-والحروف-البارزة-المضيئة.webp" alt="واجهات الكلادينج والحروف البارزة المضيئة للمحلات: دليل الأسعار والخامات وطرق التثبيت - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">91.6 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./19_واجهات-الكلادينج-والحروف-البارزة-المضيئة/README.md" class="folder-link">📁 19_واجهات-الكلادينج-والحروف-البارزة-المضيئة</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/واجهات-الكلادينج-والحروف-البارزة-المضيئة/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('واجهات الكلادينج والحروف البارزة المضيئة')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="article-card" data-category="الهدايا الدعائية واليونيفورم" data-search="الطباعة على الملابس واليونيفورم: الفرق بين DTF والسلك سكرين والتطريز بالكمبيوتر الفرق بين طباعة DTF والسلك سكرين الفرق-بين-طباعة-dtf-والسلك-سكرين-لليونيفورم">
+          <div class="card-header">
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">مقال رقم #20 • 9 دقائق قراءة</div>
+              <h2 class="card-title">الطباعة على الملابس واليونيفورم: الفرق بين DTF والسلك سكرين والتطريز بالكمبيوتر</h2>
+            </div>
+            <span class="card-cat">الهدايا الدعائية واليونيفورم</span>
+          </div>
+
+          <div class="images-container">
+            <!-- Banner -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>بانر الغلاف 16:9</span>
+                <button class="action-btn" onclick="copyAlt('الطباعة على الملابس واليونيفورم: الفرق بين DTF والسلك سكرين والتطريز بالكمبيوتر - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="20_الفرق-بين-طباعة-dtf-والسلك-سكرين-لليونيفورم/images/01_banner_الفرق-بين-طباعة-dtf-والسلك-سكرين-لليونيفورم.webp" alt="الطباعة على الملابس واليونيفورم: الفرق بين DTF والسلك سكرين والتطريز بالكمبيوتر - بانر الغلاف الرئيسي للمقال من منصة إطبعلي للطباعة والتغليف" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1873×1042</span>
+                <span class="size-tag">173.4 KB</span>
+              </div>
+            </div>
+
+            <!-- Square 1x1 -->
+            <div class="img-box">
+              <div class="img-label">
+                <span>مربعة 1:1</span>
+                <button class="action-btn" onclick="copyAlt('الطباعة على الملابس واليونيفورم: الفرق بين DTF والسلك سكرين والتطريز بالكمبيوتر - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي')">نسخ Alt</button>
+              </div>
+              <div class="img-wrap">
+                <img src="20_الفرق-بين-طباعة-dtf-والسلك-سكرين-لليونيفورم/images/02_square_1x1_الفرق-بين-طباعة-dtf-والسلك-سكرين-لليونيفورم.webp" alt="الطباعة على الملابس واليونيفورم: الفرق بين DTF والسلك سكرين والتطريز بالكمبيوتر - صورة مربعة 1:1 لمشاركات السوشيال ميديا وشبكات التواصل من إطبعلي" onclick="openModal(this.src)" loading="lazy">
+                <span class="dim-tag">1250×1250</span>
+                <span class="size-tag">156.3 KB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="./20_الفرق-بين-طباعة-dtf-والسلك-سكرين-لليونيفورم/README.md" class="folder-link">📁 20_الفرق-بين-طباعة-dtf-والسلك-سكرين-لليونيفورم</a>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="action-btn" onclick="copyAlt('https://etbaaly.azagency.online/الفرق-بين-طباعة-dtf-والسلك-سكرين-لليونيفورم/')">نسخ الرابط</button>
+              <button class="action-btn" onclick="copyAlt('الفرق بين طباعة DTF والسلك سكرين')">الكلمة المفتاحية</button>
+            </div>
+          </div>
+        </div>
+      
+    </div>
+  </div>
+
+  <div class="modal" id="imgModal" onclick="closeModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="close-btn" onclick="closeModal()">✕ إغلاق</button>
+      <img id="modalImg" src="" alt="">
+    </div>
+  </div>
+
+  <div class="toast" id="toast">تم النسخ بنجاح! ✓</div>
+
+  <script>
+    function escapeHtml(text) {
+      return text.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    const searchInput = document.getElementById('searchInput');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.article-card');
+    const modal = document.getElementById('imgModal');
+    const modalImg = document.getElementById('modalImg');
+    const toast = document.getElementById('toast');
+
+    let currentCat = 'all';
+
+    function filterCards() {
+      const q = searchInput.value.toLowerCase().trim();
+      cards.forEach(c => {
+        const catMatch = currentCat === 'all' || c.getAttribute('data-category') === currentCat;
+        const searchMatch = !q || c.getAttribute('data-search').toLowerCase().includes(q);
+        c.style.display = (catMatch && searchMatch) ? 'flex' : 'none';
+      });
+    }
+
+    searchInput.addEventListener('input', filterCards);
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentCat = btn.getAttribute('data-cat');
+        filterCards();
+      });
+    });
+
+    function openModal(src) {
+      modalImg.src = src;
+      modal.classList.add('active');
+    }
+
+    function closeModal() {
+      modal.classList.remove('active');
+    }
+
+    function copyAlt(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        toast.style.display = 'block';
+        setTimeout(() => { toast.style.display = 'none'; }, 2000);
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-318-rechthoekige-stickers",
+  "slug": "sm-318-rechthoekige-stickers",
+  "title": "استيكرات مستطيلة للمنتجات (Rectangle Stickers)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "أشكال هندسية وقياسية",
+  "subCategorySlug": "shapes",
+  "basePrice": 8,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "مستطيل قياسي 🔲",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-318-rechthoekige-stickers/",
+    "route": "/products/sm-318-rechthoekige-stickers"
+  },
+  "seo": {
+    "metaTitle": "استيكرات مستطيلة للمنتجات (Rectangle Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "استيكرات مستطيلة تناسب تغليف المنتجات، العلب، وأجهزة اللابتوب والتابلت والمطبوعات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات مستطيلة للمنتجات (Rectangle Stickers)",
+      "استيكرات",
+      "أشكال هندسية وقياسية",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات مستطيلة للمنتجات (Rectangle Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "استيكرات مستطيلة تناسب تغليف المنتجات، العلب، وأجهزة اللابتوب والتابلت والمطبوعات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-318-rechthoekige-stickers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-318-rechthoekige-stickers/images/01_01_index_318.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات مستطيلة للمنتجات (Rectangle Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات مستطيلة للمنتجات (Rectangle Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "استيكرات مستطيلة تناسب تغليف المنتجات، العلب، وأجهزة اللابتوب والتابلت والمطبوعات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-318-rechthoekige-stickers/images/01_01_index_318.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات مستطيلة للمنتجات (Rectangle Stickers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-318-rechthoekige-stickers/images/01_01_index_318.webp",
+      "https://etbaaly.azagency.online/products/sm-318-rechthoekige-stickers/images/02_02_cover_318.webp",
+      "https://etbaaly.azagency.online/products/sm-318-rechthoekige-stickers/images/03_06_gallery_1_Straight-edge_style_with_rectangle_stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-318-rechthoekige-stickers/images/04_07_gallery_2_Variety_of_custom_rectangle_stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-318-rechthoekige-stickers/images/05_08_gallery_3_Red_rectangle_sickers.webp"
+    ],
+    "description": "استيكرات مستطيلة تناسب تغليف المنتجات، العلب، وأجهزة اللابتوب والتابلت والمطبوعات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-318-rechthoekige-stickers",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-318-rechthoekige-stickers/",
+      "priceCurrency": "EGP",
+      "price": 8,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_318.webp",
+      "relativePath": "images/01_01_index_318.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/05_318_rechthoekige-stickers/01_index_318.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 9.8,
+      "altText": "استيكرات مستطيلة للمنتجات (Rectangle Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_318.webp",
+      "relativePath": "images/02_02_cover_318.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/05_318_rechthoekige-stickers/02_cover_318.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 713,
+      "sizeKb": 63,
+      "altText": "استيكرات مستطيلة للمنتجات (Rectangle Stickers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Straight-edge_style_with_rectangle_stickers.webp",
+      "relativePath": "images/03_06_gallery_1_Straight-edge_style_with_rectangle_stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/05_318_rechthoekige-stickers/06_gallery_1_Straight-edge_style_with_rectangle_stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 24.6,
+      "altText": "استيكرات مستطيلة للمنتجات (Rectangle Stickers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Variety_of_custom_rectangle_stickers.webp",
+      "relativePath": "images/04_07_gallery_2_Variety_of_custom_rectangle_stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/05_318_rechthoekige-stickers/07_gallery_2_Variety_of_custom_rectangle_stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 28.7,
+      "altText": "استيكرات مستطيلة للمنتجات (Rectangle Stickers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Red_rectangle_sickers.webp",
+      "relativePath": "images/05_08_gallery_3_Red_rectangle_sickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/05_318_rechthoekige-stickers/08_gallery_3_Red_rectangle_sickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 17.5,
+      "altText": "استيكرات مستطيلة للمنتجات (Rectangle Stickers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-heavyweight-t-shirts-heavyweight-t-shirts",
+  "slug": "sm-heavyweight-t-shirts-heavyweight-t-shirts",
+  "title": "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt)",
+  "category": "ملابس وهوديز",
+  "categorySlug": "apparel",
+  "subCategory": "تيشيرتات وبولو",
+  "subCategorySlug": "t-shirts",
+  "basePrice": 220,
+  "currency": "EGP",
+  "turnaround": "2 - 4 أيام عمل",
+  "badge": "ستريت وير فخم 👔",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-heavyweight-t-shirts-heavyweight-t-shirts/",
+    "route": "/products/sm-heavyweight-t-shirts-heavyweight-t-shirts"
+  },
+  "seo": {
+    "metaTitle": "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "تيشيرت قطني خامة ثقيلة 240 جم بقصة ستريت وير بريميوم تعطي ثبات وفخامة للشكل والطباعة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt)",
+      "ملابس وهوديز",
+      "تيشيرتات وبولو",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "تيشيرت قطني خامة ثقيلة 240 جم بقصة ستريت وير بريميوم تعطي ثبات وفخامة للشكل والطباعة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-heavyweight-t-shirts-heavyweight-t-shirts/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-heavyweight-t-shirts-heavyweight-t-shirts/images/01_01_index_heavyweight-t-shirts.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "تيشيرت قطني خامة ثقيلة 240 جم بقصة ستريت وير بريميوم تعطي ثبات وفخامة للشكل والطباعة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-heavyweight-t-shirts-heavyweight-t-shirts/images/01_01_index_heavyweight-t-shirts.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-heavyweight-t-shirts-heavyweight-t-shirts/images/01_01_index_heavyweight-t-shirts.webp",
+      "https://etbaaly.azagency.online/products/sm-heavyweight-t-shirts-heavyweight-t-shirts/images/02_02_cover_heavyweight-t-shirts.webp",
+      "https://etbaaly.azagency.online/products/sm-heavyweight-t-shirts-heavyweight-t-shirts/images/03_06_gallery_1_heavyweight-t-shirts-01.webp",
+      "https://etbaaly.azagency.online/products/sm-heavyweight-t-shirts-heavyweight-t-shirts/images/04_07_gallery_2_heavyweight-t-shirts-02.webp",
+      "https://etbaaly.azagency.online/products/sm-heavyweight-t-shirts-heavyweight-t-shirts/images/05_08_gallery_3_heavyweight-t-shirts-03.webp"
+    ],
+    "description": "تيشيرت قطني خامة ثقيلة 240 جم بقصة ستريت وير بريميوم تعطي ثبات وفخامة للشكل والطباعة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-heavyweight-t-shirts-heavyweight-t-shirts",
+    "category": "ملابس وهوديز",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-heavyweight-t-shirts-heavyweight-t-shirts/",
+      "priceCurrency": "EGP",
+      "price": 220,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_heavyweight-t-shirts.webp",
+      "relativePath": "images/01_01_index_heavyweight-t-shirts.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/06_heavyweight-t-shirts_heavyweight-t-shirts/01_index_heavyweight-t-shirts.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 7.7,
+      "altText": "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_heavyweight-t-shirts.webp",
+      "relativePath": "images/02_02_cover_heavyweight-t-shirts.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/06_heavyweight-t-shirts_heavyweight-t-shirts/02_cover_heavyweight-t-shirts.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1440,
+      "height": 448,
+      "sizeKb": 65.2,
+      "altText": "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_heavyweight-t-shirts-01.webp",
+      "relativePath": "images/03_06_gallery_1_heavyweight-t-shirts-01.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/06_heavyweight-t-shirts_heavyweight-t-shirts/06_gallery_1_heavyweight-t-shirts-01.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 608,
+      "height": 392,
+      "sizeKb": 44.1,
+      "altText": "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_heavyweight-t-shirts-02.webp",
+      "relativePath": "images/04_07_gallery_2_heavyweight-t-shirts-02.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/06_heavyweight-t-shirts_heavyweight-t-shirts/07_gallery_2_heavyweight-t-shirts-02.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 640,
+      "height": 360,
+      "sizeKb": 46.4,
+      "altText": "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_heavyweight-t-shirts-03.webp",
+      "relativePath": "images/05_08_gallery_3_heavyweight-t-shirts-03.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/06_heavyweight-t-shirts_heavyweight-t-shirts/08_gallery_3_heavyweight-t-shirts-03.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 640,
+      "height": 360,
+      "sizeKb": 40.3,
+      "altText": "تيشيرت خامة ثقيلة هيفي ويت 240 جم ستريت وير (Heavyweight T-Shirt) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

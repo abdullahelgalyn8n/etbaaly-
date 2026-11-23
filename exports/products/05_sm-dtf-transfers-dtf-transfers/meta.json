@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-dtf-transfers-dtf-transfers",
+  "slug": "sm-dtf-transfers-dtf-transfers",
+  "title": "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers)",
+  "category": "ملابس وهوديز",
+  "categorySlug": "apparel",
+  "subCategory": "طباعة واستيكرات DTF",
+  "subCategorySlug": "dtf",
+  "basePrice": 65,
+  "currency": "EGP",
+  "turnaround": "2 - 4 أيام عمل",
+  "badge": "كبس فوري ⚡",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-dtf-transfers-dtf-transfers/",
+    "route": "/products/sm-dtf-transfers-dtf-transfers"
+  },
+  "seo": {
+    "metaTitle": "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "شيتات ترانسفير ديجيتال DTF جاهزة للكبس الحراري الفوري على التيشيرتات والهوديز واليونيفورم بدقة 2400 DPI. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers)",
+      "ملابس وهوديز",
+      "طباعة واستيكرات DTF",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "شيتات ترانسفير ديجيتال DTF جاهزة للكبس الحراري الفوري على التيشيرتات والهوديز واليونيفورم بدقة 2400 DPI. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-dtf-transfers-dtf-transfers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-dtf-transfers-dtf-transfers/images/01_01_index_dtf-transfers.webp",
+    "og:image:width": 480,
+    "og:image:height": 408,
+    "og:image:type": "image/webp",
+    "og:image:alt": "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "شيتات ترانسفير ديجيتال DTF جاهزة للكبس الحراري الفوري على التيشيرتات والهوديز واليونيفورم بدقة 2400 DPI. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-dtf-transfers-dtf-transfers/images/01_01_index_dtf-transfers.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-dtf-transfers-dtf-transfers/images/01_01_index_dtf-transfers.webp",
+      "https://etbaaly.azagency.online/products/sm-dtf-transfers-dtf-transfers/images/02_02_cover_dtf-transfers.webp",
+      "https://etbaaly.azagency.online/products/sm-dtf-transfers-dtf-transfers/images/03_06_gallery_1_DTF_transfers_gallery_image_1.webp",
+      "https://etbaaly.azagency.online/products/sm-dtf-transfers-dtf-transfers/images/04_07_gallery_2_DTF_transfers_gallery_image_2.webp",
+      "https://etbaaly.azagency.online/products/sm-dtf-transfers-dtf-transfers/images/05_08_gallery_3_DTF_transfers_gallery_image_3.webp"
+    ],
+    "description": "شيتات ترانسفير ديجيتال DTF جاهزة للكبس الحراري الفوري على التيشيرتات والهوديز واليونيفورم بدقة 2400 DPI. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-dtf-transfers-dtf-transfers",
+    "category": "ملابس وهوديز",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-dtf-transfers-dtf-transfers/",
+      "priceCurrency": "EGP",
+      "price": 65,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_dtf-transfers.webp",
+      "relativePath": "images/01_01_index_dtf-transfers.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/05_dtf-transfers_dtf-transfers/01_index_dtf-transfers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 480,
+      "height": 408,
+      "sizeKb": 20.5,
+      "altText": "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_dtf-transfers.webp",
+      "relativePath": "images/02_02_cover_dtf-transfers.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/05_dtf-transfers_dtf-transfers/02_cover_dtf-transfers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 713,
+      "sizeKb": 82.4,
+      "altText": "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_DTF_transfers_gallery_image_1.webp",
+      "relativePath": "images/03_06_gallery_1_DTF_transfers_gallery_image_1.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/05_dtf-transfers_dtf-transfers/06_gallery_1_DTF_transfers_gallery_image_1.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1600,
+      "height": 1067,
+      "sizeKb": 161.8,
+      "altText": "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_DTF_transfers_gallery_image_2.webp",
+      "relativePath": "images/04_07_gallery_2_DTF_transfers_gallery_image_2.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/05_dtf-transfers_dtf-transfers/07_gallery_2_DTF_transfers_gallery_image_2.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1280,
+      "height": 853,
+      "sizeKb": 99.6,
+      "altText": "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_DTF_transfers_gallery_image_3.webp",
+      "relativePath": "images/05_08_gallery_3_DTF_transfers_gallery_image_3.webp",
+      "originalSource": "/images/stickermule/03_Gepersonaliseerde_kleding/Products/05_dtf-transfers_dtf-transfers/08_gallery_3_DTF_transfers_gallery_image_3.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1280,
+      "height": 853,
+      "sizeKb": 147.7,
+      "altText": "شيتات واستيكرات ترانسفير DTF كبس حراري (Custom DTF Transfers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

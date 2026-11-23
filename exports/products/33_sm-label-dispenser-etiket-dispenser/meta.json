@@ -1,0 +1,104 @@
+{
+  "id": "sm-prod-label-dispenser-etiket-dispenser",
+  "slug": "sm-label-dispenser-etiket-dispenser",
+  "title": "موزع وحامل رول الليبل الأوتوماتيكي (Label Dispenser)",
+  "category": "علب وتغليف",
+  "categorySlug": "packaging",
+  "subCategory": "أدوات وموزعات",
+  "subCategorySlug": "tools",
+  "basePrice": 180,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "تسريع التعبئة ⚙️",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-label-dispenser-etiket-dispenser/",
+    "route": "/products/sm-label-dispenser-etiket-dispenser"
+  },
+  "seo": {
+    "metaTitle": "موزع وحامل رول الليبل الأوتوماتيكي (Label Dispenser) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "جهاز توزيع مكتبي متين وسريع لسحب وفصل ملصقات الرول في خطوط التعبئة والتغليف. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "موزع وحامل رول الليبل الأوتوماتيكي (Label Dispenser)",
+      "علب وتغليف",
+      "أدوات وموزعات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "موزع وحامل رول الليبل الأوتوماتيكي (Label Dispenser) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "جهاز توزيع مكتبي متين وسريع لسحب وفصل ملصقات الرول في خطوط التعبئة والتغليف. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-label-dispenser-etiket-dispenser/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-label-dispenser-etiket-dispenser/images/01_01_index_label-dispenser.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "موزع وحامل رول الليبل الأوتوماتيكي (Label Dispenser) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "موزع وحامل رول الليبل الأوتوماتيكي (Label Dispenser) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "جهاز توزيع مكتبي متين وسريع لسحب وفصل ملصقات الرول في خطوط التعبئة والتغليف. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-label-dispenser-etiket-dispenser/images/01_01_index_label-dispenser.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "موزع وحامل رول الليبل الأوتوماتيكي (Label Dispenser)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-label-dispenser-etiket-dispenser/images/01_01_index_label-dispenser.webp",
+      "https://etbaaly.azagency.online/products/sm-label-dispenser-etiket-dispenser/images/02_02_cover_label-dispenser.webp"
+    ],
+    "description": "جهاز توزيع مكتبي متين وسريع لسحب وفصل ملصقات الرول في خطوط التعبئة والتغليف. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-label-dispenser-etiket-dispenser",
+    "category": "علب وتغليف",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-label-dispenser-etiket-dispenser/",
+      "priceCurrency": "EGP",
+      "price": 180,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 2,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_label-dispenser.webp",
+      "relativePath": "images/01_01_index_label-dispenser.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/02_label-dispenser_etiket-dispenser/01_index_label-dispenser.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 9.5,
+      "altText": "موزع وحامل رول الليبل الأوتوماتيكي (Label Dispenser) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_label-dispenser.webp",
+      "relativePath": "images/02_02_cover_label-dispenser.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/02_label-dispenser_etiket-dispenser/02_cover_label-dispenser.png",
+      "originalFormat": ".png",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 7.7,
+      "altText": "موزع وحامل رول الليبل الأوتوماتيكي (Label Dispenser) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    }
+  ]
+}

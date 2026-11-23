@@ -1,0 +1,104 @@
+{
+  "id": "sm-prod-gift-cards",
+  "slug": "sm-gift-cards",
+  "title": "كروت وبطاقات هدايا بريميوم (Custom Gift Cards)",
+  "category": "هدايا شخصية وحفر ليزر",
+  "categorySlug": "buttons",
+  "subCategory": "ميداليات باركود QR",
+  "subCategorySlug": "charms",
+  "basePrice": 18,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "برامج الولاء والهدايا 💳",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-gift-cards/",
+    "route": "/products/sm-gift-cards"
+  },
+  "seo": {
+    "metaTitle": "كروت وبطاقات هدايا بريميوم (Custom Gift Cards) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "بطاقات هدايا بلاستيكية متينة مقاومة للخدش والتآكل مع خيارات شريط الكشط المغناطيسي والباركود أو رمز QR، لمكافأة العملاء وبرامج الولاء. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "كروت وبطاقات هدايا بريميوم (Custom Gift Cards)",
+      "هدايا شخصية وحفر ليزر",
+      "ميداليات باركود QR",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "كروت وبطاقات هدايا بريميوم (Custom Gift Cards) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "بطاقات هدايا بلاستيكية متينة مقاومة للخدش والتآكل مع خيارات شريط الكشط المغناطيسي والباركود أو رمز QR، لمكافأة العملاء وبرامج الولاء. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-gift-cards/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-gift-cards/images/01_index.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "كروت وبطاقات هدايا بريميوم (Custom Gift Cards) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "كروت وبطاقات هدايا بريميوم (Custom Gift Cards) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "بطاقات هدايا بلاستيكية متينة مقاومة للخدش والتآكل مع خيارات شريط الكشط المغناطيسي والباركود أو رمز QR، لمكافأة العملاء وبرامج الولاء. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-gift-cards/images/01_index.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "كروت وبطاقات هدايا بريميوم (Custom Gift Cards)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-gift-cards/images/01_index.webp",
+      "https://etbaaly.azagency.online/products/sm-gift-cards/images/02_cover.webp"
+    ],
+    "description": "بطاقات هدايا بلاستيكية متينة مقاومة للخدش والتآكل مع خيارات شريط الكشط المغناطيسي والباركود أو رمز QR، لمكافأة العملاء وبرامج الولاء. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-gift-cards",
+    "category": "هدايا شخصية وحفر ليزر",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-gift-cards/",
+      "priceCurrency": "EGP",
+      "price": 18,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 2,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_index.webp",
+      "relativePath": "images/01_index.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/12_gift-cards/index.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 6.5,
+      "altText": "كروت وبطاقات هدايا بريميوم (Custom Gift Cards) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_cover.webp",
+      "relativePath": "images/02_cover.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/12_gift-cards/cover.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 600,
+      "height": 400,
+      "sizeKb": 12.8,
+      "altText": "كروت وبطاقات هدايا بريميوم (Custom Gift Cards) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    }
+  ]
+}

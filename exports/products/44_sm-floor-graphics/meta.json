@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-floor-graphics",
+  "slug": "sm-floor-graphics",
+  "title": "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "سيارات وزجاج وواجهات",
+  "subCategorySlug": "cars-windows",
+  "basePrice": 55,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "مانع للانزلاق 🚶♂️",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-floor-graphics/",
+    "route": "/products/sm-floor-graphics"
+  },
+  "seo": {
+    "metaTitle": "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "استيكرات أرضيات متينة بطبقة حماية خشنة ومقاومة للانزلاق (Anti-Slip) ومقاومة للمياه والمسح، معتمدة ومثالية للمتاجر، المولات، والمستشفيات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics)",
+      "استيكرات",
+      "سيارات وزجاج وواجهات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "استيكرات أرضيات متينة بطبقة حماية خشنة ومقاومة للانزلاق (Anti-Slip) ومقاومة للمياه والمسح، معتمدة ومثالية للمتاجر، المولات، والمستشفيات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-floor-graphics/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-floor-graphics/images/01_index.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "استيكرات أرضيات متينة بطبقة حماية خشنة ومقاومة للانزلاق (Anti-Slip) ومقاومة للمياه والمسح، معتمدة ومثالية للمتاجر، المولات، والمستشفيات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-floor-graphics/images/01_index.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-floor-graphics/images/01_index.webp",
+      "https://etbaaly.azagency.online/products/sm-floor-graphics/images/02_cover.webp",
+      "https://etbaaly.azagency.online/products/sm-floor-graphics/images/03_gallery_1.webp",
+      "https://etbaaly.azagency.online/products/sm-floor-graphics/images/04_gallery_2.webp",
+      "https://etbaaly.azagency.online/products/sm-floor-graphics/images/05_gallery_3.webp"
+    ],
+    "description": "استيكرات أرضيات متينة بطبقة حماية خشنة ومقاومة للانزلاق (Anti-Slip) ومقاومة للمياه والمسح، معتمدة ومثالية للمتاجر، المولات، والمستشفيات. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-floor-graphics",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-floor-graphics/",
+      "priceCurrency": "EGP",
+      "price": 55,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_index.webp",
+      "relativePath": "images/01_index.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/04_floor-graphics/index.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 15,
+      "altText": "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_cover.webp",
+      "relativePath": "images/02_cover.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/04_floor-graphics/cover.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 580,
+      "sizeKb": 14.1,
+      "altText": "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_gallery_1.webp",
+      "relativePath": "images/03_gallery_1.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/04_floor-graphics/gallery_1.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 209.4,
+      "altText": "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_gallery_2.webp",
+      "relativePath": "images/04_gallery_2.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/04_floor-graphics/gallery_2.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 234.5,
+      "altText": "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_gallery_3.webp",
+      "relativePath": "images/05_gallery_3.webp",
+      "originalSource": "/images/stickermule/08_More_products/Products/04_floor-graphics/gallery_3.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1980,
+      "height": 1080,
+      "sizeKb": 155.2,
+      "altText": "استيكرات أرضيات مانعة للانزلاق (Custom Floor Graphics) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

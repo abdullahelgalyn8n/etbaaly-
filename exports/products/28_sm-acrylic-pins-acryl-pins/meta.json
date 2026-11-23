@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-acrylic-pins-acryl-pins",
+  "slug": "sm-acrylic-pins-acryl-pins",
+  "title": "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins)",
+  "category": "هدايا شخصية وحفر ليزر",
+  "categorySlug": "acrylics",
+  "subCategory": "بادجات وبروشات",
+  "subCategorySlug": "pins",
+  "basePrice": 40,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "بروش كول 📌",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-acrylic-pins-acryl-pins/",
+    "route": "/products/sm-acrylic-pins-acryl-pins"
+  },
+  "seo": {
+    "metaTitle": "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "دبابيس بروش أنيقة من الأكريليك مع قفل فراشة خلفي متين وطباعة لامعة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins)",
+      "هدايا شخصية وحفر ليزر",
+      "بادجات وبروشات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "دبابيس بروش أنيقة من الأكريليك مع قفل فراشة خلفي متين وطباعة لامعة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-acrylic-pins-acryl-pins/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-acrylic-pins-acryl-pins/images/01_01_index_acrylic-pins.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "دبابيس بروش أنيقة من الأكريليك مع قفل فراشة خلفي متين وطباعة لامعة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-acrylic-pins-acryl-pins/images/01_01_index_acrylic-pins.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-acrylic-pins-acryl-pins/images/01_01_index_acrylic-pins.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-pins-acryl-pins/images/02_02_cover_acrylic-pins.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-pins-acryl-pins/images/03_06_gallery_1_Custom_pins_on_backpack.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-pins-acryl-pins/images/04_07_gallery_2_Custom_pins_on_jean_jacket.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-pins-acryl-pins/images/05_08_gallery_3_Custom_pins_on_pavement_tiles.webp"
+    ],
+    "description": "دبابيس بروش أنيقة من الأكريليك مع قفل فراشة خلفي متين وطباعة لامعة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-acrylic-pins-acryl-pins",
+    "category": "هدايا شخصية وحفر ليزر",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-acrylic-pins-acryl-pins/",
+      "priceCurrency": "EGP",
+      "price": 40,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_acrylic-pins.webp",
+      "relativePath": "images/01_01_index_acrylic-pins.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/03_acrylic-pins_acryl-pins/01_index_acrylic-pins.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 43.2,
+      "altText": "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_acrylic-pins.webp",
+      "relativePath": "images/02_02_cover_acrylic-pins.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/03_acrylic-pins_acryl-pins/02_cover_acrylic-pins.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 619,
+      "sizeKb": 72.2,
+      "altText": "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Custom_pins_on_backpack.webp",
+      "relativePath": "images/03_06_gallery_1_Custom_pins_on_backpack.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/03_acrylic-pins_acryl-pins/06_gallery_1_Custom_pins_on_backpack.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 163.1,
+      "altText": "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Custom_pins_on_jean_jacket.webp",
+      "relativePath": "images/04_07_gallery_2_Custom_pins_on_jean_jacket.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/03_acrylic-pins_acryl-pins/07_gallery_2_Custom_pins_on_jean_jacket.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 291.7,
+      "altText": "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Custom_pins_on_pavement_tiles.webp",
+      "relativePath": "images/05_08_gallery_3_Custom_pins_on_pavement_tiles.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/03_acrylic-pins_acryl-pins/08_gallery_3_Custom_pins_on_pavement_tiles.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 38.7,
+      "altText": "بنز ودبابيس أكريليك للملابس والشنط (Acrylic Pins) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

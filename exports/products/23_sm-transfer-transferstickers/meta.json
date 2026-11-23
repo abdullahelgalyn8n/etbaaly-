@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-transfer-transferstickers",
+  "slug": "sm-transfer-transferstickers",
+  "title": "استيكرات ترانسفير تفريغ فينيل (Transfer Decals)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "سيارات وزجاج وواجهات",
+  "subCategorySlug": "cars-windows",
+  "basePrice": 22,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "فينيل مفرغ 🎯",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-transfer-transferstickers/",
+    "route": "/products/sm-transfer-transferstickers"
+  },
+  "seo": {
+    "metaTitle": "استيكرات ترانسفير تفريغ فينيل (Transfer Decals) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "تفريغ دقيق للشعارات والنصوص الفينيل بدون أي خلفية مع شريط نقل شفاف للتركيب السهل والمتناسق. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات ترانسفير تفريغ فينيل (Transfer Decals)",
+      "استيكرات",
+      "سيارات وزجاج وواجهات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات ترانسفير تفريغ فينيل (Transfer Decals) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "تفريغ دقيق للشعارات والنصوص الفينيل بدون أي خلفية مع شريط نقل شفاف للتركيب السهل والمتناسق. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-transfer-transferstickers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-transfer-transferstickers/images/01_01_index_transfer.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات ترانسفير تفريغ فينيل (Transfer Decals) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات ترانسفير تفريغ فينيل (Transfer Decals) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "تفريغ دقيق للشعارات والنصوص الفينيل بدون أي خلفية مع شريط نقل شفاف للتركيب السهل والمتناسق. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-transfer-transferstickers/images/01_01_index_transfer.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات ترانسفير تفريغ فينيل (Transfer Decals)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-transfer-transferstickers/images/01_01_index_transfer.webp",
+      "https://etbaaly.azagency.online/products/sm-transfer-transferstickers/images/02_02_cover_transfer.webp",
+      "https://etbaaly.azagency.online/products/sm-transfer-transferstickers/images/03_06_gallery_1_transfer-stickers-image-1.webp",
+      "https://etbaaly.azagency.online/products/sm-transfer-transferstickers/images/04_07_gallery_2_transfer-stickers-image-2.webp",
+      "https://etbaaly.azagency.online/products/sm-transfer-transferstickers/images/05_08_gallery_3_transfer-stickers-image-3.webp"
+    ],
+    "description": "تفريغ دقيق للشعارات والنصوص الفينيل بدون أي خلفية مع شريط نقل شفاف للتركيب السهل والمتناسق. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-transfer-transferstickers",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-transfer-transferstickers/",
+      "priceCurrency": "EGP",
+      "price": 22,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_transfer.webp",
+      "relativePath": "images/01_01_index_transfer.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/17_transfer_transferstickers/01_index_transfer.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 10.1,
+      "altText": "استيكرات ترانسفير تفريغ فينيل (Transfer Decals) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_transfer.webp",
+      "relativePath": "images/02_02_cover_transfer.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/17_transfer_transferstickers/02_cover_transfer.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 569,
+      "sizeKb": 40.4,
+      "altText": "استيكرات ترانسفير تفريغ فينيل (Transfer Decals) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_transfer-stickers-image-1.webp",
+      "relativePath": "images/03_06_gallery_1_transfer-stickers-image-1.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/17_transfer_transferstickers/06_gallery_1_transfer-stickers-image-1.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 1216,
+      "height": 784,
+      "sizeKb": 58.7,
+      "altText": "استيكرات ترانسفير تفريغ فينيل (Transfer Decals) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_transfer-stickers-image-2.webp",
+      "relativePath": "images/04_07_gallery_2_transfer-stickers-image-2.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/17_transfer_transferstickers/07_gallery_2_transfer-stickers-image-2.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 640,
+      "height": 360,
+      "sizeKb": 20.8,
+      "altText": "استيكرات ترانسفير تفريغ فينيل (Transfer Decals) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_transfer-stickers-image-3.webp",
+      "relativePath": "images/05_08_gallery_3_transfer-stickers-image-3.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/17_transfer_transferstickers/08_gallery_3_transfer-stickers-image-3.jpg",
+      "originalFormat": ".jpg",
+      "format": "webp",
+      "width": 640,
+      "height": 360,
+      "sizeKb": 30.4,
+      "altText": "استيكرات ترانسفير تفريغ فينيل (Transfer Decals) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

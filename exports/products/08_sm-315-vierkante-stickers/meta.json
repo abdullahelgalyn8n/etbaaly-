@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-315-vierkante-stickers",
+  "slug": "sm-315-vierkante-stickers",
+  "title": "استيكرات مربعة كلاسيكية (Square Stickers)",
+  "category": "استيكرات",
+  "categorySlug": "stickers",
+  "subCategory": "أشكال هندسية وقياسية",
+  "subCategorySlug": "shapes",
+  "basePrice": 8,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "مربع كلاسيك ⬛",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-315-vierkante-stickers/",
+    "route": "/products/sm-315-vierkante-stickers"
+  },
+  "seo": {
+    "metaTitle": "استيكرات مربعة كلاسيكية (Square Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "استيكرات فينيل مربعة بزوايا 90 درجة حادة وطباعة ألوان ديجيتال كاملة وسلوفان حماية مط. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "استيكرات مربعة كلاسيكية (Square Stickers)",
+      "استيكرات",
+      "أشكال هندسية وقياسية",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "استيكرات مربعة كلاسيكية (Square Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "استيكرات فينيل مربعة بزوايا 90 درجة حادة وطباعة ألوان ديجيتال كاملة وسلوفان حماية مط. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-315-vierkante-stickers/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-315-vierkante-stickers/images/01_01_index_315.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "استيكرات مربعة كلاسيكية (Square Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "استيكرات مربعة كلاسيكية (Square Stickers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "استيكرات فينيل مربعة بزوايا 90 درجة حادة وطباعة ألوان ديجيتال كاملة وسلوفان حماية مط. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-315-vierkante-stickers/images/01_01_index_315.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "استيكرات مربعة كلاسيكية (Square Stickers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-315-vierkante-stickers/images/01_01_index_315.webp",
+      "https://etbaaly.azagency.online/products/sm-315-vierkante-stickers/images/02_02_cover_315.webp",
+      "https://etbaaly.azagency.online/products/sm-315-vierkante-stickers/images/03_06_gallery_1_children_holding_up_custom_printed_square_stickers.webp",
+      "https://etbaaly.azagency.online/products/sm-315-vierkante-stickers/images/04_07_gallery_2_washing_custom_square_stickers_on_a_water_bottle.webp",
+      "https://etbaaly.azagency.online/products/sm-315-vierkante-stickers/images/05_08_gallery_3_custom_square_stickers_placed_on_a_guitar.webp"
+    ],
+    "description": "استيكرات فينيل مربعة بزوايا 90 درجة حادة وطباعة ألوان ديجيتال كاملة وسلوفان حماية مط. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-315-vierkante-stickers",
+    "category": "استيكرات",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-315-vierkante-stickers/",
+      "priceCurrency": "EGP",
+      "price": 8,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_315.webp",
+      "relativePath": "images/01_01_index_315.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/02_315_vierkante-stickers/01_index_315.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 9.2,
+      "altText": "استيكرات مربعة كلاسيكية (Square Stickers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_315.webp",
+      "relativePath": "images/02_02_cover_315.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/02_315_vierkante-stickers/02_cover_315.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 713,
+      "sizeKb": 62.1,
+      "altText": "استيكرات مربعة كلاسيكية (Square Stickers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_children_holding_up_custom_printed_square_stickers.webp",
+      "relativePath": "images/03_06_gallery_1_children_holding_up_custom_printed_square_stickers.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/02_315_vierkante-stickers/06_gallery_1_children_holding_up_custom_printed_square_stickers.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 22.5,
+      "altText": "استيكرات مربعة كلاسيكية (Square Stickers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_washing_custom_square_stickers_on_a_water_bottle.webp",
+      "relativePath": "images/04_07_gallery_2_washing_custom_square_stickers_on_a_water_bottle.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/02_315_vierkante-stickers/07_gallery_2_washing_custom_square_stickers_on_a_water_bottle.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 26.4,
+      "altText": "استيكرات مربعة كلاسيكية (Square Stickers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_custom_square_stickers_placed_on_a_guitar.webp",
+      "relativePath": "images/05_08_gallery_3_custom_square_stickers_placed_on_a_guitar.webp",
+      "originalSource": "/images/stickermule/02_Stickers_op_maat/Products/02_315_vierkante-stickers/08_gallery_3_custom_square_stickers_placed_on_a_guitar.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 660,
+      "height": 360,
+      "sizeKb": 16,
+      "altText": "استيكرات مربعة كلاسيكية (Square Stickers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

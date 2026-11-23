@@ -1,20 +1,42 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createOrder, inMemoryStore, getDb } from "@/lib/db";
 import { verifyUserForOrder } from "@/lib/auth/userVerification";
+import { verifySessionAuth } from "@/lib/auth/sessionGuard";
 
 export const dynamic = "force-dynamic";
 
 export async function GET(request: NextRequest) {
+  // 1. Verify user session or admin credentials
+  const auth = verifySessionAuth(request);
+  if (!auth.authorized || !auth.payload) {
+    return NextResponse.json(
+      { success: false, error: "يجب تسجيل الدخول لعرض سجل الطلبات والمتابعة." },
+      { status: 401 }
+    );
+  }
+
   const { searchParams } = new URL(request.url);
-  const userId = searchParams.get("userId") || "usr-demo-01";
+  const requestedUserId = searchParams.get("userId");
+  const isAdmin = auth.payload.role === "admin";
+
+  // Only admins may query all orders
+  if (requestedUserId === "all" && !isAdmin) {
+    return NextResponse.json(
+      { success: false, error: "غير مصرح لك بعرض كافة طلبات العملاء." },
+      { status: 403 }
+    );
+  }
+
+  // Non-admins can only see their own orders
+  const targetUserId = isAdmin && requestedUserId ? requestedUserId : auth.payload.userId;
 
   const { isLive, sql } = getDb();
   if (isLive && sql) {
     try {
       const rows =
-        userId === "all"
+        targetUserId === "all"
           ? await sql`SELECT * FROM orders ORDER BY created_at DESC`
-          : await sql`SELECT * FROM orders WHERE user_id = ${userId} ORDER BY created_at DESC`;
+          : await sql`SELECT * FROM orders WHERE user_id = ${targetUserId} ORDER BY created_at DESC`;
       return NextResponse.json({ success: true, orders: rows });
     } catch (err) {
       console.error("Error fetching orders:", err);
@@ -23,7 +45,7 @@ export async function GET(request: NextRequest) {
 
   // Fallback
   const userOrders = inMemoryStore.orders.filter(
-    (o) => o.user_id === userId || userId === "all"
+    (o) => o.user_id === targetUserId || targetUserId === "all"
   );
   return NextResponse.json({ success: true, orders: userOrders });
 }

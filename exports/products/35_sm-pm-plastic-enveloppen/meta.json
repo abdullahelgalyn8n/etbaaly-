@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-pm-plastic-enveloppen",
+  "slug": "sm-pm-plastic-enveloppen",
+  "title": "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers)",
+  "category": "علب وتغليف",
+  "categorySlug": "packaging",
+  "subCategory": "أظرف وأكياس شحن",
+  "subCategorySlug": "mailers",
+  "basePrice": 9,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "شحن تجارة إلكترونية 🛍️",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-pm-plastic-enveloppen/",
+    "route": "/products/sm-pm-plastic-enveloppen"
+  },
+  "seo": {
+    "metaTitle": "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "أكياس شحن خفيفة الوزن ومقاومة للماء والتمزق مع شريط إغلاق ذاتي قوي جداً. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers)",
+      "علب وتغليف",
+      "أظرف وأكياس شحن",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "أكياس شحن خفيفة الوزن ومقاومة للماء والتمزق مع شريط إغلاق ذاتي قوي جداً. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-pm-plastic-enveloppen/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-pm-plastic-enveloppen/images/01_01_index_pm.webp",
+    "og:image:width": 400,
+    "og:image:height": 340,
+    "og:image:type": "image/webp",
+    "og:image:alt": "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "أكياس شحن خفيفة الوزن ومقاومة للماء والتمزق مع شريط إغلاق ذاتي قوي جداً. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-pm-plastic-enveloppen/images/01_01_index_pm.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-pm-plastic-enveloppen/images/01_01_index_pm.webp",
+      "https://etbaaly.azagency.online/products/sm-pm-plastic-enveloppen/images/02_02_cover_pm.webp",
+      "https://etbaaly.azagency.online/products/sm-pm-plastic-enveloppen/images/03_06_gallery_1_Poly_mailers_delivered_to_doorstep.webp",
+      "https://etbaaly.azagency.online/products/sm-pm-plastic-enveloppen/images/04_07_gallery_2_Poly_mailer_shipping_bag_beside_welcome_mat.webp",
+      "https://etbaaly.azagency.online/products/sm-pm-plastic-enveloppen/images/05_08_gallery_3_Custom_shipping_bag_in_letterbox.webp"
+    ],
+    "description": "أكياس شحن خفيفة الوزن ومقاومة للماء والتمزق مع شريط إغلاق ذاتي قوي جداً. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-pm-plastic-enveloppen",
+    "category": "علب وتغليف",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-pm-plastic-enveloppen/",
+      "priceCurrency": "EGP",
+      "price": 9,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_pm.webp",
+      "relativePath": "images/01_01_index_pm.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/04_pm_plastic-enveloppen/01_index_pm.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 400,
+      "height": 340,
+      "sizeKb": 7.8,
+      "altText": "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_pm.webp",
+      "relativePath": "images/02_02_cover_pm.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/04_pm_plastic-enveloppen/02_cover_pm.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 594,
+      "sizeKb": 73.8,
+      "altText": "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Poly_mailers_delivered_to_doorstep.webp",
+      "relativePath": "images/03_06_gallery_1_Poly_mailers_delivered_to_doorstep.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/04_pm_plastic-enveloppen/06_gallery_1_Poly_mailers_delivered_to_doorstep.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 105.6,
+      "altText": "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Poly_mailer_shipping_bag_beside_welcome_mat.webp",
+      "relativePath": "images/04_07_gallery_2_Poly_mailer_shipping_bag_beside_welcome_mat.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/04_pm_plastic-enveloppen/07_gallery_2_Poly_mailer_shipping_bag_beside_welcome_mat.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1916,
+      "height": 1080,
+      "sizeKb": 239.6,
+      "altText": "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Custom_shipping_bag_in_letterbox.webp",
+      "relativePath": "images/05_08_gallery_3_Custom_shipping_bag_in_letterbox.webp",
+      "originalSource": "/images/stickermule/05_Verpakking_op_maat/Products/04_pm_plastic-enveloppen/08_gallery_3_Custom_shipping_bag_in_letterbox.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 92.8,
+      "altText": "أكياس شحن بولي ميلر ضد التمزق (Poly Mailers) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "sm-prod-acrylic-magnets-acryl-magneten",
+  "slug": "sm-acrylic-magnets-acryl-magneten",
+  "title": "مغناطيس أكريليك فاخر (Acrylic Magnets)",
+  "category": "هدايا شخصية وحفر ليزر",
+  "categorySlug": "acrylics",
+  "subCategory": "مغناطيس وتذكارات",
+  "subCategorySlug": "magnets",
+  "basePrice": 35,
+  "currency": "EGP",
+  "turnaround": "24 - 48 ساعة",
+  "badge": "مغناطيس قوي 🧲",
+  "status": "published",
+  "urls": {
+    "canonical": "https://etbaaly.azagency.online/products/sm-acrylic-magnets-acryl-magneten/",
+    "route": "/products/sm-acrylic-magnets-acryl-magneten"
+  },
+  "seo": {
+    "metaTitle": "مغناطيس أكريليك فاخر (Acrylic Magnets) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "metaDescription": "مغناطيس ثلاجات ومكاتب مصنوع من الأكريليك اللامع 3 مم مع طباعة ظهرية واضحة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "keywords": [
+      "مغناطيس أكريليك فاخر (Acrylic Magnets)",
+      "هدايا شخصية وحفر ليزر",
+      "مغناطيس وتذكارات",
+      "إطبعلي",
+      "Etbaaly",
+      "طباعة أونلاين",
+      "طباعة عند الطلب",
+      "طباعة مصر",
+      "A.Z Agency"
+    ]
+  },
+  "openGraph": {
+    "og:title": "مغناطيس أكريليك فاخر (Acrylic Magnets) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "og:description": "مغناطيس ثلاجات ومكاتب مصنوع من الأكريليك اللامع 3 مم مع طباعة ظهرية واضحة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "og:type": "product",
+    "og:url": "https://etbaaly.azagency.online/products/sm-acrylic-magnets-acryl-magneten/",
+    "og:site_name": "إطبعلي | Etbaaly",
+    "og:locale": "ar_EG",
+    "og:image": "https://etbaaly.azagency.online/products/sm-acrylic-magnets-acryl-magneten/images/01_01_index_acrylic-magnets.webp",
+    "og:image:width": 480,
+    "og:image:height": 408,
+    "og:image:type": "image/webp",
+    "og:image:alt": "مغناطيس أكريليك فاخر (Acrylic Magnets) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "مغناطيس أكريليك فاخر (Acrylic Magnets) - طلب وتصميم فوري | إطبعلي - Etbaaly",
+    "twitter:description": "مغناطيس ثلاجات ومكاتب مصنوع من الأكريليك اللامع 3 مم مع طباعة ظهرية واضحة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "twitter:image": "https://etbaaly.azagency.online/products/sm-acrylic-magnets-acryl-magneten/images/01_01_index_acrylic-magnets.webp"
+  },
+  "schemaOrg": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "مغناطيس أكريليك فاخر (Acrylic Magnets)",
+    "image": [
+      "https://etbaaly.azagency.online/products/sm-acrylic-magnets-acryl-magneten/images/01_01_index_acrylic-magnets.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-magnets-acryl-magneten/images/02_02_cover_acrylic-magnets.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-magnets-acryl-magneten/images/03_06_gallery_1_Acrylic_magnets.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-magnets-acryl-magneten/images/04_07_gallery_2_Acrylic_magnets.webp",
+      "https://etbaaly.azagency.online/products/sm-acrylic-magnets-acryl-magneten/images/05_08_gallery_3_Acrylic_magnets.webp"
+    ],
+    "description": "مغناطيس ثلاجات ومكاتب مصنوع من الأكريليك اللامع 3 مم مع طباعة ظهرية واضحة. اطلب الآن بأعلى جودة وخامات فاخرة مع شحن سريع لكافة المحافظات.",
+    "sku": "sm-prod-acrylic-magnets-acryl-magneten",
+    "category": "هدايا شخصية وحفر ليزر",
+    "brand": {
+      "@type": "Brand",
+      "name": "إطبعلي - Etbaaly"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://etbaaly.azagency.online/products/sm-acrylic-magnets-acryl-magneten/",
+      "priceCurrency": "EGP",
+      "price": 35,
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2027-12-31",
+      "itemCondition": "https://schema.org/NewCondition"
+    }
+  },
+  "imagesCount": 5,
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_01_index_acrylic-magnets.webp",
+      "relativePath": "images/01_01_index_acrylic-magnets.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/02_acrylic-magnets_acryl-magneten/01_index_acrylic-magnets.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 480,
+      "height": 408,
+      "sizeKb": 26.2,
+      "altText": "مغناطيس أكريليك فاخر (Acrylic Magnets) - صورة الغلاف الرئيسية ونموذج العرض الأساسي من مطابع إطبعلي"
+    },
+    {
+      "index": 2,
+      "filename": "02_02_cover_acrylic-magnets.webp",
+      "relativePath": "images/02_02_cover_acrylic-magnets.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/02_acrylic-magnets_acryl-magneten/02_cover_acrylic-magnets.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1500,
+      "height": 713,
+      "sizeKb": 112.3,
+      "altText": "مغناطيس أكريليك فاخر (Acrylic Magnets) - تفاصيل خامة وجودة الطباعة والتصنيع من مطابع إطبعلي"
+    },
+    {
+      "index": 3,
+      "filename": "03_06_gallery_1_Acrylic_magnets.webp",
+      "relativePath": "images/03_06_gallery_1_Acrylic_magnets.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/02_acrylic-magnets_acryl-magneten/06_gallery_1_Acrylic_magnets.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 51.4,
+      "altText": "مغناطيس أكريليك فاخر (Acrylic Magnets) - معاينة واقعية واستخدام عملي للمنتج من مطابع إطبعلي"
+    },
+    {
+      "index": 4,
+      "filename": "04_07_gallery_2_Acrylic_magnets.webp",
+      "relativePath": "images/04_07_gallery_2_Acrylic_magnets.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/02_acrylic-magnets_acryl-magneten/07_gallery_2_Acrylic_magnets.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 39.8,
+      "altText": "مغناطيس أكريليك فاخر (Acrylic Magnets) - زاوية تفصيلية ومظهر المنتج الواقعي من مطابع إطبعلي"
+    },
+    {
+      "index": 5,
+      "filename": "05_08_gallery_3_Acrylic_magnets.webp",
+      "relativePath": "images/05_08_gallery_3_Acrylic_magnets.webp",
+      "originalSource": "/images/stickermule/04_Gepersonaliseerde_acrylproducten/Products/02_acrylic-magnets_acryl-magneten/08_gallery_3_Acrylic_magnets.webp",
+      "originalFormat": ".webp",
+      "format": "webp",
+      "width": 1320,
+      "height": 720,
+      "sizeKb": 60.7,
+      "altText": "مغناطيس أكريليك فاخر (Acrylic Magnets) - نموذج مطبوع مع خلفية ديكورية وتفاصيل إضافية من مطابع إطبعلي"
+    }
+  ]
+}
