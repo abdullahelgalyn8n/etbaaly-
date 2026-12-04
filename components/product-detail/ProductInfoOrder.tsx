@@ -10,6 +10,7 @@ import {
 import { AdminProduct, ProductColor } from "@/lib/db";
 import { useCart } from "@/context/CartContext";
 import { ProductOrderActionBox } from "./ProductOrderActionBox";
+import Price, { WhenPricesVisible } from "@/components/pricing/Price";
 import { ProductHighlights } from "./ProductHighlights";
 
 interface ProductInfoOrderProps {
@@ -102,18 +103,21 @@ export default function ProductInfoOrder({
             {product.title}
           </h1>
 
-          {/* Pricing Box */}
+          {/* Pricing Box — يتحكم فيها data/pricingConfig.ts فقط */}
           <div className="flex items-baseline gap-3 pt-1">
-            <div className="text-3xl sm:text-4xl font-bold font-mono text-[#c93b41]">
-              {unitPrice}{" "}
-              <span className="text-sm font-bold text-slate-900 dark:text-white font-sans">ج.م</span>
-            </div>
-            <div className="text-sm font-bold text-slate-400 line-through font-mono">
-              {originalPrice} ج.م
-            </div>
-            <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-bold border border-emerald-500/20 shrink-0">
-              وفر 20% لفترة محدودة
-            </span>
+            <Price
+              value={unitPrice}
+              className="text-3xl sm:text-4xl font-bold font-mono text-[#c93b41]"
+              currencyClassName="text-sm font-bold text-slate-900 dark:text-white font-sans"
+            />
+            <WhenPricesVisible>
+              <div className="text-sm font-bold text-slate-400 line-through font-mono">
+                {originalPrice} ج.م
+              </div>
+              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-bold border border-emerald-500/20 shrink-0">
+                وفر 20% لفترة محدودة
+              </span>
+            </WhenPricesVisible>
           </div>
           <p className="text-[11px] text-slate-400 font-medium">
             شامل ضريبة القيمة المضافة • متاح للطلب الفردي وبالكميات مع شحن مخصص
@@ -130,7 +134,9 @@ export default function ProductInfoOrder({
               </span>
               <span className="text-[#c93b41] font-bold">
                 {selectedColor.name}
-                {selectedColor.priceAdd ? ` (+${selectedColor.priceAdd} ج.م)` : ""}
+                <WhenPricesVisible>
+                  {selectedColor.priceAdd ? ` (+${selectedColor.priceAdd} ج.م)` : ""}
+                </WhenPricesVisible>
               </span>
             </div>
 

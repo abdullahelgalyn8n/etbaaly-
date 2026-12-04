@@ -1,5 +1,6 @@
 import React from "react";
 import { siteConfig } from "@/data/siteConfig";
+import { isPricingVisible } from "@/lib/pricing";
 import { servicesData } from "@/data/servicesData";
 
 export function OrganizationSchema() {
@@ -263,6 +264,12 @@ export function OfferProductSchema({
       "worstRating": "1",
     },
   };
+
+  // إخفاء التسعير عن العملاء: لا ننشر offers/price في البيانات المنظمة
+  // الرقم يفضل في الكود — نرجعه بمفتاح pricingConfig.visible
+  if (!isPricingVisible()) {
+    delete (schema as { offers?: unknown }).offers;
+  }
 
   return (
     <script

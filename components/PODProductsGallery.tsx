@@ -2,6 +2,7 @@
 
 import React, { useState, useMemo } from "react";
 import Link from "next/link";
+import Price, { WhenPricesVisible } from "@/components/pricing/Price";
 import {
   Sparkles,
   Clock,
@@ -332,15 +333,16 @@ export default function PODProductsGallery({ initialProducts = [] }: Props) {
               {/* Card Footer: Price & Action Buttons */}
               <div className="mt-5 pt-3.5 border-t border-slate-100 dark:border-white/[0.06] flex items-center justify-between">
                 <div>
-                  <span className="text-[10px] text-slate-500 dark:text-slate-400 block font-bold">
-                    يبدأ من:
-                  </span>
-                  <div className="text-base sm:text-lg font-black font-mono text-[#c93b41]">
-                    {product.basePrice}{" "}
-                    <span className="text-xs font-bold text-slate-900 dark:text-white">
-                      ج.م
+                  <WhenPricesVisible>
+                    <span className="text-[10px] text-slate-500 dark:text-slate-400 block font-bold">
+                      يبدأ من:
                     </span>
-                  </div>
+                  </WhenPricesVisible>
+                  <Price
+                    value={product.basePrice}
+                    className="text-base sm:text-lg font-black font-mono text-[#c93b41]"
+                    currencyClassName="text-xs font-bold text-slate-900 dark:text-white"
+                  />
                 </div>
 
                 <div className="flex items-center gap-2">

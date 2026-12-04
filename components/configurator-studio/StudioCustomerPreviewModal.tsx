@@ -3,6 +3,7 @@
 import React from "react";
 import { Sparkles } from "lucide-react";
 import { ConfiguratorGroup, ConfiguratorView } from "@/lib/db";
+import Price, { WhenPricesVisible } from "@/components/pricing/Price";
 
 interface StudioCustomerPreviewModalProps {
   showCustomerPreview: boolean;
@@ -169,8 +170,9 @@ export default function StudioCustomerPreviewModal({
             <div className="space-y-5">
               <div>
                 <h4 className="text-lg font-black text-white">{title}</h4>
-                <span className="text-xs text-emerald-400 font-bold font-mono">
-                  السعر الأساسي: 120 ج.م
+                <span className="text-xs text-emerald-400 font-bold font-mono inline-flex items-center gap-1">
+                  السعر الأساسي:
+                  <Price value={120} />
                 </span>
               </div>
 
@@ -226,9 +228,11 @@ export default function StudioCustomerPreviewModal({
                               )}
                               <span>{opt.name}</span>
                               {opt.priceAdd > 0 && (
-                                <span className="font-mono text-emerald-400 text-[10px]">
-                                  (+{opt.priceAdd} ج.م)
-                                </span>
+                                <WhenPricesVisible>
+                                  <span className="font-mono text-emerald-400 text-[10px]">
+                                    (+<Price value={opt.priceAdd} />)
+                                  </span>
+                                </WhenPricesVisible>
                               )}
                             </button>
                           );
@@ -243,9 +247,11 @@ export default function StudioCustomerPreviewModal({
             <div className="pt-4 border-t border-[#26282f] flex items-center justify-between">
               <div>
                 <div className="text-[10px] text-slate-400">الإجمالي النهائي:</div>
-                <div className="text-xl font-black text-emerald-400 font-mono">
-                  {totalPrice} ج.م
-                </div>
+                <Price
+                  value={totalPrice}
+                  variant="total"
+                  className="text-xl font-black text-emerald-400 font-mono"
+                />
               </div>
 
               <button

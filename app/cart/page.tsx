@@ -2,6 +2,8 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import Price, { WhenPricesVisible } from "@/components/pricing/Price";
+import { isPricingVisible, priceFragment } from "@/lib/pricing";
 
 export const dynamic = "force-static";
 import {
@@ -232,7 +234,7 @@ export default function CartPage() {
 اسم العميل: ${completedOrder.customer_name}
 الهاتف: ${completedOrder.customer_phone}
 المحافظة والعنوان: ${completedOrder.shipping_city} - ${completedOrder.shipping_address}
-الإجمالي المستحق: ${completedOrder.total_price} ج.م
+${priceFragment(completedOrder.total_price, "الإجمالي المستحق: ")}
 طريقة الدفع: ${paymentMethod}
 أود تأكيد الشحن الفوري ومتابعة خط الإنتاج.`;
       return getWhatsAppUrl(msg);
@@ -241,15 +243,13 @@ export default function CartPage() {
     const itemsSummary = items
       .map(
         (i, idx) =>
-          `${idx + 1}. ${i.title} (اللون: ${i.selectedColor?.name || "افتراضي"}) - الكمية: ${i.quantity} قطعة - ${i.price * i.quantity} ج.م`
+          `${idx + 1}. ${i.title} (اللون: ${i.selectedColor?.name || "افتراضي"}) - الكمية: ${i.quantity} قطعة${isPricingVisible() ? ` - ${i.price * i.quantity} ج.م` : ""}`
       )
       .join("\n");
 
     const msg = `مرحباً إطبعلي، أود إتمام طلب سلة المشتريات:
 ${itemsSummary}
-المجموع الفرعي: ${subtotal} ج.م
-${discountAmount > 0 ? `الخصم: -${discountAmount} ج.م\n` : ""}الشحن: ${shippingCost === 0 ? "مجاناً" : `${shippingCost} ج.م`}
-الإجمالي النهائي: ${totalPrice} ج.م
+${isPricingVisible() ? `المجموع الفرعي: ${subtotal} ج.م\n${discountAmount > 0 ? `الخصم: -${discountAmount} ج.م\n` : ""}الشحن: ${shippingCost === 0 ? "مجاناً" : `${shippingCost} ج.م`}\nالإجمالي النهائي: ${totalPrice} ج.م` : ""}
 الرجاء تأكيد استلام الطلب وبدء التنفيذ فوراً.`;
 
     return getWhatsAppUrl(msg);
@@ -348,7 +348,7 @@ ${discountAmount > 0 ? `الخصم: -${discountAmount} ج.م\n` : ""}الشحن:
                         </span>
                       ) : (
                         <span>
-                          أضف بقيمة <strong className="font-mono text-[#c93b41]">{remainingForFreeShipping} ج.م</strong> إضافية للحصول على شحن مجاني
+                          أضف بقيمة <strong className="font-mono text-[#c93b41]"><Price value={remainingForFreeShipping} /></strong> إضافية للحصول على شحن مجاني
                         </span>
                       )}
                     </span>
@@ -427,7 +427,7 @@ ${discountAmount > 0 ? `الخصم: -${discountAmount} ج.م\n` : ""}الشحن:
                             </p>
                           )}
                           <div className="text-xs font-mono font-bold text-slate-500">
-                            سعر القطعة: {item.price} ج.م
+                            <WhenPricesVisible>سعر القطعة: {item.price} ج.م</WhenPricesVisible>
                           </div>
                         </div>
                       </div>
@@ -463,7 +463,7 @@ ${discountAmount > 0 ? `الخصم: -${discountAmount} ج.م\n` : ""}الشحن:
 
                         <div className="text-left min-w-[90px]">
                           <span className="font-mono font-black text-base text-[#c93b41] block">
-                            {(item.price * item.quantity).toLocaleString()} ج.م
+                            <Price value={item.price * item.quantity} />
                           </span>
                         </div>
 
@@ -495,7 +495,7 @@ ${discountAmount > 0 ? `الخصم: -${discountAmount} ج.م\n` : ""}الشحن:
                 <div className="flex items-center justify-between text-slate-600 dark:text-slate-400">
                   <span>المجموع الفرعي ({items.length} منتجات):</span>
                   <span className="font-mono font-bold text-slate-900 dark:text-white text-sm">
-                    {subtotal.toLocaleString()} ج.م
+                    <Price value={subtotal} variant="total" />
                   </span>
                 </div>
 
@@ -505,7 +505,7 @@ ${discountAmount > 0 ? `الخصم: -${discountAmount} ج.م\n` : ""}الشحن:
                     {shippingCost === 0 ? (
                       <span className="text-emerald-600 dark:text-emerald-400 font-bold">مجاناً</span>
                     ) : (
-                      <span>{shippingCost} ج.م</span>
+                      <span><Price value={shippingCost} /></span>
                     )}
                   </span>
                 </div>
@@ -513,14 +513,14 @@ ${discountAmount > 0 ? `الخصم: -${discountAmount} ج.م\n` : ""}الشحن:
                 {discountAmount > 0 && (
                   <div className="flex items-center justify-between text-emerald-600 dark:text-emerald-400 font-bold">
                     <span>خصم الكوبون ({appliedCoupon}):</span>
-                    <span className="font-mono">- {discountAmount.toLocaleString()} ج.م</span>
+                    <WhenPricesVisible><span className="font-mono">- {discountAmount.toLocaleString()} ج.م</span></WhenPricesVisible>
                   </div>
                 )}
 
                 <div className="pt-3 border-t border-slate-200 dark:border-white/[0.08] flex items-center justify-between font-black text-base">
                   <span className="text-slate-900 dark:text-white">الإجمالي المستحق:</span>
                   <span className="font-mono text-2xl text-[#c93b41]">
-                    {totalPrice.toLocaleString()} ج.م
+                    <Price value={totalPrice} variant="total" />
                   </span>
                 </div>
               </div>
@@ -1014,7 +1014,7 @@ ${discountAmount > 0 ? `الخصم: -${discountAmount} ج.م\n` : ""}الشحن:
                       <span className="truncate text-slate-800 dark:text-slate-200">{i.title}</span>
                     </div>
                     <span className="font-mono font-bold text-slate-900 dark:text-white">
-                      {(i.price * i.quantity).toLocaleString()} ج.م
+                      <Price value={i.price * i.quantity} />
                     </span>
                   </div>
                 ))}
@@ -1025,7 +1025,7 @@ ${discountAmount > 0 ? `الخصم: -${discountAmount} ج.م\n` : ""}الشحن:
                 <div className="flex justify-between text-slate-500">
                   <span>المجموع الفرعي:</span>
                   <span className="font-mono font-bold text-slate-800 dark:text-slate-200">
-                    {subtotal.toLocaleString()} ج.م
+                    <Price value={subtotal} variant="total" />
                   </span>
                 </div>
                 <div className="flex justify-between text-slate-500">
@@ -1034,19 +1034,19 @@ ${discountAmount > 0 ? `الخصم: -${discountAmount} ج.م\n` : ""}الشحن:
                     {shippingCost === 0 ? (
                       <span className="text-emerald-500">مجاناً</span>
                     ) : (
-                      <span>{shippingCost} ج.م</span>
+                      <span><Price value={shippingCost} /></span>
                     )}
                   </span>
                 </div>
                 {discountAmount > 0 && (
                   <div className="flex justify-between text-emerald-500 font-bold">
                     <span>الخصم ({appliedCoupon}):</span>
-                    <span className="font-mono">- {discountAmount.toLocaleString()} ج.م</span>
+                    <WhenPricesVisible><span className="font-mono">- {discountAmount.toLocaleString()} ج.م</span></WhenPricesVisible>
                   </div>
                 )}
                 <div className="pt-3 border-t border-slate-200 dark:border-white/[0.08] flex justify-between font-black text-lg">
                   <span className="text-slate-900 dark:text-white">المبلغ المطلوب:</span>
-                  <span className="font-mono text-[#c93b41]">{totalPrice.toLocaleString()} ج.م</span>
+                  <span className="font-mono text-[#c93b41]"><Price value={totalPrice} variant="total" /></span>
                 </div>
               </div>
 

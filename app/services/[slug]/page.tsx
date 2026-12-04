@@ -8,6 +8,9 @@ import { servicesData } from "@/data/servicesData";
 import { blogPostsData } from "@/data/blogPostsData";
 import { getOffersByServiceSlug } from "@/data/offersData";
 import { BreadcrumbSchema, ServiceSchema } from "@/components/JsonLd";
+import { WhenPricesVisible } from "@/components/pricing/Price";
+import { pricingConfig } from "@/data/pricingConfig";
+import { isPricingVisible } from "@/lib/pricing";
 import PortfolioGallery from "@/components/PortfolioGallery";
 import ServiceHero from "@/components/services/ServiceHero";
 import ServiceWorkflow from "@/components/services/ServiceWorkflow";
@@ -131,9 +134,11 @@ export default async function ServiceDetailPage({ params }: Props) {
                     <span className="px-3 py-1 rounded-full text-xs font-black bg-[#c93b41] text-white">
                       {offer.badge}
                     </span>
-                    <span className="px-2.5 py-1 rounded-lg text-xs font-black bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
-                      وفر {offer.savings}
-                    </span>
+                    <WhenPricesVisible>
+                      <span className="px-2.5 py-1 rounded-lg text-xs font-black bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+                        وفر {offer.savings}
+                      </span>
+                    </WhenPricesVisible>
                   </div>
 
                   <h3 className="text-xl font-black text-slate-950 dark:text-white group-hover:text-[#c93b41] transition-colors leading-snug">
@@ -148,12 +153,14 @@ export default async function ServiceDetailPage({ params }: Props) {
                     <div>
                       <span className="text-xs text-slate-500 block">سعر الباقة بعد الخصم:</span>
                       <span className="text-2xl font-black text-[#c93b41]">
-                        {offer.discountedPrice}
+                        {isPricingVisible() ? offer.discountedPrice : pricingConfig.placeholder}
                       </span>
                     </div>
-                    <span className="text-xs text-slate-400 line-through">
-                      {offer.originalPrice}
-                    </span>
+                    <WhenPricesVisible>
+                      <span className="text-xs text-slate-400 line-through">
+                        {offer.originalPrice}
+                      </span>
+                    </WhenPricesVisible>
                   </div>
 
                   <ul className="space-y-2 pt-1 text-xs text-slate-700 dark:text-slate-300 font-medium">

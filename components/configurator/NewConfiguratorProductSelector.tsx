@@ -1,4 +1,5 @@
 import React from "react";
+import { isPricingVisible, formatPrice } from "@/lib/pricing";
 
 interface NewConfiguratorProductSelectorProps {
   chosenProduct: string;
@@ -54,7 +55,8 @@ export function NewConfiguratorProductSelector({
           <option value="">Select a Product</option>
           {productsList.map((p) => (
             <option key={p.id} value={p.id}>
-              {p.title} ({p.basePrice} ج.م)
+              {p.title}
+              {isPricingVisible() ? ` (${formatPrice(p.basePrice)})` : ""}
             </option>
           ))}
           <option value="new">+ إنشاء منتج ووكومرس جديد لهذا المهيئ</option>

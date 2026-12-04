@@ -3,6 +3,8 @@
 import React from "react";
 import { Minus, Plus, PhoneCall, Truck, ShieldCheck, ShoppingBag, Check } from "lucide-react";
 import NumericQuantityInput from "@/components/ui/NumericQuantityInput";
+import Price from "@/components/pricing/Price";
+import { isPricingVisible } from "@/lib/pricing";
 
 interface ProductOrderActionBoxProps {
   productId: string;
@@ -34,7 +36,11 @@ export function ProductOrderActionBox({
             الكمية المطلوبة:
           </span>
           <span className="text-[11px] text-slate-400 font-medium">
-            {quantity > 1 ? `(${unitPrice} ج.م للقطعة الواحدة)` : "قطعة واحدة"}
+            {quantity > 1
+              ? isPricingVisible()
+                ? `(${unitPrice} ج.م للقطعة الواحدة)`
+                : `${quantity} قطعة مطلوبة`
+              : "قطعة واحدة"}
           </span>
         </div>
 
@@ -97,10 +103,12 @@ export function ProductOrderActionBox({
           <span className="text-xs text-slate-600 dark:text-slate-400 font-bold block">
             الإجمالي المستحق للطلب:
           </span>
-          <div className="text-2xl font-black font-mono text-[#c93b41]">
-            {totalPrice}{" "}
-            <span className="text-xs font-bold text-slate-900 dark:text-white font-sans">ج.م</span>
-          </div>
+          <Price
+            value={totalPrice}
+            variant="total"
+            className="text-2xl font-black font-mono text-[#c93b41]"
+            currencyClassName="text-xs font-bold text-slate-900 dark:text-white font-sans"
+          />
         </div>
         <span className="text-[11px] text-slate-500 font-medium">
           شامل التجهيز والطباعة

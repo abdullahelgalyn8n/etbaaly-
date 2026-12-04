@@ -21,6 +21,8 @@ import {
 import { AdminProduct, ProductColor } from "@/lib/db";
 import { getWhatsAppUrl } from "@/data/siteConfig";
 import { useAuth } from "@/context/AuthContext";
+import Price from "@/components/pricing/Price";
+import { priceFragment } from "@/lib/pricing";
 
 interface ProductDirectCheckoutModalProps {
   isOpen: boolean;
@@ -145,8 +147,7 @@ export default function ProductDirectCheckoutModal({
 📌 رقم الطلب (Order ID): ${orderResult.tracking_code}
 🛍️ المنتج: ${product.title}
 🎨 اللون: ${selectedColor.name}
-📦 الكمية: ${quantity} قطعة
-💰 الإجمالي المستحق: ${totalPrice} ج.م
+📦 الكمية: ${quantity} قطعة${priceFragment(totalPrice, "\n💰 الإجمالي المستحق: ")}
 👤 اسم العميل: ${customerName}
 📞 رقم الهاتف: ${customerPhone}
 📍 العنوان: ${shippingCity} - ${shippingAddress}
@@ -216,7 +217,7 @@ ${notes ? `📝 ملاحظات: ${notes}` : ""}
                     <span>الكمية: {quantity} قطعة</span>
                   </div>
                   <div className="text-xs font-mono font-black text-[#c93b41]">
-                    الإجمالي: {totalPrice} ج.م
+                    الإجمالي: <Price value={totalPrice} variant="total" />
                   </div>
                 </div>
               </div>
@@ -359,9 +360,11 @@ ${notes ? `📝 ملاحظات: ${notes}` : ""}
               <div className="pt-3 border-t border-slate-100 dark:border-white/[0.08] flex items-center justify-between gap-3">
                 <div className="text-right">
                   <span className="text-[11px] text-slate-400 block font-bold">المبلغ المطلوب:</span>
-                  <span className="text-xl font-black font-mono text-[#c93b41]">
-                    {totalPrice} ج.م
-                  </span>
+                  <Price
+                    value={totalPrice}
+                    variant="total"
+                    className="text-xl font-black font-mono text-[#c93b41]"
+                  />
                 </div>
 
                 <button

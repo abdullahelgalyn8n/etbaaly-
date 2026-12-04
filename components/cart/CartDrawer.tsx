@@ -2,6 +2,7 @@
 
 import React, { useEffect } from "react";
 import Link from "next/link";
+import Price, { WhenPricesVisible } from "@/components/pricing/Price";
 import {
   X,
   ShoppingBag,
@@ -98,7 +99,7 @@ export default function CartDrawer() {
                 </span>
               ) : (
                 <span>
-                  أضف <strong className="font-mono text-[#c93b41]">{remainingForFreeShipping} ج.م</strong> للحصول على شحن مجاني
+                  أضف <strong className="font-mono text-[#c93b41]"><Price value={remainingForFreeShipping} /></strong> للحصول على شحن مجاني
                 </span>
               )}
             </span>
@@ -234,12 +235,14 @@ export default function CartDrawer() {
 
                     <div className="text-right">
                       <span className="font-mono font-black text-xs text-[#c93b41]">
-                        {(item.price * item.quantity).toLocaleString()} ج.م
+                        <Price value={item.price * item.quantity} />
                       </span>
                       {item.quantity > 1 && (
-                        <span className="text-[10px] text-slate-400 font-mono block">
-                          ({item.price} ج.م / ق)
-                        </span>
+                        <WhenPricesVisible>
+                          <span className="text-[10px] text-slate-400 font-mono block">
+                            ({item.price} ج.م / ق)
+                          </span>
+                        </WhenPricesVisible>
                       )}
                     </div>
                   </div>
@@ -256,7 +259,7 @@ export default function CartDrawer() {
               <div className="flex items-center justify-between text-slate-600 dark:text-slate-400 font-medium">
                 <span>المجموع الفرعي ({items.length} منتجات):</span>
                 <span className="font-mono font-bold text-slate-900 dark:text-white">
-                  {subtotal.toLocaleString()} ج.م
+                  <Price value={subtotal} variant="total" />
                 </span>
               </div>
               <div className="flex items-center justify-between text-slate-600 dark:text-slate-400 font-medium">
@@ -265,14 +268,14 @@ export default function CartDrawer() {
                   {shippingCost === 0 ? (
                     <span className="text-emerald-600 dark:text-emerald-400">مجاناً</span>
                   ) : (
-                    <span>{shippingCost} ج.م</span>
+                    <span><Price value={shippingCost} /></span>
                   )}
                 </span>
               </div>
               <div className="pt-2 border-t border-slate-200 dark:border-white/[0.08] flex items-center justify-between font-bold text-sm">
                 <span className="text-slate-900 dark:text-white">الإجمالي النهائي:</span>
                 <span className="font-mono font-black text-lg text-[#c93b41]">
-                  {totalPrice.toLocaleString()} ج.م
+                  <Price value={totalPrice} variant="total" />
                 </span>
               </div>
             </div>

@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { Box } from "lucide-react";
 import { AdminProduct } from "@/lib/db";
+import Price from "@/components/pricing/Price";
 
 interface ProductRelatedSectionProps {
   relatedProducts: AdminProduct[];
@@ -75,7 +76,9 @@ export default function ProductRelatedSection({
                   {rp.title}
                 </div>
                 <div className="flex items-center justify-between text-xs pt-2">
-                  <span className="font-mono font-black text-[#c93b41]">{rp.basePrice} ج.م</span>
+                  <span className="font-mono font-black text-[#c93b41]">
+                    <Price value={rp.basePrice} />
+                  </span>
                   <span className="text-[10px] text-slate-400 font-bold">{rp.turnaround || "24 ساعة"}</span>
                 </div>
               </div>

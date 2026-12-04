@@ -3,6 +3,7 @@
 import React from "react";
 import { ProductPreset, productPresets } from "./presets";
 import NumericQuantityInput from "@/components/ui/NumericQuantityInput";
+import Price, { WhenPricesVisible } from "@/components/pricing/Price";
 
 interface CalculatorFormProps {
   selectedProduct: ProductPreset;
@@ -114,9 +115,11 @@ export function CalculatorForm({
                 <span className="text-xs sm:text-sm font-bold">{f.name}</span>
               </div>
               {f.addPerUnit > 0 && (
-                <span className="text-[11px] font-mono text-slate-700 dark:text-slate-300 font-bold">
-                  +{f.addPerUnit} ج.م / قطعة
-                </span>
+                <WhenPricesVisible>
+                  <span className="text-[11px] font-mono text-slate-700 dark:text-slate-300 font-bold">
+                    +<Price value={f.addPerUnit} /> / قطعة
+                  </span>
+                </WhenPricesVisible>
               )}
             </label>
           ))}

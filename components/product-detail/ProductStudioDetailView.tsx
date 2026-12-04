@@ -3,6 +3,7 @@
 import React, { useState, useMemo } from "react";
 import { AdminProduct, ProductColor } from "@/lib/db";
 import { getWhatsAppUrl } from "@/data/siteConfig";
+import { priceFragment } from "@/lib/pricing";
 
 import ProductGallery from "./ProductGallery";
 import ProductInfoOrder from "./ProductInfoOrder";
@@ -85,8 +86,7 @@ export default function ProductStudioDetailView({
     const msg = `مرحباً إطبعلي، أود طلب هذا المنتج:
 - اسم المنتج: ${product.title}
 - اللون: ${selectedColor.name}
-- الكمية: ${quantity} قطعة
-- السعر الإجمالي: ${totalPrice} ج.م
+- الكمية: ${quantity} قطعة${priceFragment(totalPrice, "\n- السعر الإجمالي: ")}
 الرجاء تأكيد الطلب وتفاصيل التوصيل.`;
     return getWhatsAppUrl(msg);
   }, [product.title, selectedColor.name, quantity, totalPrice]);

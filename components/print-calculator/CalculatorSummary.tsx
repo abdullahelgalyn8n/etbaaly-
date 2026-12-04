@@ -3,6 +3,7 @@
 import React from "react";
 import { Sparkles, CheckCircle2, Send } from "lucide-react";
 import { ProductPreset, ProductMaterial, ProductFinish } from "./presets";
+import Price, { WhenPricesVisible } from "@/components/pricing/Price";
 
 interface CalculatorSummaryProps {
   selectedProduct: ProductPreset;
@@ -64,7 +65,8 @@ export function CalculatorSummary({
           <div className="flex justify-between">
             <span className="text-slate-700 dark:text-slate-300 font-medium">سعر القطعة التقريبي:</span>
             <span className="font-mono font-bold text-slate-900 dark:text-white">
-              {unitPrice.toFixed(2)} ج.م / قطعة
+              <Price value={unitPrice} />
+              <WhenPricesVisible> / قطعة</WhenPricesVisible>
             </span>
           </div>
         </div>
@@ -75,13 +77,18 @@ export function CalculatorSummary({
             التكلفة الإجمالية التقديرية:
           </span>
           <div className="text-3xl sm:text-4xl font-black text-[#c93b41] font-mono">
-            {totalPrice.toLocaleString()}{" "}
-            <span className="text-sm font-bold text-slate-900 dark:text-white">ج.م</span>
+            <Price
+              value={totalPrice}
+              variant="total"
+              currencyClassName="text-sm font-bold text-slate-900 dark:text-white"
+            />
           </div>
           {volumeDiscountFactor < 1.0 && (
-            <div className="text-[11px] text-emerald-700 dark:text-emerald-300 font-bold mt-1">
-              🎉 تم تطبيق خصم الكميات الكبير بنجاح!
-            </div>
+            <WhenPricesVisible>
+              <div className="text-[11px] text-emerald-700 dark:text-emerald-300 font-bold mt-1">
+                🎉 تم تطبيق خصم الكميات الكبير بنجاح!
+              </div>
+            </WhenPricesVisible>
           )}
         </div>
 

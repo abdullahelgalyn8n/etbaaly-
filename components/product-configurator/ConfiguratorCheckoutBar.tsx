@@ -1,5 +1,6 @@
 import React from "react";
 import { ShoppingBag, FileDown } from "lucide-react";
+import Price from "@/components/pricing/Price";
 
 interface ConfiguratorCheckoutBarProps {
   totalPrice: number;
@@ -16,9 +17,11 @@ export function ConfiguratorCheckoutBar({
     <div className="pt-6 border-t border-slate-200 dark:border-white/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
       <div className="flex items-center gap-2 font-mono">
         <span className="text-slate-400 font-sans text-xs">▲ الإجمالي:</span>
-        <span className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
-          {totalPrice} ج.م
-        </span>
+        <Price
+          value={totalPrice}
+          variant="total"
+          className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white"
+        />
       </div>
 
       <div className="flex items-center gap-2.5">
