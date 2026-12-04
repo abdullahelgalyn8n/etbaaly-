@@ -56,3 +56,16 @@ export const pricingConfig: PricingConfig = {
 ## ملاحظة تشغيلية
 
 `NEXT_PUBLIC_*` و`wrangler.jsonc → vars` بتتحقن وقت البناء، فلو المفتاح اتحوّل لمتغير بيئة مستقبلاً، التغيير يظل محتاج rebuild + redeploy.
+
+## أوامر النشر (نسخة اللايف)
+
+```bash
+# 1) بناء الـ worker
+env -u CLOUDFLARE_API_TOKEN npm run build:worker
+
+# 2) النشر — لاحظ: CLOUDFLARE_API_TOKEN في البيئة صلاحياته ناقصة، لازم يتشال
+env -u CLOUDFLARE_API_TOKEN CI=1 node node_modules/wrangler/bin/wrangler.js deploy
+```
+
+`npm run deploy:worker` على Windows بيعمل retry مطوّل لرفع الـ assets (`.open-next/assets` ~208MB منها 102MB كاش) — الأمر المباشر في الخطوة 2 بيعمل نفس الشغل وينجح من أول مرة.
+
