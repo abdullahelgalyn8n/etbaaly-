@@ -5,6 +5,7 @@ import Link from "next/link";
 import { RotateCcw, Edit3 } from "lucide-react";
 import { ConfiguratorGroup } from "@/lib/db";
 import { useAuth } from "@/context/AuthContext";
+import Price, { WhenPricesVisible } from "@/components/pricing/Price";
 import ConfiguratorDimensionsInput from "./ConfiguratorDimensionsInput";
 import ConfiguratorGroupControl from "./ConfiguratorGroupControl";
 import ConfiguratorCheckoutBar from "./ConfiguratorCheckoutBar";
@@ -53,12 +54,15 @@ export function ConfiguratorProductOptions({
             {productTitle}
           </h1>
           <div className="flex items-center gap-2.5 mt-2 font-mono">
-            <span className="text-slate-400 line-through text-sm sm:text-base">
-              {originalPrice} ج.م
-            </span>
-            <span className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">
-              {totalPrice} ج.م
-            </span>
+            <WhenPricesVisible>
+              <span className="text-slate-400 line-through text-sm sm:text-base">
+                <Price value={originalPrice} />
+              </span>
+            </WhenPricesVisible>
+            <Price
+              value={totalPrice}
+              className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white"
+            />
           </div>
         </div>
 

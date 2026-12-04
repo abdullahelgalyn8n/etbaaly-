@@ -5,7 +5,17 @@ import { useCountry } from "@/context/CountryContext";
 import { COUNTRIES } from "@/data/countryData";
 import { trackEvent } from "@/lib/fpixel";
 import { Check, Sparkles, MessageCircle, ShieldCheck, CreditCard, ArrowLeft } from "lucide-react";
+import { isPricingVisible } from "@/lib/pricing";
+import { pricingConfig } from "@/data/pricingConfig";
 import Link from "next/link";
+
+/** أسعار الباقات تأتي كنصوص جاهزة من data/countries، فنحذف القوس الذي يحتوي السعر فقط. */
+const PRICE_PARENTHESIS = /\s*\([^)]*(?:ج\.م|ر\.ق|ر\.س|د\.ك|د\.ب|ر\.ع|AED)[^)]*\)/g;
+
+function customerMessage(message: string): string {
+  if (isPricingVisible()) return message;
+  return message.replace(PRICE_PARENTHESIS, "").replace(/\s+([.،,])/g, "$1");
+}
 
 export default function LocalizedPricing() {
   const { country, getWhatsAppUrl } = useCountry();
@@ -101,11 +111,15 @@ export default function LocalizedPricing() {
 
                   {/* Price display */}
                   <div className="flex items-baseline gap-2 mb-6 pb-6 border-b border-slate-100 dark:border-white/[0.06]">
-                    <span className="text-4xl sm:text-5xl font-black text-slate-950 dark:text-white tracking-tight">
-                      {pkg.price}
+                    <span
+                      className={`font-black text-slate-950 dark:text-white tracking-tight ${
+                        isPricingVisible() ? "text-4xl sm:text-5xl" : "text-2xl sm:text-3xl"
+                      }`}
+                    >
+                      {isPricingVisible() ? pkg.price : pricingConfig.placeholder}
                     </span>
                     <div className="text-xs font-bold text-slate-800 dark:text-slate-200">
-                      <span>{country.currencySymbol}</span>
+                      {isPricingVisible() && <span>{country.currencySymbol}</span>}
                       <span className="block text-xs font-medium text-slate-700 dark:text-slate-300">({pkg.period})</span>
                     </div>
                   </div>
@@ -125,7 +139,7 @@ export default function LocalizedPricing() {
 
                 <div>
                   <Link
-                    href={getWhatsAppUrl(pkg.whatsappMessage)}
+                    href={getWhatsAppUrl(customerMessage(pkg.whatsappMessage))}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => {

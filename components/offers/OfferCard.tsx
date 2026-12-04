@@ -4,6 +4,9 @@ import Image from "next/image";
 import { Sparkles, ArrowLeft, CheckCircle, ShieldCheck, Clock, MessageCircle, Layers } from "lucide-react";
 import { OfferItem } from "@/data/offersData";
 import { getWhatsAppUrl } from "@/data/siteConfig";
+import { WhenPricesVisible, WhenPricesHidden } from "@/components/pricing/Price";
+import { pricingConfig } from "@/data/pricingConfig";
+import { isPricingVisible } from "@/lib/pricing";
 
 interface OfferCardProps {
   offer: OfferItem;
@@ -11,7 +14,9 @@ interface OfferCardProps {
 
 export default function OfferCard({ offer }: OfferCardProps) {
   const waUrl = getWhatsAppUrl(
-    `مرحباً إطبعلي، أود حجز والاستفسار عن "${offer.title}" (كود: ${offer.id}) بسعر العرض ${offer.discountedPrice}.`
+    `مرحباً إطبعلي، أود حجز والاستفسار عن "${offer.title}" (كود: ${offer.id})${
+      isPricingVisible() ? ` بسعر العرض ${offer.discountedPrice}` : ""
+    }.`
   );
 
   return (
@@ -58,26 +63,35 @@ export default function OfferCard({ offer }: OfferCardProps) {
           </p>
         </div>
 
-        {/* Pricing & Savings Box */}
+        {/* Pricing & Savings Box — يتحكم فيها data/pricingConfig.ts */}
         <div className="p-4 rounded-2xl bg-slate-50 dark:bg-[#111215] border border-slate-200/80 dark:border-white/[0.06] flex items-center justify-between">
           <div>
-            <div className="flex items-center gap-2">
-              <span className="text-2xl sm:text-3xl font-black text-[#c93b41]">
-                {offer.discountedPrice}
+            <WhenPricesVisible>
+              <div className="flex items-center gap-2">
+                <span className="text-2xl sm:text-3xl font-black text-[#c93b41]">
+                  {offer.discountedPrice}
+                </span>
+                <span className="text-xs text-slate-400 line-through">
+                  {offer.originalPrice}
+                </span>
+              </div>
+              {offer.unitPrice && (
+                <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block mt-0.5">
+                  {offer.unitPrice}
+                </span>
+              )}
+            </WhenPricesVisible>
+            <WhenPricesHidden>
+              <span className="text-sm font-black text-[#c93b41]">
+                {pricingConfig.placeholder}
               </span>
-              <span className="text-xs text-slate-400 line-through">
-                {offer.originalPrice}
-              </span>
-            </div>
-            {offer.unitPrice && (
-              <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block mt-0.5">
-                {offer.unitPrice}
-              </span>
-            )}
+            </WhenPricesHidden>
           </div>
-          <span className="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-black border border-emerald-500/20">
-            وفر {offer.savings}
-          </span>
+          <WhenPricesVisible>
+            <span className="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-black border border-emerald-500/20">
+              وفر {offer.savings}
+            </span>
+          </WhenPricesVisible>
         </div>
 
         {/* Deliverables Preview */}

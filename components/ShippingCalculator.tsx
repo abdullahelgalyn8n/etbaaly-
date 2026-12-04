@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { Truck, Clock, ShieldCheck, MapPin, Sparkles, Check } from "lucide-react";
 import { egyptianGovernorates } from "@/app/api/shipping/route";
+import Price, { WhenPricesVisible, WhenPricesHidden } from "@/components/pricing/Price";
 
 export default function ShippingCalculator() {
   const [selectedGovId, setSelectedGovId] = useState("cairo");
@@ -54,7 +55,12 @@ export default function ShippingCalculator() {
 
         <div className="bg-emerald-500/10 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-2">
           <Sparkles className="w-4 h-4 text-emerald-500" />
-          <span>شحن مجاني لكافة محافظات مصر للطلبات من 3,500 ج.م</span>
+          <WhenPricesVisible>
+            <span>شحن مجاني لكافة محافظات مصر للطلبات من 3,500 ج.م</span>
+          </WhenPricesVisible>
+          <WhenPricesHidden>
+            <span>شحن لكافة محافظات مصر + شحن مجاني للطلبات الكبيرة</span>
+          </WhenPricesHidden>
         </div>
       </div>
 
@@ -157,8 +163,11 @@ export default function ShippingCalculator() {
               <div className="pt-3 border-t border-slate-200 dark:border-white/[0.08]">
                 <span className="text-xs text-slate-700 dark:text-slate-300 block font-bold">تكلفة الشحن المقدرة:</span>
                 <div className="text-3xl font-black font-mono text-[#c93b41] mt-1">
-                  {calculation.shippingCost}{" "}
-                  <span className="text-sm font-bold text-slate-900 dark:text-white">ج.م</span>
+                  <Price
+                    value={calculation.shippingCost}
+                    variant="total"
+                    currencyClassName="text-sm font-bold text-slate-900 dark:text-white"
+                  />
                 </div>
               </div>
             </div>

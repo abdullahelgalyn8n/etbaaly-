@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Palette, Minus, Plus, Send, CheckCircle2 } from "lucide-react";
 import { PODProduct, ProductColor } from "@/lib/db";
 import NumericQuantityInput from "@/components/ui/NumericQuantityInput";
+import Price, { WhenPricesVisible } from "@/components/pricing/Price";
 
 interface PODCheckoutSidebarProps {
   selectedProduct: PODProduct;
@@ -129,9 +130,16 @@ export function PODCheckoutSidebar({
         <div className="p-4 rounded-2xl bg-slate-50 dark:bg-[#1b1b1b] border border-slate-200 dark:border-white/[0.08] text-center">
           <span className="text-[11px] text-slate-700 dark:text-slate-300 font-bold block mb-1">الإجمالي التقديري:</span>
           <div className="text-2xl font-black font-mono text-[#c93b41]">
-            {totalPrice.toLocaleString()} <span className="text-xs font-bold text-slate-900 dark:text-white">ج.م</span>
+            <Price
+              value={totalPrice}
+              variant="total"
+              currencyClassName="text-xs font-bold text-slate-900 dark:text-white"
+            />
           </div>
-          <span className="text-[10px] text-slate-700 dark:text-slate-300 font-bold">({unitPrice} ج.م للقطعة)</span>
+          <span className="text-[10px] text-slate-700 dark:text-slate-300 font-bold">
+            (<Price value={unitPrice} />
+            <WhenPricesVisible> للقطعة</WhenPricesVisible>)
+          </span>
         </div>
 
         {/* Checkout Form */}

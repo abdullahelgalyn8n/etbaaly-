@@ -1,6 +1,8 @@
 import React from "react";
 import { CheckCircle2 } from "lucide-react";
 import { ConfiguratorGroup } from "@/lib/db";
+import Price, { WhenPricesVisible } from "@/components/pricing/Price";
+import { isPricingVisible, formatPrice } from "@/lib/pricing";
 
 interface ConfiguratorGroupControlProps {
   group: ConfiguratorGroup;
@@ -40,7 +42,7 @@ export function ConfiguratorGroupControl({
                     : "border-slate-200 dark:border-white/10 hover:border-slate-400"
                 }`}
                 style={{ backgroundColor: opt.colorHex || "#C93B41" }}
-                title={`${opt.name} ${opt.priceAdd > 0 ? `(+${opt.priceAdd} ج.م)` : ""}`}
+                title={`${opt.name} ${opt.priceAdd > 0 && isPricingVisible() ? `(+${formatPrice(opt.priceAdd)})` : ""}`}
               >
                 {isSelected && (
                   <span className="absolute inset-0 flex items-center justify-center text-white drop-shadow-md">
@@ -72,7 +74,11 @@ export function ConfiguratorGroupControl({
                 <span className="text-xl">{opt.iconUrl || "✨"}</span>
                 <span className="text-[11px] text-center leading-tight line-clamp-1">{opt.name}</span>
                 {opt.priceAdd > 0 && (
-                  <span className="text-[10px] text-emerald-500 font-mono">+{opt.priceAdd} ج.م</span>
+                  <WhenPricesVisible>
+                    <span className="text-[10px] text-emerald-500 font-mono">
+                      +<Price value={opt.priceAdd} />
+                    </span>
+                  </WhenPricesVisible>
                 )}
               </button>
             );

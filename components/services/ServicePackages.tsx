@@ -4,6 +4,8 @@ import React from "react";
 import { Sparkles, Check, ArrowLeft, ShieldCheck, Clock, Zap, MessageCircle } from "lucide-react";
 import { ServicePackage } from "@/data/servicesData";
 import { getWhatsAppUrl } from "@/data/siteConfig";
+import { isPricingVisible } from "@/lib/pricing";
+import { pricingConfig } from "@/data/pricingConfig";
 
 interface Props {
   packages: ServicePackage[];
@@ -70,7 +72,7 @@ export default function ServicePackages({ packages, serviceTitle }: Props) {
                 <div className="border-t border-b border-slate-100 dark:border-white/[0.08] py-4 space-y-1">
                   <div className="flex items-baseline gap-1">
                     <span className="text-2xl sm:text-3xl font-black text-[#c93b41]">
-                      {pkg.pricePerUnit}
+                      {isPricingVisible() ? pkg.pricePerUnit : pricingConfig.placeholder}
                     </span>
                     <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
                       / للقطعة شاملة
@@ -78,7 +80,10 @@ export default function ServicePackages({ packages, serviceTitle }: Props) {
                   </div>
                   {pkg.totalEstimate && (
                     <div className="text-xs text-slate-500 dark:text-slate-400">
-                      الإجمالي التقديري: <span className="font-bold">{pkg.totalEstimate}</span>
+                      الإجمالي التقديري:{" "}
+                      <span className="font-bold">
+                        {isPricingVisible() ? pkg.totalEstimate : pricingConfig.totalPlaceholder}
+                      </span>
                     </div>
                   )}
                 </div>

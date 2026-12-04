@@ -23,6 +23,9 @@ import { siteConfig, getWhatsAppUrl } from "@/data/siteConfig";
 import { offersData, getOfferBySlug } from "@/data/offersData";
 import { servicesData } from "@/data/servicesData";
 import { BreadcrumbSchema, OfferProductSchema, FAQSchema } from "@/components/JsonLd";
+import { WhenPricesVisible } from "@/components/pricing/Price";
+import { pricingConfig } from "@/data/pricingConfig";
+import { isPricingVisible } from "@/lib/pricing";
 import BrandedImage from "@/components/BrandedImage";
 
 export const dynamic = "force-static";
@@ -80,7 +83,9 @@ export default async function OfferDetailPage({ params }: Props) {
   const otherOffers = offersData.filter((o) => o.id !== offer.id).slice(0, 3);
 
   const waUrl = getWhatsAppUrl(
-    `مرحباً إطبعلي، أرغب في طلب "${offer.title}" (سعر العرض: ${offer.discountedPrice}) - رابط العرض: ${siteConfig.url}/offers/${offer.slug}/`
+    `مرحباً إطبعلي، أرغب في طلب "${offer.title}"${
+      isPricingVisible() ? ` (سعر العرض: ${offer.discountedPrice})` : ""
+    } - رابط العرض: ${siteConfig.url}/offers/${offer.slug}/`
   );
 
   return (
@@ -161,9 +166,11 @@ export default async function OfferDetailPage({ params }: Props) {
             <span className="px-3 py-1 rounded-full text-xs font-black bg-[#c93b41] text-white shadow-sm">
               {offer.badge}
             </span>
-            <span className="px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
-              وفر {offer.savings}
-            </span>
+            <WhenPricesVisible>
+              <span className="px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+                وفر {offer.savings}
+              </span>
+            </WhenPricesVisible>
             <span className="px-3 py-1 rounded-full text-xs font-bold bg-slate-100 dark:bg-white/[0.08] text-slate-700 dark:text-slate-300">
               المدة: {offer.turnaround}
             </span>
@@ -190,11 +197,13 @@ export default async function OfferDetailPage({ params }: Props) {
                 </span>
                 <div className="flex items-baseline gap-3">
                   <span className="text-3xl sm:text-4xl font-black text-[#c93b41]">
-                    {offer.discountedPrice}
+                    {isPricingVisible() ? offer.discountedPrice : pricingConfig.placeholder}
                   </span>
-                  <span className="text-base text-slate-400 line-through font-bold">
-                    {offer.originalPrice}
-                  </span>
+                  <WhenPricesVisible>
+                    <span className="text-base text-slate-400 line-through font-bold">
+                      {offer.originalPrice}
+                    </span>
+                  </WhenPricesVisible>
                 </div>
               </div>
               <div className="text-left sm:text-right">
@@ -208,9 +217,11 @@ export default async function OfferDetailPage({ params }: Props) {
             </div>
 
             {offer.unitPrice && (
-              <div className="text-xs font-semibold text-slate-600 dark:text-slate-400 pt-2 border-t border-slate-200/80 dark:border-white/[0.08]">
-                معدل التكلفة: <strong className="text-slate-900 dark:text-white">{offer.unitPrice}</strong>
-              </div>
+              <WhenPricesVisible>
+                <div className="text-xs font-semibold text-slate-600 dark:text-slate-400 pt-2 border-t border-slate-200/80 dark:border-white/[0.08]">
+                  معدل التكلفة: <strong className="text-slate-900 dark:text-white">{offer.unitPrice}</strong>
+                </div>
+              </WhenPricesVisible>
             )}
 
             {/* CTA Buttons */}
@@ -331,7 +342,7 @@ export default async function OfferDetailPage({ params }: Props) {
             >
               <div className="flex items-center justify-between">
                 <Sparkles className="w-5 h-5 text-amber-500" />
-                {bonus.valueTag && (
+                {bonus.valueTag && isPricingVisible() && (
                   <span className="px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-700 dark:text-amber-300 text-[11px] font-black">
                     {bonus.valueTag}
                   </span>
@@ -533,7 +544,7 @@ export default async function OfferDetailPage({ params }: Props) {
 
                 <div className="pt-3 border-t border-slate-100 dark:border-white/[0.06] flex items-center justify-between">
                   <span className="text-base font-black text-[#c93b41]">
-                    {o.discountedPrice}
+                    {isPricingVisible() ? o.discountedPrice : pricingConfig.placeholder}
                   </span>
                   <Link
                     href={`/offers/${o.slug}/`}

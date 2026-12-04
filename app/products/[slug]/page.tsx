@@ -5,6 +5,7 @@ import { getAdminProducts, getAdminProductByIdOrSlug } from "@/lib/db";
 import { siteConfig } from "@/data/siteConfig";
 import ProductStudioDetailView from "@/components/product-detail/ProductStudioDetailView";
 import { BreadcrumbSchema } from "@/components/JsonLd";
+import { isPricingVisible } from "@/lib/pricing";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -160,6 +161,11 @@ export default async function ProductDetailPage({ params }: Props) {
       worstRating: "1",
     },
   };
+
+  // إخفاء التسعير عن العملاء: لا ننشر offers/price في البيانات المنظمة
+  if (!isPricingVisible()) {
+    delete (productSchema as { offers?: unknown }).offers;
+  }
 
   return (
     <>

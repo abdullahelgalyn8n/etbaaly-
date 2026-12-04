@@ -6,6 +6,7 @@ import { ProductPreset, productPresets } from "./print-calculator/presets";
 import { CalculatorForm } from "./print-calculator/CalculatorForm";
 import { CalculatorSummary } from "./print-calculator/CalculatorSummary";
 import { useAuth } from "@/context/AuthContext";
+import { WhenPricesVisible, WhenPricesHidden } from "@/components/pricing/Price";
 
 export default function PrintCalculator() {
   const { user, isAuthenticated, openAuthModal } = useAuth();
@@ -118,7 +119,12 @@ export default function PrintCalculator() {
         </div>
         <div className="text-xs text-slate-700 dark:text-slate-300 font-medium flex items-center gap-1.5 bg-slate-50 dark:bg-[#1a1a1a] px-3.5 py-2 rounded-xl border border-slate-200 dark:border-white/[0.08]">
           <Truck className="w-4 h-4 text-[#c93b41]" />
-          <span>خصم كميات تلقائي + شحن مجاني للطلبات فوق 3,500 ج.م</span>
+          <WhenPricesVisible>
+            <span>خصم كميات تلقائي + شحن مجاني للطلبات فوق 3,500 ج.م</span>
+          </WhenPricesVisible>
+          <WhenPricesHidden>
+            <span>خصم كميات تلقائي على الطلبات الكبيرة + شحن مجاني</span>
+          </WhenPricesHidden>
         </div>
       </div>
 
